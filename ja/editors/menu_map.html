@@ -1,0 +1,1066 @@
+<!doctype html>
+<html class="no-js" lang="ja" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="index" title="索引" href="../genindex.html"><link rel="search" title="検索" href="../search.html"><link rel="next" title="Hotkey Mode" href="../reference/hotkey_modes.html"><link rel="prev" title="エディターの共通要素" href="editor_common_elements.html">
+        <link rel="canonical" href="https://docs.pie-menu-editor.com/ja/editors/menu_map.html">
+
+    <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
+        <title>Menu Map - Pie Menu Editor 2.5 ドキュメント</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=f6139fca" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/editor-overview.css?v=5840019f" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/hotkey-modes.css?v=682cae44" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  --color-brand-primary: #0d82d0;
+  --color-brand-content: #0d82d0;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #88c0d0;
+  --color-brand-content: #88c0d0;
+  --color-background-primary: #2e3440;
+  --color-background-secondary: #3b4252;
+  --color-background-hover: #434c5e;
+  --color-background-border: #4c566a;
+  --color-foreground-primary: #eceff4;
+  --color-foreground-secondary: #d8dee9;
+  --color-foreground-muted: #aeb7c5;
+  --color-link: #88c0d0;
+  --color-link-underline: #81a1c1;
+  --color-card-background: #3b4252;
+  --color-card-border: #4c566a;
+  --color-sidebar-background: #2b303b;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #88c0d0;
+  --color-brand-content: #88c0d0;
+  --color-background-primary: #2e3440;
+  --color-background-secondary: #3b4252;
+  --color-background-hover: #434c5e;
+  --color-background-border: #4c566a;
+  --color-foreground-primary: #eceff4;
+  --color-foreground-secondary: #d8dee9;
+  --color-foreground-muted: #aeb7c5;
+  --color-link: #88c0d0;
+  --color-link-underline: #81a1c1;
+  --color-card-background: #3b4252;
+  --color-card-border: #4c566a;
+  --color-sidebar-background: #2b303b;
+  
+      }
+    }
+  }
+</style>
+
+<script type="text/javascript">
+    (function () {
+        if (window.__PMEBeaconInitialized) {
+            return;
+        }
+
+        window.__PMEBeaconInitialized = true;
+
+        !function(e,t,n){function a(){var e=t.getElementsByTagName("script")[0],n=t.createElement("script");n.type="text/javascript",n.async=!0,n.src="https://beacon-v2.helpscout.net",e.parentNode.insertBefore(n,e)}if(e.Beacon=n=function(t,n,a){e.Beacon.readyQueue.push({method:t,options:n,data:a})},n.readyQueue=[],"complete"===t.readyState)return a();e.attachEvent?e.attachEvent("onload",a):e.addEventListener("load",a,!1)}(window,document,window.Beacon||function(){});
+        window.Beacon('init', 'e458ab6a-6436-4e96-a0b6-038336504b24');
+        window.Beacon('config', {
+            display: {
+                style: 'manual'
+            }
+        });
+
+        window.PMEDocs = window.PMEDocs || {};
+        window.PMEDocs.beaconPrefillTemplates = {
+            supportRequest: [
+                'Summary:',
+                '- What went wrong?',
+                '',
+                'Steps to reproduce:',
+                '1.',
+                '2.',
+                '3.',
+                '',
+                'What happened:',
+                '- Describe the actual result.',
+                '',
+                'Environment:',
+                '- Blender version:',
+                '- PME version:',
+                '- OS:',
+                '',
+                'Attachments:',
+                '- PME setup JSON:',
+                '- Console output / screenshot:',
+                '- Small .blend file (if relevant):',
+                '',
+                'Additional notes:',
+                '- Anything else that may help.'
+            ].join('\n')
+        };
+
+        window.PMEDocs.openSupportBeacon = function (event, templateName) {
+            if (event) {
+                event.preventDefault();
+            }
+
+            if (typeof window.Beacon === 'function') {
+                const prefillText = window.PMEDocs.beaconPrefillTemplates[templateName];
+                if (prefillText) {
+                    window.Beacon('prefill', {
+                        text: prefillText
+                    });
+                }
+
+                window.Beacon('open');
+                window.Beacon('navigate', '/ask/message/');
+                return false;
+            }
+
+            return true;
+        };
+
+        document.addEventListener('click', function (event) {
+            const trigger = event.target.closest('[data-beacon-open]');
+            if (!trigger) {
+                return;
+            }
+
+            window.PMEDocs.openSupportBeacon(event, trigger.dataset.beaconTemplate);
+        });
+    }());
+</script></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../index.html"><div class="brand">Pie Menu Editor 2.5 ドキュメント</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+  
+  <span class="sidebar-brand-text">Pie Menu Editor 2.5 ドキュメント</span>
+  
+</a><form class="sidebar-search-container" method="get" action="../search.html" role="search">
+  <input class="sidebar-search" placeholder="検索" name="q" aria-label="検索">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <p class="caption" role="heading"><span class="caption-text">はじめる</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/installation.html">インストール</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/basic_pie_menu.html">基本的なパイメニューの作成</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../reference/examples.html">使用例とアイデア</a><input aria-label="Toggle navigation of 使用例とアイデア" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../reference/scripting_workflow.html">コード例</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">エディタ</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="editor_common_elements.html">エディターの共通要素</a></li>
+<li class="toctree-l1 current current-page"><a class="current reference internal" href="#">Menu Map</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/hotkey_modes.html">Hotkey Mode</a></li>
+<li class="toctree-l1"><a class="reference internal" href="pie_menu_editor.html">Pie Menu Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="vector_menu_editor.html">Vector Menu Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="regular_menu_editor.html">Regular Menu Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="popup_dialog_editor.html">Popup Dialog Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="floating_panel_editor.html">Floating Panel Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sticky_key_editor.html">Sticky Key Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="stack_key_editor.html">Stack Key Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="macro_operator_editor.html">Macro Operator Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="modal_operator_editor.html">Modal Operator Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="property_editor.html">Property Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="property_stack_editor.html">Property Stack Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="context_router_editor.html">Context Router Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="side_panel_editor.html">Side Panel Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="hiding_unused_panels.html">Hiding Unused Panels</a></li>
+<li class="toctree-l1"><a class="reference internal" href="interactive_panels.html">Interactive Panels と Extend Panel</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ui_customization.html">UI Customization</a></li>
+<li class="toctree-l1"><a class="reference internal" href="context_menu.html">キャプチャーメニュー</a></li>
+<li class="toctree-l1"><a class="reference internal" href="custom_icons.html">カスタムアイコン</a></li>
+<li class="toctree-l1"><a class="reference internal" href="settings.html">Settings</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">スクリプティング</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../reference/command_text.html">コードの入力と実行</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/scripting.html">スクリプティングリファレンス</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/gpulayout.html">GPULayout の対応一覧</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/script_management.html">スクリプトの管理</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/bundled_utilities.html">同梱ユーティリティー</a></li>
+<li class="toctree-l1"><a class="reference internal" href="context_browser.html">Context Browser</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">オーサリング API</span></p>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../reference/authoring/index.html">概要</a><input aria-label="Toggle navigation of 概要" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/concepts.html">基本事項</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/results.html">結果とガード</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/menus.html">メニュー</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/slots.html">スロット</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/layout.html">レイアウトの行とパネル</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/settings.html">メニューの種類ごとの設定</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/hotkeys.html">ホットキー</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/property.html">Property</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/property_stack.html">Property Stack</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/router.html">Context Router</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/export_validate.html">書き出し・インポートと検証</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/resources.html">リソース</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/execution.html">コード実行・ユーザープロパティ・identity</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../reference/authoring/recipes/index.html">レシピ</a><input aria-label="Toggle navigation of レシピ" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/layout_build_panel_rows.html">行のリストからパネルを組み立てる</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/property_stack_new.html">Property Stack を作成して状態を表示する</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/property_switch.html">設定を Property のスイッチにする</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/router_add_branch.html">Router の分岐を追加して条件を編集する</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/slots_link_child_menu.html">子メニューへリンクし、アイコンのフラグを保つ</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">参考資料</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../reference/keymap_guide.html">キーマップの選び方</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/keymap_duplicates.html">キーマップの重複</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/poll_method.html">Poll Method</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/terminology.html">用語集</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/file_locations.html">保存先とフォルダ構成</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/boot_options.html">起動オプション</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/developer_options.html">開発者オプション</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/original_author_videos.html">ビデオチュートリアル</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">サポート</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../support_community/faq.html">FAQ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../support_community/faq.html#known-issues">既知の問題</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../support_community/get_support.html">サポート</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../support_community/changelog.html">Change Log</a></li>
+</ul>
+
+</div>
+</div>
+<nav class="documentation-languages" aria-label="言語">
+  
+  <a href="../../editors/menu_map.html" lang="en" hreflang="en" aria-label="English" title="English"><span aria-hidden="true">🇺🇸</span></a>
+  
+  <a href="menu_map.html" lang="ja" hreflang="ja" aria-label="日本語" title="日本語" aria-current="true"><span aria-hidden="true">🇯🇵</span></a>
+  
+</nav>
+<script>
+(() => {
+  const links = [...document.querySelectorAll('.documentation-languages a')];
+  const targets = links.map(link => link.getAttribute('href'));
+  function syncFragment() {
+    links.forEach((link, index) => { link.href = targets[index] + window.location.hash; });
+  }
+  syncFragment();
+  window.addEventListener('hashchange', syncFragment);
+})();
+</script>
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="view-this-page">
+  <a class="muted-link" href="../_sources/editors/menu_map.md.txt" title="View this page">
+    <svg><use href="#svg-eye"></use></svg>
+    <span class="visually-hidden">View this page</span>
+  </a>
+</div>
+<div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="menu-map">
+<span id="id1"></span><h1>Menu Map<a class="headerlink" href="#menu-map" title="Link to this heading">¶</a></h1>
+<p><strong>Menu Map</strong> では、普段押すキーからメニューを探し、作業中の Blender 画面で編集できます。よく使うボタンやブラシは、<a class="reference internal" href="#map-assign">キーに直接ドラッグ</a>して割り当てられます。</p>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.4: </span>メニュー間のリンクや参照元を 1 枚の地図で確認・整理できる Menu Map を追加。</p>
+</div>
+<div class="versionchanged">
+<p><span class="versionmodified changed">バージョン 2.5 で変更: </span><kbd class="kbd docutils literal notranslate">F3</kbd> や PME Interactive からの直接起動、<strong>Key Palette</strong>、<strong>Sources</strong> からのドラッグ＆ドロップ、<strong>Extend</strong> 編集など、このページで紹介している操作を追加。</p>
+</div>
+<figure class="pme-overview pme-overview--map">
+  <div class="pme-overview__image">
+    <img src="../_static/images/editors/menu-map/overview.png" width="2803" height="1834" alt="Sculpt Mode で、G と M のメニューを並べた Menu Map。下でキーを選び、左からブラシを中央へ追加する。右で別のモードを選べる。">
+    <a class="pme-overview__spot" style="--x:9.5%;--y:67.2%;--w:81%;--h:30%" href="#map-key-palette">
+      <span class="pme-overview__number">1　Key Palette</span>
+      <span class="pme-overview__tip"><strong>キーから探す</strong>G を選び、Shift を押しながら M を選ぶと、2 つのキーが並びます。</span>
+    </a>
+    <a class="pme-overview__spot" style="--x:2.3%;--y:5%;--w:17%;--h:61.5%" href="#map-sources">
+      <span class="pme-overview__number">2　Sources</span>
+      <span class="pme-overview__tip"><strong>Blender から取り込む</strong>ブラシ、ツール、パネル内の設定などを、ここから中央へドラッグします。</span>
+    </a>
+    <a class="pme-overview__spot" style="--x:22%;--y:7.7%;--w:55.5%;--h:54%" href="#map-arrange">
+      <span class="pme-overview__number">3　キャンバス</span>
+      <span class="pme-overview__tip"><strong>メニューを並べて編集する</strong>左右のメニューを展開すると、スロットを直接移せます。橙色の行は Blender の割り当てです。</span>
+    </a>
+    <a class="pme-overview__spot pme-overview__spot--right" style="--x:80.2%;--y:5.8%;--w:19.2%;--h:47%" href="#map-contexts">
+      <span class="pme-overview__number">4　Contexts</span>
+      <span class="pme-overview__tip"><strong>同じキーを別の場所で調べる</strong>他のモードやエディターをピン留めできます。ヘッダーなどに追加したメニューは、この上の Extend に並びます。</span>
+    </a>
+  </div>
+  <figcaption><span>枠にポインターを置くと説明が出ます。</span>番号を選ぶと各操作へ移動します。<a href="../_static/images/editors/menu-map/overview.png">原寸で見る</a></figcaption>
+</figure>
+<script defer src="../_static/menu-map-demos.js"></script><section id="map-open">
+<span id="id2"></span><h2>開き方<a class="headerlink" href="#map-open" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>作業中の画面から</strong>　<kbd class="kbd docutils literal notranslate">F3</kbd> で <strong>Menu Map</strong> を検索して実行。よく使う場合はショートカットも割り当てられます。</p></li>
+<li><p><strong>目の前のメニューやパネルから</strong>　<a class="reference internal" href="interactive_panels.html"><span class="std std-doc">PME Interactive</span></a> または<a class="reference internal" href="context_menu.html"><span class="std std-doc">キャプチャーメニュー</span></a>で <strong>Open Menu Map</strong> を選択。</p></li>
+<li><p><strong>PME エディターから</strong>　<strong>Menu Map</strong> ボタンで、選択したメニューと<a class="reference internal" href="#map-links">リンク先</a>を表示。</p></li>
+</ul>
+</section>
+<section id="z">
+<h2>Z から自分のパイを作る<a class="headerlink" href="#z" title="Link to this heading">¶</a></h2>
+<p>3D Viewport の Object Mode で、Blender 標準のシェーディングパイから <strong>Wireframe</strong> と <strong>Solid</strong> を取り出します。</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1480" height="826"
+         poster="../_static/images/editors/menu-map/open-shading-poster.webp" src="../_static/images/editors/menu-map/open-shading.mp4"
+         aria-label="Z の Shading を左に開き、3D View の ＋ から Pie Menu を作る。Wireframe を左、Solid を右にドラッグする。"></video>
+  <figcaption>Z で開く新しいパイに、よく使う 2 項目を配置した例。 <a href="../_static/images/editors/menu-map/open-shading.mp4">MP4 · 9秒</a></figcaption>
+</figure><ol class="arabic">
+<li><p>下の <strong>Key Palette</strong> で <strong>Z</strong> を選び、橙色の <strong>Shading</strong> の右端にある三本線をクリックします。</p>
+<p><strong>今の Z をそのまま使うには</strong>、ここで別のキーを選びます。左に開いた Shading は残ります。</p>
+</li>
+<li><p>選んだキーの <strong>3D View</strong> 枠で <strong>＋</strong> → <strong>Pie Menu</strong> を選び、新しいメニューの縮小図をクリックします。映像では <strong>Z 3D View</strong> です。</p></li>
+<li><p>左の <strong>Shading</strong> から、パイの左の空きスロットに <strong>Wireframe</strong>、右に <strong>Solid</strong> をドラッグします。</p></li>
+</ol>
+</section>
+<section id="map-assign">
+<span id="id3"></span><h2>キーにドラッグして割り当てる<a class="headerlink" href="#map-assign" title="Link to this heading">¶</a></h2>
+<p>下の <strong>Key Palette</strong> で、<a class="reference internal" href="#map-symbols">灰色の印</a>を探します。使いたいキーに項目をドラッグし、<strong>Assign Hotkey</strong> でキーとキーマップを確認して <strong>OK</strong> を押します。</p>
+<div class="sd-tab-set docutils">
+<input checked="checked" id="sd-tab-item-0" name="sd-tab-set-0" type="radio">
+<label aria-controls="sd-tab-item-0-content" class="sd-tab-label" for="sd-tab-item-0">
+照明</label><div class="sd-tab-content docutils" id="sd-tab-item-0-content">
+<p>3D Viewport を <strong>Material Preview</strong> にして <strong>Scene World</strong> をオフにします。左の <strong>Header → Shading</strong> で <strong>Lighting</strong> の <strong>Rotation</strong> を <strong>J</strong> にドラッグし、<strong>Adjust with Mouse</strong> を選びます。</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/assign-rotation-poster.webp" src="../_static/images/editors/menu-map/assign-rotation.mp4"
+         aria-label="Rotation を J にドラッグ。Adjust with Mouse で登録し、J を押したまま照明を回す。"></video>
+  <figcaption>J を押したまま反射を見て、好きな角度でキーを離します。 <a href="../_static/images/editors/menu-map/assign-rotation.mp4">MP4 · 16秒</a></figcaption>
+</figure></div>
+<input id="sd-tab-item-1" name="sd-tab-set-0" type="radio">
+<label aria-controls="sd-tab-item-1-content" class="sd-tab-label" for="sd-tab-item-1">
+ブラシ</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content">
+<p>Sculpt Mode で <a class="reference internal" href="#map-brushes">G の Stack Key</a> を展開します。<strong>Clay</strong>、<strong>Clay Strips</strong>、<strong>Crease Polish</strong> を、順に <strong>J</strong>、<strong>K</strong>、<strong>L</strong> の <a class="reference internal" href="#map-symbols">Shift の頂点</a>へドラッグします。1 本ずつ <strong>New Stack Key</strong> で確定します。</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/stack-shortcuts-poster.webp" src="../_static/images/editors/menu-map/stack-shortcuts.mp4"
+         aria-label="G のブラシを J、K、L の Shift の頂点に順に置き、3 本の描き味を試す。"></video>
+  <figcaption>G の一覧にも 3 本が残ります。映像では各回の確認を省いています。 <a href="../_static/images/editors/menu-map/stack-shortcuts.mp4">MP4 · 15秒</a></figcaption>
+</figure></div>
+<input id="sd-tab-item-2" name="sd-tab-set-0" type="radio">
+<label aria-controls="sd-tab-item-2-content" class="sd-tab-label" for="sd-tab-item-2">
+Blender の操作</label><div class="sd-tab-content docutils" id="sd-tab-item-2-content">
+<p>Object Mode で <strong>H</strong> を選びます。キャンバスの橙色の <strong>Hide Objects</strong> を <strong>V</strong> にドラッグし、<strong>New Stack Key</strong> で確定します。操作と引数が最初のスロットに入ります。</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/copy-binding-poster.webp" src="../_static/images/editors/menu-map/copy-binding.mp4"
+         aria-label="Object Mode の Hide Objects を H から V へドラッグし、Stack Key の作成を確定する。"></video>
+  <figcaption>V にも「隠す」が加わり、Blender の H はそのまま使えます。 <a href="../_static/images/editors/menu-map/copy-binding.mp4">MP4 · 5秒</a></figcaption>
+</figure></div>
+</div>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">ほかの項目をキーに置くとき</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p><strong>PME メニューの見出し</strong>を別のキーに置くと、登録先のキーマップを保って<a class="reference internal" href="#map-overlap">キーを変更</a>できます。複数のキーマップに登録したメニューでは、すべての登録でキーが変わります。</p></li>
+<li><p><strong>Sources</strong> の操作や、オンとオフを切り替える設定は <a class="reference internal" href="stack_key_editor.html"><span class="std std-doc">Stack Key</span></a> に入ります。割り当て先に Stack Key があれば、一覧から選んで末尾に追加できます。</p></li>
+<li><p>数値をマウスで調整できる場合は <strong>Adjust with Mouse</strong> か <strong>Popup Dialog</strong> を選べます。リストから値を選ぶ設定は <strong>Popup Dialog</strong> で開けます。</p></li>
+</ul>
+</div>
+</details></section>
+<section id="map-sources">
+<span id="id4"></span><h2>設定を取り込む<a class="headerlink" href="#map-sources" title="Link to this heading">¶</a></h2>
+<p>左の <strong>Sources</strong> から、ボタンを 1 つずつ取り込んだり、見出しをつかんでパネルごと追加したりできます。</p>
+<section id="map-captured">
+<span id="id5"></span><h3>右クリックで 1 項目を取り込む<a class="headerlink" href="#map-captured" title="Link to this heading">¶</a></h3>
+<p><strong>Object Properties → Viewport Display</strong> の <strong>Wireframe</strong> を右クリックし、<strong>Pie Menu Editor</strong> を選びます。<a class="reference internal" href="context_menu.html"><span class="std std-doc">キャプチャーメニュー</span></a>の先頭に <strong>Display Wire</strong> と表示されます。</p>
+<p><strong>Open Menu Map</strong> からパイを選び、左の <strong>Captured</strong> から右の空きスロットにドラッグします。例では <kbd class="kbd docutils literal notranslate">V</kbd> でパイを開いて試します。</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/capture-wire-poster.webp" src="../_static/images/editors/menu-map/capture-wire.mp4"
+         aria-label="Wireframe を右クリック。取得した Display Wire を右のスロットに配置し、V のパイからワイヤーを表示する。"></video>
+  <figcaption>取り込んだ項目はパイに置いた後も Captured に残ります。 <a href="../_static/images/editors/menu-map/capture-wire.mp4">MP4 · 17秒</a></figcaption>
+</figure><p><kbd class="kbd docutils literal notranslate">Ctrl</kbd>+<kbd class="kbd docutils literal notranslate">Shift</kbd>+<kbd class="kbd docutils literal notranslate">P</kbd> で取得した操作も、<strong>Captured</strong> からスロットやキーにドラッグできます。</p>
+<p>メニューやパネルを開くボタンを取り込むと、左の <strong>Sources</strong> にその中身が表示されることがあります。開く操作自体を追加するには、左上の見出し <strong>Captured</strong> をクリックし、そこにある項目をドラッグします。</p>
+</section>
+<section id="map-shading-panels">
+<span id="id6"></span><h3>パネルを丸ごと並べる<a class="headerlink" href="#map-shading-panels" title="Link to this heading">¶</a></h3>
+<p>パネルの見出しを配置するには、<strong>Settings → GPU Layout → General</strong> の <a class="reference internal" href="settings.html#setting-show-unsupported-fpanel-ui"><span class="std std-ref">Show Experimental Options</span></a> をオンにします。</p>
+<p>3D Viewport を <strong>Solid</strong> にして、左の <strong>Header</strong> で <strong>Shading</strong> 行の右端にあるウィンドウアイコンを押します。<strong>Lighting</strong>、<strong>Color</strong>、<strong>Options</strong> の見出しを、<a class="reference internal" href="vector_menu_editor.html"><span class="std std-doc">Vector Menu</span></a> の右・左・下へ順にドラッグします。</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1480" height="894"
+         poster="../_static/images/editors/menu-map/shading-panels-poster.webp" src="../_static/images/editors/menu-map/shading-panels.mp4"
+         aria-label="Shading の 3 つの見出しを Vector Menu に配置。V で開き、Lighting の球をクリックして MatCap 一覧から赤いメタリックを選ぶと、モデルの見た目が変わる。"></video>
+  <figcaption>Menu Map を閉じ、V で開いた例。Lighting で MatCap を選び、球をクリックするとサムネイルが並びます。 <a href="../_static/images/editors/menu-map/shading-panels.mp4">MP4 · 10秒</a></figcaption>
+</figure></section>
+<section id="map-floating-panels">
+<span id="id7"></span><h3>フローティングパネルから設定を選ぶ<a class="headerlink" href="#map-floating-panels" title="Link to this heading">¶</a></h3>
+<p>別のエディターから取り出した Blender のパネルも、同じウィンドウに浮かべておくと <strong>Floating Panels</strong> に並びます。複数のパネルから、よく使う設定を 1 つのパイに集められます。</p>
+<ol class="arabic simple">
+<li><p><strong>Object Properties</strong> で <strong>Transform</strong>、<strong>Visibility</strong>、<strong>Viewport Display</strong> の<a class="reference internal" href="settings.html#setting-fpanel-entry-appearance"><span class="std std-ref">グリップまたは Open as Floating Panel ボタン</span></a> を順にクリックして、3D Viewport に並べます。</p></li>
+<li><p>3D Viewport で Menu Map を開き、編集するパイを表示します。左上の <strong>＋ → Floating Panels</strong> から <strong>Visibility</strong> を選び、<strong>Selectable</strong> をパイにドラッグします。</p></li>
+<li><p>同じ手順で <strong>Viewport Display</strong> を開き、<strong>In Front</strong> と <strong>Wireframe</strong> を加えます。</p></li>
+</ol>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/floating-panels-poster.webp" src="../_static/images/editors/menu-map/floating-panels.mp4"
+         aria-label="3 枚のパネルを浮かべ、Visibility と Viewport Display から 3 項目を追加。V のパイでワイヤーを表示する。"></video>
+  <figcaption>パイでは Selectable が Disable Selection、Wireframe が Display Wire と表示されます。 <a href="../_static/images/editors/menu-map/floating-panels.mp4">MP4 · 42秒</a></figcaption>
+</figure></section>
+<section id="map-addon-menu">
+<span id="id8"></span><h3>既存のパイメニューから取り込む<a class="headerlink" href="#map-addon-menu" title="Link to this heading">¶</a></h3>
+<ol class="arabic simple">
+<li><p>PME 上部の <strong>Settings</strong> の右にあるウィンドウアイコンで、<a class="reference internal" href="interactive_panels.html#interactive-panels-enable"><span class="std std-ref">Interactive Panels</span></a> をオンにします。</p></li>
+<li><p>Blender 標準のパイメニューやアドオンのパイメニューを開き、赤い <strong>PME Interactive</strong> ボタンをクリックします。</p></li>
+<li><p><strong>Open Menu Map</strong> から取り込み先のメニューを選びます。左の <strong>Sources</strong> に開いたパイから、使いたい項目をスロットへドラッグします。</p></li>
+</ol>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/addon-menu-poster.webp" src="../_static/images/editors/menu-map/addon-menu.mp4"
+         aria-label="MACHIN3tools のパイで赤い PME Interactive ボタンを押し、Viewport Shading に In Front を追加する。"></video>
+  <figcaption>MACHIN3tools の Shading and Overlays から、In Front（前面に表示）を追加した例。 <a href="../_static/images/editors/menu-map/addon-menu.mp4">MP4 · 11秒</a></figcaption>
+</figure><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">左上の ＋ から選べるもの</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text"><strong>Add Source</strong> には、同じウィンドウ内のエディターごとに、現在のモードで選べる取り込み元が並びます。</p>
+<ul class="simple">
+<li><p><strong>Header</strong>　メニュー、スナップ、オーバーレイ、シェーディングなど。</p></li>
+<li><p><strong>Tool Settings / Active Tool</strong>　選択中のツールの設定。</p></li>
+<li><p><strong>Tools / Brushes</strong>　ツールバーのツールや、スカルプト・ペイント用のブラシ。</p></li>
+<li><p><strong>Floating Panels</strong>　今表示している Blender のフローティングパネルやメニュー。</p></li>
+</ul>
+<p class="sd-card-text"><strong>Sources</strong> の上部で見出しをクリックすると取り込み元が切り替わります。各見出しの <strong>×</strong> で閉じます。</p>
+<ul class="simple">
+<li><p><strong>中身を開く</strong>　矢印でサブメニューを展開し、ウィンドウアイコンでパネルを開きます。</p></li>
+<li><p><strong>選択肢を見る</strong>　ヘッダーやメニューでは、<strong>Mode</strong> などの設定の右端にある格子のアイコンをクリックします。パネルでは、設定そのものか、ボタンの並びの左にあるグリップをクリックします。</p></li>
+<li><p><strong>設定を取り込む</strong>　値を 1 つドラッグすると、その値に切り替えるボタンができます。設定全体を取り込むには、<strong>Show as Buttons</strong> または <strong>Show as Dropdown</strong> をドラッグします。</p></li>
+<li><p><strong>パネルごと取り込む</strong>　対応するパネルの見出しをドラッグします。</p></li>
+</ul>
+<p class="sd-card-text">一覧の <strong>✓</strong> は、表示中のメニューで使っている項目の目印です。</p>
+</div>
+</details></section>
+</section>
+<section id="map-arrange">
+<span id="id9"></span><h2>メニューを並べて編集<a class="headerlink" href="#map-arrange" title="Link to this heading">¶</a></h2>
+<section id="map-brushes">
+<span id="g-m"></span><h3>G と M にブラシを振り分ける<a class="headerlink" href="#map-brushes" title="Link to this heading">¶</a></h3>
+<p>Sculpt Mode で <strong>G</strong> を選び、<a class="reference internal" href="#map-multi-select">Shift＋クリック</a>で <strong>M</strong> を追加します。各カード右上の斜めの矢印で両方を展開し、<strong>Clay</strong> を M から G へ移します。</p>
+<p>左の <strong>＋ → Brushes</strong> から G に <strong>Clay Strips</strong> を追加します。そのスロットを <strong>K</strong> の <a class="reference internal" href="#map-symbols">Shift の頂点</a>にドラッグし、<strong>New Stack Key</strong> で確定すると、直接呼び出せます。</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/stack-brushes-ja-poster.webp" src="../_static/images/editors/menu-map/stack-brushes-ja.mp4"
+         aria-label="Clay を M から G に移し、Clay Strips を G と Shift＋K に追加。G の長押しでブラシを選び分ける。"></video>
+  <figcaption>Shift＋K で Clay Strips を使い、G の長押しで Clay、Crease Polish を選んで描きます。 <a href="../_static/images/editors/menu-map/stack-brushes-ja.mp4">MP4 · 31秒</a></figcaption>
+</figure><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">この例の Stack Key を用意する</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p>G と M の <strong>Sculpt</strong> 枠の <strong>＋</strong> から、それぞれ <a class="reference internal" href="stack_key_editor.html"><span class="std std-doc">Stack Key</span></a> を作ります。G に Draw、Crease Polish、Blob、M に Mask、Clay を入れます。Lasso Mask は <strong>Tools</strong> から追加します。</p></li>
+<li><p>G は <strong>Press</strong> で <a class="reference internal" href="stack_key_editor.html#stack-advanced-settings"><span class="std std-ref">Show List on Hold</span></a> をオンにします。長押し中にブラシを指し、キーを離すと選べます。</p></li>
+<li><p>短く押すたびに次へ進むには、<strong>Remember Slot</strong> をオンにし、<strong>Advance On</strong> で <strong>Every Press</strong> を選びます。</p></li>
+</ul>
+</div>
+</details></section>
+<section id="map-extend">
+<span id="id10"></span><h3>ヘッダーのボタンをパイへ移す<a class="headerlink" href="#map-extend" title="Link to this heading">¶</a></h3>
+<p>右上の <strong>Extend</strong> で、ヘッダーに追加したメニューを選びます。上段にそのメニュー、下段にホットキーで開くメニューが並びます。</p>
+<figure class="align-center" id="id20">
+<a class="reference internal image-reference" href="../_images/move-camera.webp"><img alt="上段の Quick Views の Camera を下段の V のパイの右上へ移す。ヘッダーには Frame All が残る。" loading="lazy" src="../_images/move-camera.webp" style="width: 520px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">Camera を V のパイへ移し、ヘッダーには Frame All を残します。</span><a class="headerlink" href="#id20" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Extend の一覧とピン留め</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<figure class="align-default" id="id21">
+<a class="reference internal image-reference" href="../_images/extend.png"><img alt="右上の Extend で、Top Bar の Playback と 3D Viewport ヘッダーの Quick Views をピン留めした状態。" loading="lazy" src="../_images/extend.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text">上段は Top Bar の Playback と 3D Viewport の Quick Views。右端のピンで表示を外せます。</span><a class="headerlink" href="#id21" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+<ul class="simple">
+<li><p>現在のエリアのメニュー、パネル、ヘッダーのほか、Blender 上部の <strong>Top Bar</strong> に追加したメニューも選べます。</p></li>
+<li><p>ヘッダー用の Pop-up Dialog には、1 行目の右端の <strong>＋</strong> から横に追加します。</p></li>
+<li><p>同じメニューをヘッダーとキーの両方から開く場合、中身の変更は両方に反映されます。</p></li>
+<li><p>拡張先の登録・解除や表示順の変更は <a class="reference internal" href="interactive_panels.html"><span class="std std-doc">PME Interactive とエディターの Extend 設定</span></a>で行います。</p></li>
+</ul>
+</div>
+</details></section>
+<section id="map-edit">
+<span id="id11"></span><h3>別のメニューにつなぐ<a class="headerlink" href="#map-edit" title="Link to this heading">¶</a></h3>
+<p>V のパイと F6 のメニューを並べます。<strong>パイの空きスロットから</strong>ドラッグを始めて、<strong>別のメニューの名前</strong>で離します。</p>
+<figure class="align-default" id="id22">
+<a class="reference internal image-reference" href="../_images/link-menu.webp"><img alt="View Controls の右の空きスロットから、右にある View Axis の見出しまでドラッグしてリンクを作る。" loading="lazy" src="../_images/link-menu.webp" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text">View Axis を、V のパイからも F6 からも開けるようになります。</span><a class="headerlink" href="#id22" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>つかむもの</p></th>
+<th class="head"><p>離す場所</p></th>
+<th class="head"><p>結果</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Sources の項目・橙色の登録</p></td>
+<td><p>空きスロット</p></td>
+<td><p>コピーして追加</p></td>
+</tr>
+<tr class="row-odd"><td><p>既存の項目</p></td>
+<td><p>別の位置</p></td>
+<td><p>移動。同じパイでは入れ替え</p></td>
+</tr>
+<tr class="row-even"><td><p>空きスロット</p></td>
+<td><p>別のメニュー名</p></td>
+<td><p>リンクを作成</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>離す前なら <kbd class="kbd docutils literal notranslate">Esc</kbd> または右クリックで取り消せます。確定後の移動は <strong>逆向きにドラッグ</strong>して戻します。</p>
+</section>
+<section id="map-nested">
+<span id="vector-menu"></span><h3>Vector Menu に子メニューを作る<a class="headerlink" href="#map-nested" title="Link to this heading">¶</a></h3>
+<p><a class="reference internal" href="#map-shading-panels">シェーディングの例</a>で、<strong>Lighting</strong> を上に移し、右に <strong>Overlays</strong> を置きます。<strong>Overlays</strong> を右クリックして <strong>New → Vector Menu</strong> を選ぶと、元の項目が子メニューに移ります。</p>
+<p>左の <strong>Header</strong> から <strong>Overlays</strong> を開き、<strong>Geometry</strong>、<strong>Guides</strong>、<strong>Objects</strong> の見出しを子メニューの空きスロットにドラッグします。</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/nested-overlays-poster.webp" src="../_static/images/editors/menu-map/nested-overlays.mp4"
+         aria-label="Overlays を子の Vector Menu にして 3 枚のパネルを配置。V を押したまま MatCap とワイヤーの濃さを変える。"></video>
+  <figcaption>V を押したまま Lighting で MatCap を選び、Overlays に移ってワイヤーの濃さを調整します。 <a href="../_static/images/editors/menu-map/nested-overlays.mp4">MP4 · 49秒</a></figcaption>
+</figure></section>
+</section>
+<section id="map-key-palette">
+<span id="id12"></span><h2>キーの選び方と記号<a class="headerlink" href="#map-key-palette" title="Link to this heading">¶</a></h2>
+<section id="map-multi-select">
+<span id="shift"></span><h3>Shift＋クリックで並べる<a class="headerlink" href="#map-multi-select" title="Link to this heading">¶</a></h3>
+<p><strong>Key Palette</strong> で <strong>G</strong> をクリックします。キーボードの <kbd class="kbd docutils literal notranslate">Shift</kbd> を押したまま、<strong>M</strong> の文字、次に <strong>G</strong> の <a class="reference internal" href="#map-symbols">Shift の頂点</a>（この例では左上）をクリックします。</p>
+<figure class="align-default" id="id23">
+<a class="reference internal image-reference" href="../_images/select-keys.webp"><img alt="Shift を押しながら M の文字と G の左上にある Shift の頂点をクリックすると、上のキャンバスに G、M、Shift＋G が並ぶ。" loading="lazy" src="../_images/select-keys.webp" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text">G、M、Shift＋G の順にキャンバスに並びます。同じ場所をもう一度 Shift＋クリックすると、その列を外せます。</span><a class="headerlink" href="#id23" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="map-symbols">
+<span id="id13"></span><h3>三角形の読み方<a class="headerlink" href="#map-symbols" title="Link to this heading">¶</a></h3>
+<p>右下の独立した点は修飾なしです。使いたい位置が灰色なら、今の表示範囲ではその組み合わせに登録がありません。<strong>Keymap</strong> をオンにすると、Blender の登録も含めて探せます。</p>
+<p><strong>頂点</strong>は修飾キー 1 つ、<strong>辺</strong>は両端の 2 つ、<strong>内側</strong>は 3 つ全部を表します。</p>
+<figure class="pme-overview">
+  <div style="display:flex;align-items:center;justify-content:space-evenly;flex-wrap:wrap;gap:0.5rem;padding:0.8rem;background:#202126;color:#f5f6f8;border-radius:6px">
+    <svg width="400" style="max-width:100%" viewBox="0 0 400 194" role="img" aria-label="G の拡大図。三角形の左上は Shift、左下は Ctrl、右下は Alt。独立した点は修飾なし。">
+      <svg x="110" y="8" width="150" height="150" viewBox="511 188 83 83" overflow="hidden">
+        <image href="../_static/images/editors/menu-map/key-palette.png" width="1320" height="447"/>
+      </svg>
+      <path d="M74 77H124 M74 131H124 M192 143V177H218 M247 131H280" fill="none" stroke="#8fc3fa" stroke-width="2"/>
+      <g fill="currentColor" font-size="18" font-weight="600">
+        <text x="62" y="83" text-anchor="end">Shift</text>
+        <text x="62" y="137" text-anchor="end">Ctrl</text>
+        <text x="229" y="183">Alt</text>
+        <text x="290" y="137">修飾なし</text>
+      </g>
+    </svg>
+    <div style="display:grid;grid-template-columns:auto auto;align-items:center;gap:0.45rem 0.7rem;font-size:0.94rem">
+      <span style="color:#769ef5" aria-hidden="true">●</span><span>PME</span>
+      <span style="color:#ff9408" aria-hidden="true">●</span><span>Blender の登録</span>
+      <span style="color:#a65590" aria-hidden="true">●</span><span>同じ割り当ての重複</span>
+      <span style="color:#12a83a" aria-hidden="true">●</span><span>選択中</span>
+    </div>
+  </div>
+  <figcaption>緑の点が 2 つ。G と Shift＋G を選択した状態です。<a href="../_static/images/editors/menu-map/key-palette.png">キーの並びを見る</a></figcaption>
+</figure>
+<figure class="pme-overview pme-overview--swap">
+  <a href="../_static/images/editors/menu-map/swap-legend.webp">
+    <img src="../_static/images/editors/menu-map/swap-legend.webp" width="596" height="266" loading="lazy" alt="A の左の凡例を押すと Ctrl が上に移り、G の Shift を示す緑の点も左下に移動する。左下の凡例をもう一度押して戻す。">
+  </a>
+  <figcaption>
+    <strong>Shift と Ctrl の位置を入れ替える</strong>
+    A の左にある凡例をクリックします。元に戻すには、左下に移った凡例をもう一度クリックします。キーの割り当ては変わりません。
+  </figcaption>
+</figure>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Key Palette とキーボードの Shift の違い</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p><strong>Key Palette の Shift</strong> をオンにして G をクリックすると、Shift＋G だけを表示します。Ctrl、Alt、OS も同じように選べます。</p></li>
+<li><p><strong>キーボードの Shift</strong> は複数選択に使います。文字の部分をクリックすると、Key Palette でオンにした修飾キーが使われます。何もオンにしていなければ修飾なしです。</p></li>
+<li><p>キーの上をドラッグすると、通過したキーの割り当てが順に表示されます。</p></li>
+</ul>
+</div>
+</details></section>
+<section id="map-overlap">
+<span id="id14"></span><h3>重複を見つけてキーを移す<a class="headerlink" href="#map-overlap" title="Link to this heading">¶</a></h3>
+<p>キャンバスに <strong>J</strong> と <strong>L</strong> を並べ、L の <strong>Views</strong> の見出しを J の <strong>Object Mode</strong> 枠へドラッグします。J に 2 つのパイが重なり、右下の点が赤紫に変わります。</p>
+<p><strong>Views</strong> を L の <strong>Empty</strong> の上で少し止め、開いた <strong>Object Mode</strong> 枠で離します。J の点が青に戻ります。</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/overlap-poster.webp" src="../_static/images/editors/menu-map/overlap.mp4"
+         aria-label="Views を J に重ね、L の Empty を展開して Object Mode に戻す。下の小窓で J の点が青、赤紫、青と変わる。"></video>
+  <figcaption>小窓では J の選択を外したときの色を示しています。実行される操作は探索順や条件によって変わります。 <a href="../_static/images/editors/menu-map/overlap.mp4">MP4 · 13秒</a></figcaption>
+</figure></section>
+<section id="map-key-list">
+<span id="id15"></span><h3>キーごとの割り当て一覧<a class="headerlink" href="#map-key-list" title="Link to this heading">¶</a></h3>
+<p>キーにポインターを置き、<strong>右下に現れるボタン</strong>を押すと、修飾キー付きの操作も一緒に表示されます。右上の角をドラッグすると一覧が広がります。</p>
+<figure class="pme-overview pme-demo pme-demo--keys">
+  <video controls muted loop playsinline preload="none" width="1020" height="826"
+         poster="../_static/images/editors/menu-map/key-list-poster.webp" src="../_static/images/editors/menu-map/key-list.mp4"
+         aria-label="Z の右下から割り当て一覧を開き、右上の角をドラッグして 8 行に広げる。Shading の三本線を押し、左の Sources にパイを開く。"></video>
+  <figcaption>Z の一覧で Shading の三本線をクリックすると、左の Sources にパイの中身が開きます。 <a href="../_static/images/editors/menu-map/key-list.mp4">MP4 · 7秒</a></figcaption>
+</figure><p>行を直接スロットへドラッグして取り込めます。<strong>Others</strong> には別の場所の登録が並びます。</p>
+</section>
+</section>
+<section id="map-contexts">
+<span id="id16"></span><h2>場所ごとの割り当て<a class="headerlink" href="#map-contexts" title="Link to this heading">¶</a></h2>
+<section id="x">
+<h3>グラフとチャンネル欄の X<a class="headerlink" href="#x" title="Link to this heading">¶</a></h3>
+<p>Graph Editor で <strong>X</strong> を選び、右の <strong>Contexts</strong> で <strong>Graph Editor · Channels</strong> をピン留めします。</p>
+<figure class="pme-overview pme-overview--route">
+  <a href="../_static/images/editors/menu-map/channels.png" aria-label="Graph Editor の X と Channels の割り当てを原寸で見る">
+    <svg viewBox="-155 65 1110 686" style="width:100%;display:block;border-radius:6px;background:#27272a" role="img" aria-label="X の太い実線は最初の候補 Markers まで。破線と細い曲線は次の候補 Graph Editor へ。Empty は登録なし。右の Channels は別の領域。">
+      <image href="../_static/images/editors/menu-map/channels.png" width="1250" height="818"/>
+      <g stroke="#80c2ff" stroke-width="2.5" fill="none">
+        <path d="M75 247H137 M75 438H162 M75 650H262V594 M762 146H909V226"/>
+        <g fill="#80c2ff" stroke="#202126" stroke-width="2">
+          <circle cx="137" cy="247" r="6"/><circle cx="162" cy="438" r="6"/>
+          <circle cx="262" cy="594" r="6"/><circle cx="909" cy="226" r="6"/>
+        </g>
+      </g>
+      <g font-size="24" font-weight="600" fill="#95d1ff">
+        <text x="-128" y="237">太い実線</text>
+        <text x="-128" y="428">破線と曲線</text>
+        <text x="-128" y="640">Empty</text>
+        <text x="533" y="136">ピン留め</text>
+      </g>
+      <g font-size="23" fill="#f0f3f6">
+        <text x="-128" y="274">最初の候補</text>
+        <text x="-128" y="465">次の候補</text>
+        <text x="-128" y="677">登録なし</text>
+        <text x="533" y="173">別の領域</text>
+      </g>
+    </svg>
+  </a>
+  <figcaption>左は Markers、Graph Editor の順に X の候補をたどります。右の Channels はチャンネル欄にポインターを置いたときの登録です。<a href="../_static/images/editors/menu-map/channels.png">原寸で見る</a></figcaption>
+</figure>
+<p>縦の線は Blender がキーマップを調べる順番です。先の候補が入力を処理しなければ次へ進みます。実際に動く操作は選択状態やツールにもよるので、変更後はその場所でキーを試します。</p>
+<p>チャンネル欄だけにメニューを作るには、右の <strong>Animation Channels</strong> 枠の <strong>＋</strong> を使います。</p>
+</section>
+<section id="h">
+<h3>オブジェクトとボーンの H<a class="headerlink" href="#h" title="Link to this heading">¶</a></h3>
+<p>オブジェクト用の「隠す」をポーズ用のパイに入れても、ボーンは隠れません。Pose Mode で <strong>H</strong> を選び、<strong>Pose</strong> 枠の橙色の <strong>Hide Selected</strong> を取り込みます。</p>
+<figure class="align-center" id="id24">
+<a class="reference internal image-reference" href="../_images/copy-hide.webp"><img alt="Pose の Hide Selected を Bone Visibility の左の空きスロットにドラッグする。" loading="lazy" src="../_images/copy-hide.webp" style="width: 414px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">ボーン用の操作が追加されます。元のキーマップ登録も残ります。</span><a class="headerlink" href="#id24" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">別のモードやエディターを並べる</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<figure class="align-default" id="id25">
+<a class="reference internal image-reference" href="../_images/contexts.png"><img alt="H の左列は Pose Mode の Hide Selected、右列はピン留めした Object Mode の Hide Objects。" loading="lazy" src="../_images/contexts.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text">同じ H でも、左の Pose では pose.hide、右の Object Mode では object.hide_view_set が登録されています。メッシュの Edit Mode では mesh.hide です。</span><a class="headerlink" href="#id25" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+<ul class="simple">
+<li><p><strong>In This Window</strong>　開いているエリアや領域の名前を押すと、縦の線を表示する場所が切り替わります。今の場所と並べるには、行にカーソルを載せて、右端に出るピンを押します。</p></li>
+<li><p><strong>Other Contexts / Other Editors</strong>　別のモードやエディターの行を押すと右に追加し、再度押すと外します。</p></li>
+<li><p><strong>Show All</strong>　登録のない場所も表示します。<strong>Empty</strong> を展開すると、登録先のキーマップを選べます。</p></li>
+<li><p><strong>Blender +N</strong>　今の列とピン留めを残し、ほかのキーマップの登録も右に並べます。<strong>Current Context</strong> で元に戻ります。</p></li>
+</ul>
+<p class="sd-card-text">青と橙の数字は PME と Blender の登録数です。Pie Menu や Vector Menu では小さな点が各方向の使用状況を示します。<a class="reference internal" href="../reference/keymap_guide.html"><span class="std std-doc">キーマップの選び方</span></a>も参照してください。</p>
+</div>
+</details></section>
+<section id="id17">
+<h3>折りたたまれたキーマップに移す<a class="headerlink" href="#id17" title="Link to this heading">¶</a></h3>
+<p>移動先のキーマップが隠れているときは、メニューの見出しを <strong>Empty</strong> の上で少し止めます。展開された枠から登録先を選び、そこで離します。</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/empty-keymap-poster.webp" src="../_static/images/editors/menu-map/empty-keymap.mp4"
+         aria-label="H の Visibility を J の Empty の上で止め、展開した Object Mode 枠にドロップする。"></video>
+  <figcaption>Visibility を H から J へ移した例。H には Blender の Hide Objects が残ります。 <a href="../_static/images/editors/menu-map/empty-keymap.mp4">MP4 · 5秒</a></figcaption>
+</figure></section>
+</section>
+<section id="map-links">
+<span id="id18"></span><h2>リンク先と呼び出し元<a class="headerlink" href="#map-links" title="Link to this heading">¶</a></h2>
+<p>キーの列でメニューの縮小図をクリックすると、子メニューへのリンクが矢印で表示されます。<kbd class="kbd docutils literal notranslate">Backspace</kbd> で前の表示に戻ります。</p>
+<figure class="align-default" id="id26">
+<a class="reference internal image-reference" href="../_images/menu-links.png"><img alt="中央の View Controls から左の Visibility と右の View Axis に矢印が伸びる。View Axis には Front、Right、Top が並ぶ。" loading="lazy" src="../_images/menu-links.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text">中央の View Controls から、左の Visibility と右の <a class="reference internal" href="#map-edit">View Axis</a> を開けます。</span><a class="headerlink" href="#id26" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>呼び出し元を調べるときは、メニュー名を右クリックし、<strong>Referenced by</strong> の下に並ぶ参照元を選びます。</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">複数の親メニューや条件分岐を表示する</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">PME の一覧で <strong>Select Mode</strong> を使い、複数選択して Menu Map を開きます。共通の子メニューには、それぞれの親から矢印が集まります。<a class="reference internal" href="context_router_editor.html"><span class="std std-doc">Context Router</span></a> では条件ごとの行き先をたどれます。</p>
+</div>
+</details></section>
+<section id="map-controls">
+<span id="id19"></span><h2>操作早見表<a class="headerlink" href="#map-controls" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>操作</p></th>
+<th class="head"><p>動作</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>中ボタン</p></td>
+<td><p>ドラッグでキャンバスを移動。余白では左ボタンも可</p></td>
+</tr>
+<tr class="row-odd"><td><p>ホイール</p></td>
+<td><p>拡大・縮小。展開したカード内ではその中だけを操作</p></td>
+</tr>
+<tr class="row-even"><td><p><kbd class="kbd docutils literal notranslate">Home</kbd> / <strong>Fit</strong></p></td>
+<td><p>全体を画面に収める</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Tips</strong> / <strong>Jumps</strong></p></td>
+<td><p>説明の表示 / 画面外への移動ラベルを切り替える</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>* Save Preferences</strong></p></td>
+<td><p>メニューを含む Blender の設定をすべて保存する。未保存の変更があるときだけ表示（日本語では「プリファレンスを保存」）</p></td>
+</tr>
+<tr class="row-odd"><td><p><kbd class="kbd docutils literal notranslate">Backspace</kbd></p></td>
+<td><p>前の表示に戻る</p></td>
+</tr>
+<tr class="row-even"><td><p><kbd class="kbd docutils literal notranslate">Esc</kbd></p></td>
+<td><p>Menu Map を閉じる。ドラッグ中はその操作だけ取り消す</p></td>
+</tr>
+<tr class="row-odd"><td><p>右クリック</p></td>
+<td><p>項目の操作メニューを開く。余白では Menu Map を閉じる</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">右クリックで編集・削除する</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p><strong>スロット</strong>　<strong>Edit Slot</strong> で編集。パイの 1 方向を空きに戻すには <strong>Clear</strong>、一覧から 1 項目を消すには <strong>Remove Slot</strong> を選びます。空きスロットからはサブメニューの作成やリンクもできます。</p></li>
+<li><p><strong>メニュー名</strong>　マウスのアイコンが付いた <strong>Assign Hotkey</strong> または <strong>Edit Hotkey</strong> でキーを設定します。有効・無効を切り替えたり、<strong>Remove Menu</strong> で参照元を確認してメニュー全体を削除したりできます。</p></li>
+<li><p><strong>橙色の登録</strong>　<strong>Copy Python Command</strong> で操作と引数をコピーします。</p></li>
+</ul>
+</div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">表示領域とキーボードを調整する</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p>左右の三角ボタンで開閉し、境界をドラッグして幅を変えます。<strong>Key Palette</strong> はタブで開閉し、上辺で大きさを変えます。</p></li>
+<li><p>キーの割り当て一覧は上辺で高さ、角で縦横の大きさを調整できます。ホイール、2 本指スクロール、右のスクロールバーで行を送れます。</p></li>
+<li><p>展開したカードは右下の角でサイズを変更し、中ボタンドラッグで中身を動かせます。</p></li>
+<li><p><strong>F1–12 / F13–24</strong> で最上段を切り替えます。右端にはマウスボタンとホイールがあります。</p></li>
+<li><p>下端の <strong>Keymap</strong> で Blender の登録を表示・非表示にできます。<strong>User Defined</strong> は追加、<strong>User Modified</strong> は変更、<strong>Add-on</strong> はアドオンによる登録です。</p></li>
+</ul>
+</div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">編集画面・再開・取り消し</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p>メニューのつながりを表示中に、スロットをクリックすると編集画面、メニュー名をクリックすると PME エディターが開きます。Preferences でスロットを編集した場合は <strong>OK</strong> または <strong>Cancel</strong> で地図に戻ります。</p></li>
+<li><p>左上の家のアイコンでホームに戻り、<strong>Search Menus</strong> で検索、<strong>New Menu</strong> で新規作成、<strong>Resume</strong> で直前の作業を再開できます。</p></li>
+<li><p>別のウィンドウを前面にすると閉じます。開いたままにするには <a class="reference internal" href="settings.html#setting-menu-map-keep-open"><span class="std std-ref">Keep Open When Window Is Inactive</span></a> をオンにします。同じ Blender セッションで同じエリアから開き直すと、直前の表示に戻れます。</p></li>
+<li><p>確定したメニュー間の移動は Blender の <kbd class="kbd docutils literal notranslate">Ctrl</kbd>+<kbd class="kbd docutils literal notranslate">Z</kbd> では戻せません。移動先から元の位置へドラッグしてください。</p></li>
+</ul>
+</div>
+</details><p>画面例は Blender 5.2 の標準キーマップに説明用の PME メニューを追加して撮影しました。既存のパイメニューから取り込む例では MACHIN3tools 1.14.1 を併用しています。</p>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="../reference/hotkey_modes.html">
+              <div class="page-info">
+                <div class="context">
+                  <span>Next</span>
+                </div>
+                <div class="title">Hotkey Mode</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          <a class="prev-page" href="editor_common_elements.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Previous</span>
+                </div>
+                
+                <div class="title">エディターの共通要素</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2025, Pluglug and contributors
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Menu Map</a><ul>
+<li><a class="reference internal" href="#map-open">開き方</a></li>
+<li><a class="reference internal" href="#z">Z から自分のパイを作る</a></li>
+<li><a class="reference internal" href="#map-assign">キーにドラッグして割り当てる</a></li>
+<li><a class="reference internal" href="#map-sources">設定を取り込む</a><ul>
+<li><a class="reference internal" href="#map-captured">右クリックで 1 項目を取り込む</a></li>
+<li><a class="reference internal" href="#map-shading-panels">パネルを丸ごと並べる</a></li>
+<li><a class="reference internal" href="#map-floating-panels">フローティングパネルから設定を選ぶ</a></li>
+<li><a class="reference internal" href="#map-addon-menu">既存のパイメニューから取り込む</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#map-arrange">メニューを並べて編集</a><ul>
+<li><a class="reference internal" href="#map-brushes">G と M にブラシを振り分ける</a></li>
+<li><a class="reference internal" href="#map-extend">ヘッダーのボタンをパイへ移す</a></li>
+<li><a class="reference internal" href="#map-edit">別のメニューにつなぐ</a></li>
+<li><a class="reference internal" href="#map-nested">Vector Menu に子メニューを作る</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#map-key-palette">キーの選び方と記号</a><ul>
+<li><a class="reference internal" href="#map-multi-select">Shift＋クリックで並べる</a></li>
+<li><a class="reference internal" href="#map-symbols">三角形の読み方</a></li>
+<li><a class="reference internal" href="#map-overlap">重複を見つけてキーを移す</a></li>
+<li><a class="reference internal" href="#map-key-list">キーごとの割り当て一覧</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#map-contexts">場所ごとの割り当て</a><ul>
+<li><a class="reference internal" href="#x">グラフとチャンネル欄の X</a></li>
+<li><a class="reference internal" href="#h">オブジェクトとボーンの H</a></li>
+<li><a class="reference internal" href="#id17">折りたたまれたキーマップに移す</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#map-links">リンク先と呼び出し元</a></li>
+<li><a class="reference internal" href="#map-controls">操作早見表</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="../_static/documentation_options.js?v=a1c8c85a"></script>
+    <script src="../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/translations.js?v=4755f45a"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    </body>
+</html>

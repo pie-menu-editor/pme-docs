@@ -1,0 +1,1065 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Hotkey Mode" href="../reference/hotkey_modes.html"><link rel="prev" title="Common Editor Elements" href="editor_common_elements.html">
+        <link rel="canonical" href="https://docs.pie-menu-editor.com/editors/menu_map.html">
+
+    <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
+        <title>Menu Map - Pie Menu Editor 2.5 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=f6139fca" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/editor-overview.css?v=5840019f" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/hotkey-modes.css?v=682cae44" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  --color-brand-primary: #0d82d0;
+  --color-brand-content: #0d82d0;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #88c0d0;
+  --color-brand-content: #88c0d0;
+  --color-background-primary: #2e3440;
+  --color-background-secondary: #3b4252;
+  --color-background-hover: #434c5e;
+  --color-background-border: #4c566a;
+  --color-foreground-primary: #eceff4;
+  --color-foreground-secondary: #d8dee9;
+  --color-foreground-muted: #aeb7c5;
+  --color-link: #88c0d0;
+  --color-link-underline: #81a1c1;
+  --color-card-background: #3b4252;
+  --color-card-border: #4c566a;
+  --color-sidebar-background: #2b303b;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #88c0d0;
+  --color-brand-content: #88c0d0;
+  --color-background-primary: #2e3440;
+  --color-background-secondary: #3b4252;
+  --color-background-hover: #434c5e;
+  --color-background-border: #4c566a;
+  --color-foreground-primary: #eceff4;
+  --color-foreground-secondary: #d8dee9;
+  --color-foreground-muted: #aeb7c5;
+  --color-link: #88c0d0;
+  --color-link-underline: #81a1c1;
+  --color-card-background: #3b4252;
+  --color-card-border: #4c566a;
+  --color-sidebar-background: #2b303b;
+  
+      }
+    }
+  }
+</style>
+
+<script type="text/javascript">
+    (function () {
+        if (window.__PMEBeaconInitialized) {
+            return;
+        }
+
+        window.__PMEBeaconInitialized = true;
+
+        !function(e,t,n){function a(){var e=t.getElementsByTagName("script")[0],n=t.createElement("script");n.type="text/javascript",n.async=!0,n.src="https://beacon-v2.helpscout.net",e.parentNode.insertBefore(n,e)}if(e.Beacon=n=function(t,n,a){e.Beacon.readyQueue.push({method:t,options:n,data:a})},n.readyQueue=[],"complete"===t.readyState)return a();e.attachEvent?e.attachEvent("onload",a):e.addEventListener("load",a,!1)}(window,document,window.Beacon||function(){});
+        window.Beacon('init', 'e458ab6a-6436-4e96-a0b6-038336504b24');
+        window.Beacon('config', {
+            display: {
+                style: 'manual'
+            }
+        });
+
+        window.PMEDocs = window.PMEDocs || {};
+        window.PMEDocs.beaconPrefillTemplates = {
+            supportRequest: [
+                'Summary:',
+                '- What went wrong?',
+                '',
+                'Steps to reproduce:',
+                '1.',
+                '2.',
+                '3.',
+                '',
+                'What happened:',
+                '- Describe the actual result.',
+                '',
+                'Environment:',
+                '- Blender version:',
+                '- PME version:',
+                '- OS:',
+                '',
+                'Attachments:',
+                '- PME setup JSON:',
+                '- Console output / screenshot:',
+                '- Small .blend file (if relevant):',
+                '',
+                'Additional notes:',
+                '- Anything else that may help.'
+            ].join('\n')
+        };
+
+        window.PMEDocs.openSupportBeacon = function (event, templateName) {
+            if (event) {
+                event.preventDefault();
+            }
+
+            if (typeof window.Beacon === 'function') {
+                const prefillText = window.PMEDocs.beaconPrefillTemplates[templateName];
+                if (prefillText) {
+                    window.Beacon('prefill', {
+                        text: prefillText
+                    });
+                }
+
+                window.Beacon('open');
+                window.Beacon('navigate', '/ask/message/');
+                return false;
+            }
+
+            return true;
+        };
+
+        document.addEventListener('click', function (event) {
+            const trigger = event.target.closest('[data-beacon-open]');
+            if (!trigger) {
+                return;
+            }
+
+            window.PMEDocs.openSupportBeacon(event, trigger.dataset.beaconTemplate);
+        });
+    }());
+</script></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../index.html"><div class="brand">Pie Menu Editor 2.5 documentation</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+  
+  <span class="sidebar-brand-text">Pie Menu Editor 2.5 documentation</span>
+  
+</a><form class="sidebar-search-container" method="get" action="../search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/basic_pie_menu.html">Create Your First Pie Menu</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../reference/examples.html">Examples &amp; Ideas</a><input aria-label="Toggle navigation of Examples &amp; Ideas" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../reference/scripting_workflow.html">Code Examples</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Editors</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="editor_common_elements.html">Common Editor Elements</a></li>
+<li class="toctree-l1 current current-page"><a class="current reference internal" href="#">Menu Map</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/hotkey_modes.html">Hotkey Mode</a></li>
+<li class="toctree-l1"><a class="reference internal" href="pie_menu_editor.html">Pie Menu Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="vector_menu_editor.html">Vector Menu Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="regular_menu_editor.html">Regular Menu Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="popup_dialog_editor.html">Popup Dialog Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="floating_panel_editor.html">Floating Panel Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sticky_key_editor.html">Sticky Key Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="stack_key_editor.html">Stack Key Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="macro_operator_editor.html">Macro Operator Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="modal_operator_editor.html">Modal Operator Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="property_editor.html">Property Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="property_stack_editor.html">Property Stack Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="context_router_editor.html">Context Router Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="side_panel_editor.html">Side Panel Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="hiding_unused_panels.html">Hiding Unused Panels</a></li>
+<li class="toctree-l1"><a class="reference internal" href="interactive_panels.html">Interactive Panels and Extend Panel</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ui_customization.html">UI Customization</a></li>
+<li class="toctree-l1"><a class="reference internal" href="context_menu.html">Capture Menu</a></li>
+<li class="toctree-l1"><a class="reference internal" href="custom_icons.html">Custom Icons</a></li>
+<li class="toctree-l1"><a class="reference internal" href="settings.html">Settings</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Scripting</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../reference/command_text.html">Writing and Running Code</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/scripting.html">Scripting Reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/gpulayout.html">GPULayout Members</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/script_management.html">Managing Scripts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/bundled_utilities.html">Bundled Utilities</a></li>
+<li class="toctree-l1"><a class="reference internal" href="context_browser.html">Context Browser</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Authoring API</span></p>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../reference/authoring/index.html">Overview</a><input aria-label="Toggle navigation of Overview" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/concepts.html">Concepts</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/results.html">Results and guards</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/menus.html">Menus</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/slots.html">Slots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/layout.html">Layout rows and panels</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/settings.html">Menu type settings</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/hotkeys.html">Hotkeys</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/property.html">Property</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/property_stack.html">Property Stack</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/router.html">Context Router</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/export_validate.html">Export, import and validation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/resources.html">Resources</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/execution.html">Execution, user properties and identity</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../reference/authoring/recipes/index.html">Recipes</a><input aria-label="Toggle navigation of Recipes" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/layout_build_panel_rows.html">Build a panel from a list of rows</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/property_stack_new.html">Author a Property Stack and show its state</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/property_switch.html">Turn a setting into a Property switch</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/router_add_branch.html">Add a Router branch and edit its condition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/slots_link_child_menu.html">Link a child menu and keep its icon flags</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../reference/keymap_guide.html">Choosing a Keymap</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/keymap_duplicates.html">Keymap Conflicts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/poll_method.html">Poll Method</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/terminology.html">Glossary</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/file_locations.html">File Locations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/boot_options.html">Boot Options</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/developer_options.html">Developer Options</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/original_author_videos.html">Video Tutorials</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Support</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../support_community/faq.html">FAQ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../support_community/faq.html#known-issues">Known Issues</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../support_community/get_support.html">Support</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../support_community/changelog.html">Change Log</a></li>
+</ul>
+
+</div>
+</div>
+<nav class="documentation-languages" aria-label="Language">
+  
+  <a href="menu_map.html" lang="en" hreflang="en" aria-label="English" title="English" aria-current="true"><span aria-hidden="true">🇺🇸</span></a>
+  
+  <a href="../ja/editors/menu_map.html" lang="ja" hreflang="ja" aria-label="日本語" title="日本語"><span aria-hidden="true">🇯🇵</span></a>
+  
+</nav>
+<script>
+(() => {
+  const links = [...document.querySelectorAll('.documentation-languages a')];
+  const targets = links.map(link => link.getAttribute('href'));
+  function syncFragment() {
+    links.forEach((link, index) => { link.href = targets[index] + window.location.hash; });
+  }
+  syncFragment();
+  window.addEventListener('hashchange', syncFragment);
+})();
+</script>
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="view-this-page">
+  <a class="muted-link" href="../_sources/editors/menu_map.md.txt" title="View this page">
+    <svg><use href="#svg-eye"></use></svg>
+    <span class="visually-hidden">View this page</span>
+  </a>
+</div>
+<div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="menu-map">
+<span id="id1"></span><h1>Menu Map<a class="headerlink" href="#menu-map" title="Link to this heading">¶</a></h1>
+<p><strong>Menu Map</strong> lets you find a menu by the key you press and edit it right where you work in Blender. You can also <a class="reference internal" href="#map-assign">drag a button or brush straight onto a key</a> to give it a shortcut.</p>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.4: </span>Added Menu Map to inspect and reorganize links and references across menus on one map.</p>
+</div>
+<div class="versionchanged">
+<p><span class="versionmodified changed">Changed in version 2.5: </span>Added direct launch from <kbd class="kbd docutils literal notranslate">F3</kbd> and PME Interactive, <strong>Key Palette</strong>, drag-and-drop from <strong>Sources</strong>, <strong>Extend</strong> editing, and the other workflows shown on this page.</p>
+</div>
+<figure class="pme-overview pme-overview--map">
+  <div class="pme-overview__image">
+    <img src="../_static/images/editors/menu-map/overview.png" width="2803" height="1834" alt="Menu Map in Sculpt Mode with G and M side by side. Select keys below, drag brushes in from the left, and pin other modes on the right.">
+    <a class="pme-overview__spot" style="--x:9.5%;--y:67.2%;--w:81%;--h:30%" href="#map-key-palette">
+      <span class="pme-overview__number">1&ensp;Key Palette</span>
+      <span class="pme-overview__tip"><strong>Find a menu by hotkey</strong>Select G, then Shift-click M to show both keys.</span>
+    </a>
+    <a class="pme-overview__spot" style="--x:2.3%;--y:5%;--w:17%;--h:61.5%" href="#map-sources">
+      <span class="pme-overview__number">2&ensp;Sources</span>
+      <span class="pme-overview__tip"><strong>Add items from Blender</strong>Drag brushes, tools, and panel settings onto the canvas.</span>
+    </a>
+    <a class="pme-overview__spot" style="--x:22%;--y:7.7%;--w:55.5%;--h:54%" href="#map-arrange">
+      <span class="pme-overview__number">3&ensp;Canvas</span>
+      <span class="pme-overview__tip"><strong>Edit menus side by side</strong>Expand both menus to drag slots between them. Orange rows show Blender bindings.</span>
+    </a>
+    <a class="pme-overview__spot pme-overview__spot--right" style="--x:80.2%;--y:5.8%;--w:19.2%;--h:47%" href="#map-contexts">
+      <span class="pme-overview__number">4&ensp;Contexts</span>
+      <span class="pme-overview__tip"><strong>Check a key in other contexts</strong>Pin other modes and editors here. Look under Extend above for menus you've added to Blender's interface.</span>
+    </a>
+  </div>
+  <figcaption><span>Hover over a region for a tip.</span> Select a number to jump to its instructions. <a href="../_static/images/editors/menu-map/overview.png">View full size</a></figcaption>
+</figure>
+<script defer src="../_static/menu-map-demos.js"></script><section id="map-open">
+<span id="open-menu-map"></span><h2>Open Menu Map<a class="headerlink" href="#map-open" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>In your current editor</strong>, press <kbd class="kbd docutils literal notranslate">F3</kbd>, search for <strong>Menu Map</strong>, and run it. You can also assign it a shortcut.</p></li>
+<li><p><strong>From a menu or panel</strong>, choose <strong>Open Menu Map</strong> in <a class="reference internal" href="interactive_panels.html"><span class="std std-doc">PME Interactive</span></a> or the <a class="reference internal" href="context_menu.html"><span class="std std-doc">Capture Menu</span></a>.</p></li>
+<li><p><strong>From the PME editor</strong>, click <strong>Menu Map</strong> to see the selected menu and its <a class="reference internal" href="#map-links">links to other menus</a>.</p></li>
+</ul>
+</section>
+<section id="make-your-own-shading-pie-for-z">
+<h2>Make your own shading pie for Z<a class="headerlink" href="#make-your-own-shading-pie-for-z" title="Link to this heading">¶</a></h2>
+<p>Start in Object Mode in the 3D Viewport. You’ll take <strong>Wireframe</strong> and <strong>Solid</strong> from Blender’s default shading pie.</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1480" height="826"
+         poster="../_static/images/editors/menu-map/open-shading-poster.webp" src="../_static/images/editors/menu-map/open-shading.mp4"
+         aria-label="Open Shading from Z, create a Pie Menu with the plus button in 3D View, then drag Wireframe to the left slot and Solid to the right."></video>
+  <figcaption>The new pie puts two frequently used shading modes on Z. <a href="../_static/images/editors/menu-map/open-shading.mp4">MP4 · 9 s</a></figcaption>
+</figure><ol class="arabic">
+<li><p>Select <strong>Z</strong> in the <strong>Key Palette</strong> at the bottom. Click the three lines at the right end of the orange <strong>Shading</strong> row.</p>
+<p><strong>To keep your current Z shortcut</strong>, select another key now. Shading stays open on the left.</p>
+</li>
+<li><p>In the selected key’s <strong>3D View</strong> box, choose <strong>+ → Pie Menu</strong>. Click the new menu’s thumbnail (<strong>Z 3D View</strong> in this example).</p></li>
+<li><p>From <strong>Shading</strong> on the left, drag <strong>Wireframe</strong> to the empty left slot of the pie and <strong>Solid</strong> to the right.</p></li>
+</ol>
+</section>
+<section id="map-assign">
+<span id="drag-an-item-onto-a-key"></span><h2>Drag an item onto a key<a class="headerlink" href="#map-assign" title="Link to this heading">¶</a></h2>
+<p>Look for <a class="reference internal" href="#map-symbols">gray marks</a> on the <strong>Key Palette</strong> at the bottom. Drop an item on the shortcut you want, check the key and keymap in <strong>Assign Hotkey</strong>, then click <strong>OK</strong>.</p>
+<div class="sd-tab-set docutils">
+<input checked="checked" id="sd-tab-item-0" name="sd-tab-set-0" type="radio">
+<label aria-controls="sd-tab-item-0-content" class="sd-tab-label" for="sd-tab-item-0">
+Lighting</label><div class="sd-tab-content docutils" id="sd-tab-item-0-content">
+<p>Set the 3D Viewport to <strong>Material Preview</strong> and turn off <strong>Scene World</strong>. On the left, open <strong>Header → Shading</strong>. Drag <strong>Rotation</strong> under <strong>Lighting</strong> onto <strong>J</strong> and choose <strong>Adjust with Mouse</strong>.</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/assign-rotation-poster.webp" src="../_static/images/editors/menu-map/assign-rotation.mp4"
+         aria-label="Drop Rotation on J, choose Adjust with Mouse, then hold J and move the mouse to rotate the light."></video>
+  <figcaption>Hold J and move the mouse. Release J when the reflection is where you want it. <a href="../_static/images/editors/menu-map/assign-rotation.mp4">MP4 · 16 s</a></figcaption>
+</figure></div>
+<input id="sd-tab-item-1" name="sd-tab-set-0" type="radio">
+<label aria-controls="sd-tab-item-1-content" class="sd-tab-label" for="sd-tab-item-1">
+Brushes</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content">
+<p>In Sculpt Mode, expand the <a class="reference internal" href="#map-brushes">Stack Key on G</a>. Drag <strong>Clay</strong>, <strong>Clay Strips</strong>, and <strong>Crease Polish</strong> onto the <a class="reference internal" href="#map-symbols">Shift corners</a> of <strong>J</strong>, <strong>K</strong>, and <strong>L</strong>, respectively. Confirm <strong>New Stack Key</strong> after each drop.</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/stack-shortcuts-poster.webp" src="../_static/images/editors/menu-map/stack-shortcuts.mp4"
+         aria-label="Drop three brushes from G onto the Shift corners of J, K, and L, then try each brush."></video>
+  <figcaption>All three brushes stay on G. The clip skips the confirmation for each drop. <a href="../_static/images/editors/menu-map/stack-shortcuts.mp4">MP4 · 15 s</a></figcaption>
+</figure></div>
+<input id="sd-tab-item-2" name="sd-tab-set-0" type="radio">
+<label aria-controls="sd-tab-item-2-content" class="sd-tab-label" for="sd-tab-item-2">
+Actions</label><div class="sd-tab-content docutils" id="sd-tab-item-2-content">
+<p>In Object Mode, select <strong>H</strong>. Drag the orange <strong>Hide Objects</strong> entry from the canvas onto <strong>V</strong> and confirm <strong>New Stack Key</strong>. The first slot holds the action and its arguments.</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/copy-binding-poster.webp" src="../_static/images/editors/menu-map/copy-binding.mp4"
+         aria-label="Drag Hide Objects from H to V in Object Mode and confirm the new Stack Key."></video>
+  <figcaption>V now hides objects too. Blender’s original H shortcut still works. <a href="../_static/images/editors/menu-map/copy-binding.mp4">MP4 · 5 s</a></figcaption>
+</figure></div>
+</div>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">What else can I drop on a key?</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p>Drag a <strong>PME menu heading</strong> onto another key to <a class="reference internal" href="#map-overlap">move the shortcut</a> without changing its keymaps. If the menu uses more than one keymap, the shortcut changes in all of them.</p></li>
+<li><p>Actions and on/off settings from <strong>Sources</strong> go into a <a class="reference internal" href="stack_key_editor.html"><span class="std std-doc">Stack Key</span></a>. If the shortcut already has a Stack Key, select it in the list to append the item.</p></li>
+<li><p>For numbers you can adjust by dragging, choose <strong>Adjust with Mouse</strong> or <strong>Popup Dialog</strong>. A setting with a list of choices can open in a <strong>Popup Dialog</strong>.</p></li>
+</ul>
+</div>
+</details></section>
+<section id="map-sources">
+<span id="add-items-from-blender"></span><h2>Add items from Blender<a class="headerlink" href="#map-sources" title="Link to this heading">¶</a></h2>
+<p>In <strong>Sources</strong> on the left, drag an individual button or grab a heading to add a whole panel.</p>
+<section id="map-captured">
+<span id="right-click-to-capture-one-setting"></span><h3>Right-click to capture one setting<a class="headerlink" href="#map-captured" title="Link to this heading">¶</a></h3>
+<p>In <strong>Object Properties → Viewport Display</strong>, right-click <strong>Wireframe</strong> and choose <strong>Pie Menu Editor</strong>. Look for <strong>Display Wire</strong> at the top of the <a class="reference internal" href="context_menu.html"><span class="std std-doc">Capture Menu</span></a>.</p>
+<p>Under <strong>Open Menu Map</strong>, choose your pie. Drag the item from <strong>Captured</strong> on the left to the empty slot on the right. Here the pie opens with <kbd class="kbd docutils literal notranslate">V</kbd>.</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/capture-wire-poster.webp" src="../_static/images/editors/menu-map/capture-wire.mp4"
+         aria-label="Right-click Wireframe, drag Display Wire to the right slot, then open the pie with V to show the wireframe."></video>
+  <figcaption>The item stays in Captured so you can use it again. <a href="../_static/images/editors/menu-map/capture-wire.mp4">MP4 · 17 s</a></figcaption>
+</figure><p>You can also drag actions captured with <kbd class="kbd docutils literal notranslate">Ctrl</kbd>+<kbd class="kbd docutils literal notranslate">Shift</kbd>+<kbd class="kbd docutils literal notranslate">P</kbd> from <strong>Captured</strong> onto slots or keys.</p>
+<p>When you capture a button that opens a menu or panel, <strong>Sources</strong> may show its contents first. To add the action that opens it, click the <strong>Captured</strong> heading at the top left and drag the item from there.</p>
+</section>
+<section id="map-shading-panels">
+<span id="arrange-whole-panels-in-a-vector-menu"></span><h3>Arrange whole panels in a Vector Menu<a class="headerlink" href="#map-shading-panels" title="Link to this heading">¶</a></h3>
+<p>To place whole panels, enable <a class="reference internal" href="settings.html#setting-show-unsupported-fpanel-ui"><span class="std std-ref">Show Experimental Options</span></a> under <strong>Settings → GPU Layout → General</strong>.</p>
+<p>Set the 3D Viewport to <strong>Solid</strong>. In <strong>Header</strong> on the left, click the window icon at the right end of the <strong>Shading</strong> row. Drag the panel headings into a <a class="reference internal" href="vector_menu_editor.html"><span class="std std-doc">Vector Menu</span></a>. Put <strong>Lighting</strong> on the right, <strong>Color</strong> on the left, and <strong>Options</strong> at the bottom.</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1480" height="894"
+         poster="../_static/images/editors/menu-map/shading-panels-poster.webp" src="../_static/images/editors/menu-map/shading-panels.mp4"
+         aria-label="Drop three Shading panels into a Vector Menu. Open it with V and choose a metallic red MatCap to change the model's appearance."></video>
+  <figcaption>Here the finished menu opens with V. Choose MatCap under Lighting and click the sphere to browse the thumbnails. <a href="../_static/images/editors/menu-map/shading-panels.mp4">MP4 · 10 s</a></figcaption>
+</figure></section>
+<section id="map-floating-panels">
+<span id="pick-settings-from-floating-panels"></span><h3>Pick settings from floating panels<a class="headerlink" href="#map-floating-panels" title="Link to this heading">¶</a></h3>
+<p><strong>Floating Panels</strong> lists Blender panels floating in the same window, including panels you opened from other editors. You can bring settings from several panels into one pie.</p>
+<ol class="arabic simple">
+<li><p>In <strong>Object Properties</strong>, click the <a class="reference internal" href="settings.html#setting-fpanel-entry-appearance"><span class="std std-ref">grip or Open as Floating Panel button</span></a> on <strong>Transform</strong>, <strong>Visibility</strong>, and <strong>Viewport Display</strong>. Place the panels in the 3D Viewport.</p></li>
+<li><p>Open Menu Map in the 3D Viewport and bring up your pie. At the top left, choose <strong>+ → Floating Panels → Visibility</strong>. Drag <strong>Selectable</strong> onto the pie.</p></li>
+<li><p>Open <strong>Viewport Display</strong> the same way and add <strong>In Front</strong> and <strong>Wireframe</strong>.</p></li>
+</ol>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/floating-panels-poster.webp" src="../_static/images/editors/menu-map/floating-panels.mp4"
+         aria-label="Detach three panels, add three settings from Visibility and Viewport Display, then show the wireframe from the V pie."></video>
+  <figcaption>On the pie, Selectable appears as Disable Selection and Wireframe as Display Wire. <a href="../_static/images/editors/menu-map/floating-panels.mp4">MP4 · 42 s</a></figcaption>
+</figure></section>
+<section id="map-addon-menu">
+<span id="take-an-item-from-an-existing-pie-menu"></span><h3>Take an item from an existing pie menu<a class="headerlink" href="#map-addon-menu" title="Link to this heading">¶</a></h3>
+<ol class="arabic simple">
+<li><p>In PME’s top toolbar, click the window icon to the right of <strong>Settings</strong> to enable <a class="reference internal" href="interactive_panels.html#interactive-panels-enable"><span class="std std-ref">Interactive Panels</span></a>.</p></li>
+<li><p>Open a built-in Blender pie menu or a pie from an add-on. Click the red <strong>PME Interactive</strong> button.</p></li>
+<li><p>Under <strong>Open Menu Map</strong>, choose the menu you want to edit. Drag an item from the pie in <strong>Sources</strong> on the left into a slot.</p></li>
+</ol>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/addon-menu-poster.webp" src="../_static/images/editors/menu-map/addon-menu.mp4"
+         aria-label="Choose the red PME Interactive button in the MACHIN3tools pie and add In Front to Viewport Shading."></video>
+  <figcaption>In Front comes from the Shading and Overlays menu in MACHIN3tools. <a href="../_static/images/editors/menu-map/addon-menu.mp4">MP4 · 11 s</a></figcaption>
+</figure><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">What you can add with the + button at the top left</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text"><strong>Add Source</strong> lists the sources available in the current mode, grouped by editor in the same window.</p>
+<ul class="simple">
+<li><p><strong>Header</strong> includes menus, snapping, overlays, and shading.</p></li>
+<li><p><strong>Tool Settings / Active Tool</strong> shows options for the selected tool.</p></li>
+<li><p><strong>Tools / Brushes</strong> lists toolbar tools and brushes for sculpting and painting.</p></li>
+<li><p><strong>Floating Panels</strong> lists the Blender panels and menus currently floating in the window.</p></li>
+</ul>
+<p class="sd-card-text">Click a heading at the top of <strong>Sources</strong> to switch sources. Click <strong>×</strong> on a heading to close that source.</p>
+<ul class="simple">
+<li><p><strong>Open a submenu or panel.</strong> Click the arrow for a submenu or the window icon for a panel.</p></li>
+<li><p><strong>See the choices.</strong> In a header or menu, click the grid icon to the right of a setting such as <strong>Mode</strong>. In a panel, click the setting itself or the grip to the left of a row of buttons.</p></li>
+<li><p><strong>Add a setting.</strong> Drag a single value to create a button that selects it. To add the whole setting, drag <strong>Show as Buttons</strong> or <strong>Show as Dropdown</strong>.</p></li>
+<li><p><strong>Add a whole panel.</strong> Drag the heading of a supported panel.</p></li>
+</ul>
+<p class="sd-card-text">A <strong>✓</strong> marks an item already used in a menu on the canvas.</p>
+</div>
+</details></section>
+</section>
+<section id="map-arrange">
+<span id="edit-menus-side-by-side"></span><h2>Edit menus side by side<a class="headerlink" href="#map-arrange" title="Link to this heading">¶</a></h2>
+<section id="map-brushes">
+<span id="split-brushes-between-g-and-m"></span><h3>Split brushes between G and M<a class="headerlink" href="#map-brushes" title="Link to this heading">¶</a></h3>
+<p>In Sculpt Mode, select <strong>G</strong>, then <a class="reference internal" href="#map-multi-select">Shift-click</a> <strong>M</strong>. Click the diagonal arrows at the top right of each card to expand both menus. Drag <strong>Clay</strong> from M to G.</p>
+<p>Choose <strong>+ → Brushes</strong> on the left and add <strong>Clay Strips</strong> to G. To give it a shortcut of its own, drag that slot to the <a class="reference internal" href="#map-symbols">Shift corner</a> of <strong>K</strong> and confirm <strong>New Stack Key</strong>.</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/stack-brushes-en-poster.webp" src="../_static/images/editors/menu-map/stack-brushes-en.mp4"
+         aria-label="Move Clay from M to G and add Clay Strips to G and Shift+K. Hold G to pick a brush from the list."></video>
+  <figcaption>Use Shift+K for Clay Strips, then hold G to pick Clay and Crease Polish in turn. <a href="../_static/images/editors/menu-map/stack-brushes-en.mp4">MP4 · 31 s</a></figcaption>
+</figure><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Set up the Stack Keys in this example</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p>Use <strong>+</strong> in each <strong>Sculpt</strong> box to create a <a class="reference internal" href="stack_key_editor.html"><span class="std std-doc">Stack Key</span></a> on G and another on M. Add Draw, Crease Polish, and Blob to G, then Mask and Clay to M. Add Lasso Mask from <strong>Tools</strong>.</p></li>
+<li><p>On G, choose <strong>Press</strong> and enable <a class="reference internal" href="stack_key_editor.html#stack-advanced-settings"><span class="std std-ref">Show List on Hold</span></a>. Hold G, point to a brush, then release the key to select it.</p></li>
+<li><p>To advance on each tap, enable <strong>Remember Slot</strong> and set <strong>Advance On</strong> to <strong>Every Press</strong>.</p></li>
+</ul>
+</div>
+</details></section>
+<section id="map-extend">
+<span id="move-a-header-button-to-a-pie"></span><h3>Move a header button to a pie<a class="headerlink" href="#map-extend" title="Link to this heading">¶</a></h3>
+<p>Under <strong>Extend</strong> at the top right, select a menu you’ve added to a header. It appears above the menus you open with hotkeys.</p>
+<figure class="align-center" id="id2">
+<a class="reference internal image-reference" href="../_images/move-camera.webp"><img alt="Drag Camera from Quick Views in the top row to the upper right slot of the V pie below." loading="lazy" src="../_images/move-camera.webp" style="width: 520px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">Move Camera to the V pie and leave Frame All in the header.</span><a class="headerlink" href="#id2" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Pin menus from Extend</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<figure class="align-default" id="id3">
+<a class="reference internal image-reference" href="../_images/extend.png"><img alt="Playback in the Top Bar and Quick Views in the 3D Viewport header are both pinned in Extend." loading="lazy" src="../_images/extend.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text">Playback and Quick Views share the top row. Click the pin on the right to unpin a menu.</span><a class="headerlink" href="#id3" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+<ul class="simple">
+<li><p><strong>Extend</strong> lists menus you’ve added to menus, panels, and headers in the current area, as well as Blender’s <strong>Top Bar</strong>.</p></li>
+<li><p>For a Pop-up Dialog in a header, use <strong>+</strong> at the right end of the first row to add items horizontally.</p></li>
+<li><p>If a header and a hotkey open the same menu, edits appear in both places.</p></li>
+<li><p>To add, remove, or reorder extensions, use <a class="reference internal" href="interactive_panels.html"><span class="std std-doc">PME Interactive and the editor’s Extend settings</span></a>.</p></li>
+</ul>
+</div>
+</details></section>
+<section id="map-edit">
+<span id="link-one-menu-to-another"></span><h3>Link one menu to another<a class="headerlink" href="#map-edit" title="Link to this heading">¶</a></h3>
+<p>Place the V pie and the F6 menu side by side. Start dragging from <strong>an empty slot in the pie</strong> and drop it on <strong>the other menu’s name</strong>.</p>
+<figure class="align-default" id="id4">
+<a class="reference internal image-reference" href="../_images/link-menu.webp"><img alt="Drag from the empty right slot of View Controls to the View Axis heading to create a link." loading="lazy" src="../_images/link-menu.webp" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text">You can now open View Axis from the V pie or with F6.</span><a class="headerlink" href="#id4" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Drag</p></th>
+<th class="head"><p>Drop on</p></th>
+<th class="head"><p>Result</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>An item from Sources or an orange binding</p></td>
+<td><p>An empty slot</p></td>
+<td><p>Add a copy</p></td>
+</tr>
+<tr class="row-odd"><td><p>An existing item</p></td>
+<td><p>A new position</p></td>
+<td><p>Move it, or swap slots within a pie</p></td>
+</tr>
+<tr class="row-even"><td><p>An empty slot</p></td>
+<td><p>Another menu’s name</p></td>
+<td><p>Create a link</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Press <kbd class="kbd docutils literal notranslate">Esc</kbd> or right-click to cancel before dropping. To reverse a completed move, <strong>drag the item back</strong>.</p>
+</section>
+<section id="map-nested">
+<span id="nest-a-vector-menu"></span><h3>Nest a Vector Menu<a class="headerlink" href="#map-nested" title="Link to this heading">¶</a></h3>
+<p>In the <a class="reference internal" href="#map-shading-panels">shading example</a>, move <strong>Lighting</strong> to the top and place <strong>Overlays</strong> on the right. Right-click <strong>Overlays</strong> and choose <strong>New → Vector Menu</strong>. The original item moves into the new child menu.</p>
+<p>Open <strong>Overlays</strong> from <strong>Header</strong> on the left. Drag the <strong>Geometry</strong>, <strong>Guides</strong>, and <strong>Objects</strong> headings into free slots in the child menu.</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/nested-overlays-poster.webp" src="../_static/images/editors/menu-map/nested-overlays.mp4"
+         aria-label="Turn Overlays into a child Vector Menu, add three panels, then hold V to change the MatCap and wireframe opacity."></video>
+  <figcaption>Keep V held down as you choose a MatCap in Lighting and adjust wireframe opacity in Overlays. <a href="../_static/images/editors/menu-map/nested-overlays.mp4">MP4 · 49 s</a></figcaption>
+</figure></section>
+</section>
+<section id="map-key-palette">
+<span id="read-and-select-keys"></span><h2>Read and select keys<a class="headerlink" href="#map-key-palette" title="Link to this heading">¶</a></h2>
+<section id="map-multi-select">
+<span id="shift-click-to-show-several-hotkeys"></span><h3>Shift-click to show several hotkeys<a class="headerlink" href="#map-multi-select" title="Link to this heading">¶</a></h3>
+<p>Click <strong>G</strong> in the <strong>Key Palette</strong>. Hold <kbd class="kbd docutils literal notranslate">Shift</kbd> on your keyboard and click the letter <strong>M</strong>, then the <a class="reference internal" href="#map-symbols">Shift corner</a> of the triangle on <strong>G</strong> (top left here).</p>
+<figure class="align-default" id="id5">
+<a class="reference internal image-reference" href="../_images/select-keys.webp"><img alt="Hold Shift and click the M label and the Shift corner at the top left of the triangle on G. The canvas above shows G, M, and Shift+G." loading="lazy" src="../_images/select-keys.webp" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text">The canvas shows G, M, and Shift+G in that order. Shift-click the same spot again to remove a column.</span><a class="headerlink" href="#id5" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="map-symbols">
+<span id="read-the-triangle"></span><h3>Read the triangle<a class="headerlink" href="#map-symbols" title="Link to this heading">¶</a></h3>
+<p>The separate dot at the bottom right means no modifier. A gray mark means that combination has no binding in the current view. Turn on <strong>Keymap</strong> to include Blender’s bindings when looking for a free shortcut.</p>
+<p>A <strong>corner</strong> represents one modifier, an <strong>edge</strong> combines the two at its ends, and the <strong>center</strong> combines all three.</p>
+<figure class="pme-overview">
+  <div style="display:flex;align-items:center;justify-content:space-evenly;flex-wrap:wrap;gap:0.5rem;padding:0.8rem;background:#202126;color:#f5f6f8;border-radius:6px">
+    <svg width="420" style="max-width:100%" viewBox="0 0 420 194" role="img" aria-label="The G key. Shift is at the top left of the triangle, Ctrl at the bottom left, and Alt at the bottom right. The separate dot is G alone.">
+      <svg x="110" y="8" width="150" height="150" viewBox="511 188 83 83" overflow="hidden">
+        <image href="../_static/images/editors/menu-map/key-palette.png" width="1320" height="447"/>
+      </svg>
+      <path d="M74 77H124 M74 131H124 M192 143V177H218 M247 131H280" fill="none" stroke="#8fc3fa" stroke-width="2"/>
+      <g fill="currentColor" font-size="18" font-weight="600">
+        <text x="62" y="83" text-anchor="end">Shift</text>
+        <text x="62" y="137" text-anchor="end">Ctrl</text>
+        <text x="229" y="183">Alt</text>
+        <text x="290" y="137">No modifier</text>
+      </g>
+    </svg>
+    <div style="display:grid;grid-template-columns:auto auto;align-items:center;gap:0.45rem 0.7rem;font-size:0.94rem">
+      <span style="color:#769ef5" aria-hidden="true">●</span><span>PME</span>
+      <span style="color:#ff9408" aria-hidden="true">●</span><span>Blender</span>
+      <span style="color:#a65590" aria-hidden="true">●</span><span>Overlapping bindings</span>
+      <span style="color:#12a83a" aria-hidden="true">●</span><span>Selected</span>
+    </div>
+  </div>
+  <figcaption>Two green dots show that G and Shift+G are selected. <a href="../_static/images/editors/menu-map/key-palette.png">View the full keyboard</a></figcaption>
+</figure>
+<figure class="pme-overview pme-overview--swap">
+  <a href="../_static/images/editors/menu-map/swap-legend.webp">
+    <img src="../_static/images/editors/menu-map/swap-legend.webp" width="596" height="266" loading="lazy" alt="Clicking the legend to the left of A moves Ctrl to the top and the green Shift dot on G to the bottom left. A second click restores the original positions.">
+  </a>
+  <figcaption>
+    <strong>Swap Shift and Ctrl on the diagram</strong>
+    Click the legend to the left of A. To switch back, click it again in its new position at the bottom left. Your shortcuts stay the same.
+  </figcaption>
+</figure>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Shift on the Key Palette and Shift on your keyboard</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p>Click <strong>Shift on the Key Palette</strong>, then G, to show Shift+G alone. You can also select Ctrl, Alt, and OS.</p></li>
+<li><p>Hold <strong>Shift on your keyboard</strong> to select multiple hotkeys. Clicking a letter uses the modifiers active on the Key Palette. With none active, you get the plain key.</p></li>
+<li><p>Drag across keys to preview their bindings one at a time.</p></li>
+</ul>
+</div>
+</details></section>
+<section id="map-overlap">
+<span id="spot-an-overlap-and-move-a-shortcut"></span><h3>Spot an overlap and move a shortcut<a class="headerlink" href="#map-overlap" title="Link to this heading">¶</a></h3>
+<p>Place <strong>J</strong> and <strong>L</strong> side by side on the canvas. Drag the <strong>Views</strong> heading from L into the <strong>Object Mode</strong> box on J. Two pies now share J, and the bottom right dot turns magenta.</p>
+<p>Drag <strong>Views</strong> back over <strong>Empty</strong> in the L column and pause. When the list opens, drop it into <strong>Object Mode</strong>. The dot on J turns blue again.</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/overlap-poster.webp" src="../_static/images/editors/menu-map/overlap.mp4"
+         aria-label="Move Views onto J, then expand Empty on L and drop Views into Object Mode. The inset shows the dot on J change from blue to magenta and back."></video>
+  <figcaption>The inset shows J with the selection cleared. Which action runs depends on keymap order and context. <a href="../_static/images/editors/menu-map/overlap.mp4">MP4 · 13 s</a></figcaption>
+</figure></section>
+<section id="map-key-list">
+<span id="list-all-bindings-for-a-key"></span><h3>List all bindings for a key<a class="headerlink" href="#map-key-list" title="Link to this heading">¶</a></h3>
+<p>Hover over a key and click the <strong>button that appears at the bottom right</strong>. The list includes shortcuts with modifiers. Drag the top right corner to enlarge it.</p>
+<figure class="pme-overview pme-demo pme-demo--keys">
+  <video controls muted loop playsinline preload="none" width="1020" height="826"
+         poster="../_static/images/editors/menu-map/key-list-poster.webp" src="../_static/images/editors/menu-map/key-list.mp4"
+         aria-label="Open the list from the bottom right of Z, drag the top right corner to show eight rows, and click the three lines next to Shading."></video>
+  <figcaption>Clicking the three lines next to Shading opens the pie's contents in Sources. <a href="../_static/images/editors/menu-map/key-list.mp4">MP4 · 7 s</a></figcaption>
+</figure><p>Drag a row straight into a slot to add it. <strong>Others</strong> lists bindings from other contexts.</p>
+</section>
+</section>
+<section id="map-contexts">
+<span id="check-a-key-in-different-contexts"></span><h2>Check a key in different contexts<a class="headerlink" href="#map-contexts" title="Link to this heading">¶</a></h2>
+<section id="x-in-the-graph-and-the-channel-list">
+<h3>X in the graph and the channel list<a class="headerlink" href="#x-in-the-graph-and-the-channel-list" title="Link to this heading">¶</a></h3>
+<p>In the Graph Editor, select <strong>X</strong>. Under <strong>Contexts</strong> on the right, pin <strong>Graph Editor · Channels</strong>.</p>
+<figure class="pme-overview pme-overview--route">
+  <a href="../_static/images/editors/menu-map/channels.png" aria-label="View the X bindings in the Graph Editor and its channel list at full size">
+    <svg viewBox="-155 65 1110 686" style="width:100%;display:block;border-radius:6px;background:#27272a" role="img" aria-label="For X, the thick solid line leads to Markers first. The dashed line and thin curve lead to Graph Editor next. Empty groups have no binding for X. The pinned Channels column shows a different region.">
+      <image href="../_static/images/editors/menu-map/channels.png" width="1250" height="818"/>
+      <g stroke="#80c2ff" stroke-width="2.5" fill="none">
+        <path d="M75 247H137 M75 438H162 M75 650H262V594 M762 146H909V226"/>
+        <g fill="#80c2ff" stroke="#202126" stroke-width="2">
+          <circle cx="137" cy="247" r="6"/><circle cx="162" cy="438" r="6"/>
+          <circle cx="262" cy="594" r="6"/><circle cx="909" cy="226" r="6"/>
+        </g>
+      </g>
+      <g font-size="24" font-weight="600" fill="#95d1ff">
+        <text x="-128" y="237">Solid line</text>
+        <text x="-128" y="428">Dashes</text>
+        <text x="-128" y="640">Empty</text>
+        <text x="533" y="136">Pinned</text>
+      </g>
+      <g font-size="23" fill="#f0f3f6">
+        <text x="-128" y="274">First match</text>
+        <text x="-128" y="465">Next match</text>
+        <text x="-128" y="677">Unbound</text>
+        <text x="533" y="173">Other region</text>
+      </g>
+    </svg>
+  </a>
+  <figcaption>On the left, Blender checks Markers before Graph Editor for X. The pinned column on the right shows bindings for the channel list. <a href="../_static/images/editors/menu-map/channels.png">View full size</a></figcaption>
+</figure>
+<p>The vertical line shows the order in which Blender checks keymaps. If a binding passes the input through, Blender tries the next one. Your selection and active tool can affect which command runs, so try the key in that context after editing.</p>
+<p>To create a menu just for the channel list, click <strong>+</strong> in <strong>Animation Channels</strong> on the right.</p>
+</section>
+<section id="h-for-objects-and-bones">
+<h3>H for objects and bones<a class="headerlink" href="#h-for-objects-and-bones" title="Link to this heading">¶</a></h3>
+<p>Blender uses different commands to hide objects and bones. To hide bones from your pie, select <strong>H</strong> in Pose Mode and drag the orange <strong>Hide Selected</strong> entry from <strong>Pose</strong> into the pie.</p>
+<figure class="align-center" id="id6">
+<a class="reference internal image-reference" href="../_images/copy-hide.webp"><img alt="Drag Hide Selected from Pose to the empty left slot of Bone Visibility." loading="lazy" src="../_images/copy-hide.webp" style="width: 414px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">The new slot hides selected bones. The original keymap binding stays in place.</span><a class="headerlink" href="#id6" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Show other modes and editors side by side</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<figure class="align-default" id="id7">
+<a class="reference internal image-reference" href="../_images/contexts.png"><img alt="H shows Hide Selected in Pose Mode on the left and Hide Objects in the pinned Object Mode column on the right." loading="lazy" src="../_images/contexts.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text">H uses <code class="docutils literal notranslate"><span class="pre">pose.hide</span></code> in Pose Mode on the left and <code class="docutils literal notranslate"><span class="pre">object.hide_view_set</span></code> in Object Mode on the right. In Edit Mode on a mesh, it uses <code class="docutils literal notranslate"><span class="pre">mesh.hide</span></code>.</span><a class="headerlink" href="#id7" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+<ul class="simple">
+<li><p>Under <strong>In This Window</strong>, click an area or region to see its keymap order. To keep the current view and add a column alongside it, hover over the row and click the pin on the right.</p></li>
+<li><p>Under <strong>Other Contexts</strong> or <strong>Other Editors</strong>, click a mode or editor to add it on the right. Click again to remove it.</p></li>
+<li><p>Turn on <strong>Show All</strong> to include places with no binding for this key. Expand <strong>Empty</strong> to choose a keymap for a new binding.</p></li>
+<li><p>Click <strong>Blender +N</strong> to show the remaining bindings to the right of the current and pinned columns. Click <strong>Current Context</strong> to return.</p></li>
+</ul>
+<p class="sd-card-text">Blue and orange numbers count PME and Blender bindings respectively. For Pie Menus and Vector Menus, small dots show which directions are in use. See <a class="reference internal" href="../reference/keymap_guide.html"><span class="std std-doc">Choosing a keymap</span></a>.</p>
+</div>
+</details></section>
+<section id="move-a-menu-into-a-folded-keymap">
+<h3>Move a menu into a folded keymap<a class="headerlink" href="#move-a-menu-into-a-folded-keymap" title="Link to this heading">¶</a></h3>
+<p>If the destination keymap is folded away, drag the menu heading over <strong>Empty</strong> and pause. When the list opens, drop the menu into the box for the keymap you want.</p>
+<figure class="pme-overview pme-demo">
+  <video controls muted loop playsinline preload="none" width="1280" height="720"
+         poster="../_static/images/editors/menu-map/empty-keymap-poster.webp" src="../_static/images/editors/menu-map/empty-keymap.mp4"
+         aria-label="Hold Visibility over Empty in the J column and drop it into Object Mode when the list opens."></video>
+  <figcaption>Visibility moves from H to J. Blender’s Hide Objects stays on H. <a href="../_static/images/editors/menu-map/empty-keymap.mp4">MP4 · 5 s</a></figcaption>
+</figure></section>
+</section>
+<section id="map-links">
+<span id="follow-links-between-menus"></span><h2>Follow links between menus<a class="headerlink" href="#map-links" title="Link to this heading">¶</a></h2>
+<p>Click a menu thumbnail in a hotkey column to see arrows pointing to its child menus. Press <kbd class="kbd docutils literal notranslate">Backspace</kbd> to return to the previous view.</p>
+<figure class="align-default" id="id8">
+<a class="reference internal image-reference" href="../_images/menu-links.png"><img alt="Arrows lead from View Controls to Visibility on the left and View Axis on the right. View Axis contains Front, Right, and Top." loading="lazy" src="../_images/menu-links.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text">From View Controls in the center, you can open Visibility on the left or <a class="reference internal" href="#map-edit">View Axis</a> on the right.</span><a class="headerlink" href="#id8" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+<p>To find out which menus open this one, right-click its name and choose a menu under <strong>Referenced by</strong>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">See multiple parents and conditional branches</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text">Use <strong>Select Mode</strong> in PME’s menu list to select several menus, then open Menu Map. If they share a child menu, arrows from each parent point to it. For a <a class="reference internal" href="context_router_editor.html"><span class="std std-doc">Context Router</span></a>, follow each branch to see which menu opens under that condition.</p>
+</div>
+</details></section>
+<section id="map-controls">
+<span id="quick-reference"></span><h2>Quick reference<a class="headerlink" href="#map-controls" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Control</p></th>
+<th class="head"><p>Action</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Middle mouse</p></td>
+<td><p>Drag to pan. You can also left-drag on empty space.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Wheel</p></td>
+<td><p>Zoom the canvas, or just the contents of the expanded card under the pointer.</p></td>
+</tr>
+<tr class="row-even"><td><p><kbd class="kbd docutils literal notranslate">Home</kbd> / <strong>Fit</strong></p></td>
+<td><p>Fit the entire map in view.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Tips</strong> / <strong>Jumps</strong></p></td>
+<td><p>Toggle tooltips or labels that take you to off-screen menus.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>* Save Preferences</strong></p></td>
+<td><p>Save your menus and all other Blender preferences. This button appears only when there are unsaved changes.</p></td>
+</tr>
+<tr class="row-odd"><td><p><kbd class="kbd docutils literal notranslate">Backspace</kbd></p></td>
+<td><p>Return to the previous view.</p></td>
+</tr>
+<tr class="row-even"><td><p><kbd class="kbd docutils literal notranslate">Esc</kbd></p></td>
+<td><p>Close Menu Map. During a drag, cancel only the drag.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Right-click</p></td>
+<td><p>Open an item’s context menu, or close Menu Map on empty space.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Right-click to edit or remove items</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p>Right-click a <strong>slot</strong> to edit it with <strong>Edit Slot</strong>. Use <strong>Clear</strong> to free a direction in a pie or <strong>Remove Slot</strong> to delete a list item. An empty slot also lets you create or link a submenu.</p></li>
+<li><p>Right-click a <strong>menu name</strong> and choose <strong>Assign Hotkey</strong> or <strong>Edit Hotkey</strong> beside the mouse icon to set a shortcut. You can also enable or disable the menu, or choose <strong>Remove Menu</strong> to review incoming links before deleting the entire menu.</p></li>
+<li><p>Right-click an <strong>orange binding</strong> and choose <strong>Copy Python Command</strong> to copy the operator and its arguments.</p></li>
+</ul>
+</div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Adjust the layout and keyboard</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p>Click the triangles on the sides to open or close the sidebars. Drag their borders to change the width. Click the <strong>Key Palette</strong> tab to open or close it and drag its top edge to resize it.</p></li>
+<li><p>Drag the top edge of a key’s binding list to change its height, or a corner to resize it in both directions. Scroll with the wheel, two fingers, or the scrollbar on the right.</p></li>
+<li><p>Drag the bottom right corner of an expanded card to resize it. Middle-drag inside it to pan.</p></li>
+<li><p>Switch the top row between <strong>F1–12</strong> and <strong>F13–24</strong>. Mouse buttons and wheel inputs appear on the right.</p></li>
+<li><p>Toggle <strong>Keymap</strong> at the bottom to show or hide Blender bindings. <strong>User Defined</strong> marks bindings you added, <strong>User Modified</strong> marks ones you changed, and <strong>Add-on</strong> marks ones supplied by add-ons.</p></li>
+</ul>
+</div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Edit, resume, and undo</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p>While following menu links, click a slot to edit it or a menu name to open it in the PME editor. If you edit a slot in Preferences, <strong>OK</strong> and <strong>Cancel</strong> both return you to the map.</p></li>
+<li><p>Click the home icon at the top left to <strong>Search Menus</strong>, create a <strong>New Menu</strong>, or <strong>Resume</strong> your previous work.</p></li>
+<li><p>Menu Map closes when you bring another window to the front, unless you enable <a class="reference internal" href="settings.html#setting-menu-map-keep-open"><span class="std std-ref">Keep Open When Window Is Inactive</span></a>. Reopen it from the same area in the same Blender session to return to your previous view.</p></li>
+<li><p>Blender’s <kbd class="kbd docutils literal notranslate">Ctrl</kbd>+<kbd class="kbd docutils literal notranslate">Z</kbd> can’t undo a completed move between menus. Drag the item back to its original position.</p></li>
+</ul>
+</div>
+</details><p>The examples use Blender 5.2’s default keymap with custom PME menus. The existing pie menu example also uses MACHIN3tools 1.14.1.</p>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="../reference/hotkey_modes.html">
+              <div class="page-info">
+                <div class="context">
+                  <span>Next</span>
+                </div>
+                <div class="title">Hotkey Mode</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          <a class="prev-page" href="editor_common_elements.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Previous</span>
+                </div>
+                
+                <div class="title">Common Editor Elements</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2025, Pluglug and contributors
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Menu Map</a><ul>
+<li><a class="reference internal" href="#map-open">Open Menu Map</a></li>
+<li><a class="reference internal" href="#make-your-own-shading-pie-for-z">Make your own shading pie for Z</a></li>
+<li><a class="reference internal" href="#map-assign">Drag an item onto a key</a></li>
+<li><a class="reference internal" href="#map-sources">Add items from Blender</a><ul>
+<li><a class="reference internal" href="#map-captured">Right-click to capture one setting</a></li>
+<li><a class="reference internal" href="#map-shading-panels">Arrange whole panels in a Vector Menu</a></li>
+<li><a class="reference internal" href="#map-floating-panels">Pick settings from floating panels</a></li>
+<li><a class="reference internal" href="#map-addon-menu">Take an item from an existing pie menu</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#map-arrange">Edit menus side by side</a><ul>
+<li><a class="reference internal" href="#map-brushes">Split brushes between G and M</a></li>
+<li><a class="reference internal" href="#map-extend">Move a header button to a pie</a></li>
+<li><a class="reference internal" href="#map-edit">Link one menu to another</a></li>
+<li><a class="reference internal" href="#map-nested">Nest a Vector Menu</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#map-key-palette">Read and select keys</a><ul>
+<li><a class="reference internal" href="#map-multi-select">Shift-click to show several hotkeys</a></li>
+<li><a class="reference internal" href="#map-symbols">Read the triangle</a></li>
+<li><a class="reference internal" href="#map-overlap">Spot an overlap and move a shortcut</a></li>
+<li><a class="reference internal" href="#map-key-list">List all bindings for a key</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#map-contexts">Check a key in different contexts</a><ul>
+<li><a class="reference internal" href="#x-in-the-graph-and-the-channel-list">X in the graph and the channel list</a></li>
+<li><a class="reference internal" href="#h-for-objects-and-bones">H for objects and bones</a></li>
+<li><a class="reference internal" href="#move-a-menu-into-a-folded-keymap">Move a menu into a folded keymap</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#map-links">Follow links between menus</a></li>
+<li><a class="reference internal" href="#map-controls">Quick reference</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="../_static/documentation_options.js?v=38d273f4"></script>
+    <script src="../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    </body>
+</html>

@@ -1,0 +1,1545 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Writing and Running Code" href="../reference/command_text.html"><link rel="prev" title="Custom Icons" href="custom_icons.html">
+        <link rel="canonical" href="https://docs.pie-menu-editor.com/editors/settings.html">
+
+    <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
+        <title>Settings - Pie Menu Editor 2.5 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=f6139fca" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/editor-overview.css?v=5840019f" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/hotkey-modes.css?v=682cae44" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  --color-brand-primary: #0d82d0;
+  --color-brand-content: #0d82d0;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #88c0d0;
+  --color-brand-content: #88c0d0;
+  --color-background-primary: #2e3440;
+  --color-background-secondary: #3b4252;
+  --color-background-hover: #434c5e;
+  --color-background-border: #4c566a;
+  --color-foreground-primary: #eceff4;
+  --color-foreground-secondary: #d8dee9;
+  --color-foreground-muted: #aeb7c5;
+  --color-link: #88c0d0;
+  --color-link-underline: #81a1c1;
+  --color-card-background: #3b4252;
+  --color-card-border: #4c566a;
+  --color-sidebar-background: #2b303b;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #88c0d0;
+  --color-brand-content: #88c0d0;
+  --color-background-primary: #2e3440;
+  --color-background-secondary: #3b4252;
+  --color-background-hover: #434c5e;
+  --color-background-border: #4c566a;
+  --color-foreground-primary: #eceff4;
+  --color-foreground-secondary: #d8dee9;
+  --color-foreground-muted: #aeb7c5;
+  --color-link: #88c0d0;
+  --color-link-underline: #81a1c1;
+  --color-card-background: #3b4252;
+  --color-card-border: #4c566a;
+  --color-sidebar-background: #2b303b;
+  
+      }
+    }
+  }
+</style>
+
+<script type="text/javascript">
+    (function () {
+        if (window.__PMEBeaconInitialized) {
+            return;
+        }
+
+        window.__PMEBeaconInitialized = true;
+
+        !function(e,t,n){function a(){var e=t.getElementsByTagName("script")[0],n=t.createElement("script");n.type="text/javascript",n.async=!0,n.src="https://beacon-v2.helpscout.net",e.parentNode.insertBefore(n,e)}if(e.Beacon=n=function(t,n,a){e.Beacon.readyQueue.push({method:t,options:n,data:a})},n.readyQueue=[],"complete"===t.readyState)return a();e.attachEvent?e.attachEvent("onload",a):e.addEventListener("load",a,!1)}(window,document,window.Beacon||function(){});
+        window.Beacon('init', 'e458ab6a-6436-4e96-a0b6-038336504b24');
+        window.Beacon('config', {
+            display: {
+                style: 'manual'
+            }
+        });
+
+        window.PMEDocs = window.PMEDocs || {};
+        window.PMEDocs.beaconPrefillTemplates = {
+            supportRequest: [
+                'Summary:',
+                '- What went wrong?',
+                '',
+                'Steps to reproduce:',
+                '1.',
+                '2.',
+                '3.',
+                '',
+                'What happened:',
+                '- Describe the actual result.',
+                '',
+                'Environment:',
+                '- Blender version:',
+                '- PME version:',
+                '- OS:',
+                '',
+                'Attachments:',
+                '- PME setup JSON:',
+                '- Console output / screenshot:',
+                '- Small .blend file (if relevant):',
+                '',
+                'Additional notes:',
+                '- Anything else that may help.'
+            ].join('\n')
+        };
+
+        window.PMEDocs.openSupportBeacon = function (event, templateName) {
+            if (event) {
+                event.preventDefault();
+            }
+
+            if (typeof window.Beacon === 'function') {
+                const prefillText = window.PMEDocs.beaconPrefillTemplates[templateName];
+                if (prefillText) {
+                    window.Beacon('prefill', {
+                        text: prefillText
+                    });
+                }
+
+                window.Beacon('open');
+                window.Beacon('navigate', '/ask/message/');
+                return false;
+            }
+
+            return true;
+        };
+
+        document.addEventListener('click', function (event) {
+            const trigger = event.target.closest('[data-beacon-open]');
+            if (!trigger) {
+                return;
+            }
+
+            window.PMEDocs.openSupportBeacon(event, trigger.dataset.beaconTemplate);
+        });
+    }());
+</script></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../index.html"><div class="brand">Pie Menu Editor 2.5 documentation</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+  
+  <span class="sidebar-brand-text">Pie Menu Editor 2.5 documentation</span>
+  
+</a><form class="sidebar-search-container" method="get" action="../search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/basic_pie_menu.html">Create Your First Pie Menu</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../reference/examples.html">Examples &amp; Ideas</a><input aria-label="Toggle navigation of Examples &amp; Ideas" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../reference/scripting_workflow.html">Code Examples</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Editors</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="editor_common_elements.html">Common Editor Elements</a></li>
+<li class="toctree-l1"><a class="reference internal" href="menu_map.html">Menu Map</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/hotkey_modes.html">Hotkey Mode</a></li>
+<li class="toctree-l1"><a class="reference internal" href="pie_menu_editor.html">Pie Menu Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="vector_menu_editor.html">Vector Menu Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="regular_menu_editor.html">Regular Menu Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="popup_dialog_editor.html">Popup Dialog Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="floating_panel_editor.html">Floating Panel Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sticky_key_editor.html">Sticky Key Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="stack_key_editor.html">Stack Key Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="macro_operator_editor.html">Macro Operator Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="modal_operator_editor.html">Modal Operator Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="property_editor.html">Property Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="property_stack_editor.html">Property Stack Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="context_router_editor.html">Context Router Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="side_panel_editor.html">Side Panel Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="hiding_unused_panels.html">Hiding Unused Panels</a></li>
+<li class="toctree-l1"><a class="reference internal" href="interactive_panels.html">Interactive Panels and Extend Panel</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ui_customization.html">UI Customization</a></li>
+<li class="toctree-l1"><a class="reference internal" href="context_menu.html">Capture Menu</a></li>
+<li class="toctree-l1"><a class="reference internal" href="custom_icons.html">Custom Icons</a></li>
+<li class="toctree-l1 current current-page"><a class="current reference internal" href="#">Settings</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Scripting</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../reference/command_text.html">Writing and Running Code</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/scripting.html">Scripting Reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/gpulayout.html">GPULayout Members</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/script_management.html">Managing Scripts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/bundled_utilities.html">Bundled Utilities</a></li>
+<li class="toctree-l1"><a class="reference internal" href="context_browser.html">Context Browser</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Authoring API</span></p>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../reference/authoring/index.html">Overview</a><input aria-label="Toggle navigation of Overview" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/concepts.html">Concepts</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/results.html">Results and guards</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/menus.html">Menus</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/slots.html">Slots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/layout.html">Layout rows and panels</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/settings.html">Menu type settings</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/hotkeys.html">Hotkeys</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/property.html">Property</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/property_stack.html">Property Stack</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/router.html">Context Router</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/export_validate.html">Export, import and validation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/resources.html">Resources</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/execution.html">Execution, user properties and identity</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../reference/authoring/recipes/index.html">Recipes</a><input aria-label="Toggle navigation of Recipes" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/layout_build_panel_rows.html">Build a panel from a list of rows</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/property_stack_new.html">Author a Property Stack and show its state</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/property_switch.html">Turn a setting into a Property switch</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/router_add_branch.html">Add a Router branch and edit its condition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/slots_link_child_menu.html">Link a child menu and keep its icon flags</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../reference/keymap_guide.html">Choosing a Keymap</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/keymap_duplicates.html">Keymap Conflicts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/poll_method.html">Poll Method</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/terminology.html">Glossary</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/file_locations.html">File Locations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/boot_options.html">Boot Options</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/developer_options.html">Developer Options</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/original_author_videos.html">Video Tutorials</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Support</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../support_community/faq.html">FAQ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../support_community/faq.html#known-issues">Known Issues</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../support_community/get_support.html">Support</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../support_community/changelog.html">Change Log</a></li>
+</ul>
+
+</div>
+</div>
+<nav class="documentation-languages" aria-label="Language">
+  
+  <a href="settings.html" lang="en" hreflang="en" aria-label="English" title="English" aria-current="true"><span aria-hidden="true">🇺🇸</span></a>
+  
+  <a href="../ja/editors/settings.html" lang="ja" hreflang="ja" aria-label="日本語" title="日本語"><span aria-hidden="true">🇯🇵</span></a>
+  
+</nav>
+<script>
+(() => {
+  const links = [...document.querySelectorAll('.documentation-languages a')];
+  const targets = links.map(link => link.getAttribute('href'));
+  function syncFragment() {
+    links.forEach((link, index) => { link.href = targets[index] + window.location.hash; });
+  }
+  syncFragment();
+  window.addEventListener('hashchange', syncFragment);
+})();
+</script>
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="view-this-page">
+  <a class="muted-link" href="../_sources/editors/settings.md.txt" title="View this page">
+    <svg><use href="#svg-eye"></use></svg>
+    <span class="visually-hidden">View this page</span>
+  </a>
+</div>
+<div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="settings">
+<span id="id1"></span><h1>Settings<a class="headerlink" href="#settings" title="Link to this heading">¶</a></h1>
+<p><strong>Settings</strong> controls Pie Menu Editor as a whole. Open Pie Menu Editor under Edit &gt; Preferences &gt; Add-ons, then select <strong>Settings</strong> in the <strong>Editor / Settings</strong> tabs at the top.</p>
+<p>The thirteen tabs on the left are grouped by scope: the first six contain <strong>global settings</strong>, the next six contain <strong>editor-specific defaults</strong> (Pie Menu, Vector Menu, Regular Menu, Popup Dialog, Modal Operator, and Stack Key), and the last contains <strong>developer settings</strong>.</p>
+<hr class="docutils" />
+<section id="settings-general">
+<span id="general"></span><h2>General<a class="headerlink" href="#settings-general" title="Link to this heading">¶</a></h2>
+<p>General controls PME’s interface, menu list width and row count, automatic backups and tags, and expert options. Defaults for individual editors are in the editor-specific tabs below.</p>
+<p><strong>Interface</strong></p>
+<section id="setting-n-panel-preferences">
+<span id="n-panel-preferences"></span><h3>N-Panel Preferences<a class="headerlink" href="#setting-n-panel-preferences" title="Link to this heading">¶</a></h3>
+<p>Shows PME settings in the 3D Viewport’s Sidebar (N-Panel). When enabled, a <strong>PME</strong> tab provides access to the main settings without opening the Preferences window.</p>
+</section>
+<section id="setting-expand-slot-tools">
+<span id="expand-slot-tools"></span><h3>Expand Slot Tools<a class="headerlink" href="#setting-expand-slot-tools" title="Link to this heading">¶</a></h3>
+<p>In editors with row-based slot lists (Pie Menu, Vector Menu, Regular Menu, Stack Key, Sticky Key, Macro Operator, Modal Operator, Side Panel, and Property), turns the actions inside each slot’s rightmost menu into directly clickable icons.</p>
+<p>This changes only the editor toolbar layout, not slot contents or execution. Turning it off groups the actions back into the menu. It does not affect button-based editors such as Popup Dialog and Floating Panel.</p>
+<a class="img-shadow reference internal image-reference" href="../_images/slot_tools.png"><img alt="Expanded Slot Tools" class="img-shadow align-center" src="../_images/slot_tools.png" style="width: 80%;" />
+</a>
+</section>
+<section id="setting-operator-editor">
+<span id="operator-editor"></span><h3>Operator Editor<a class="headerlink" href="#setting-operator-editor" title="Link to this heading">¶</a></h3>
+<p>Uses the <strong>Operator Properties Editor</strong> in the Command tab, with controls comparable to Blender’s Adjust Last Operation (formerly F6). When disabled, it falls back to Blender’s generic input fields.</p>
+</section>
+<section id="setting-multiline-command-editor">
+<span id="multi-line-command-editor"></span><h3>Multi-line Command Editor<a class="headerlink" href="#setting-multiline-command-editor" title="Link to this heading">¶</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.4: </span>Added multi-line editing on Blender 5.2 and later.</p>
+</div>
+<div class="versionchanged">
+<p><span class="versionmodified changed">Changed in version 2.5: </span>Enabled by default.</p>
+</div>
+<p>Enables multi-line editing for Command and Custom code, Context Router targets, and <a class="reference internal" href="property_editor.html#property-callbacks"><span class="std std-ref">Property callbacks</span></a>. Requires Blender 5.2 or newer and is on by default. On older Blender versions, the setting is dimmed but can still be toggled; the existing single-line field is used regardless of its value.</p>
+<p>Importing JSON that adds or replaces a Command or Custom containing line breaks automatically enables this setting and displays an INFO message. This also enables the setting on Blender versions older than 5.2, where the field remains single-line.</p>
+<p>Press <kbd class="kbd docutils literal notranslate">Shift</kbd>+<kbd class="kbd docutils literal notranslate">Enter</kbd> to insert a line break and <kbd class="kbd docutils literal notranslate">Enter</kbd> to finish editing the field, then click <strong>OK</strong> to save the slot. In the Preferences window, you can also move the pointer outside the field and press <kbd class="kbd docutils literal notranslate">Enter</kbd> to save. If the pointer stays over the field, Enter starts editing it again. Drag the field’s bottom-right corner to change its height; longer text scrolls inside the field. PME popups, such as the popup editor and the slot editor opened from Menu Map, keep the single-line field even with this setting enabled and show a note below it. Open Preferences to edit multiple lines.</p>
+</section>
+<section id="setting-recent-menu-targets">
+<span id="recent-menu-targets"></span><h3>Recent Menu Targets<a class="headerlink" href="#setting-recent-menu-targets" title="Link to this heading">¶</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.0.4.</span></p>
+</div>
+<p>Shows <strong>recently invoked menus</strong> as destinations when adding an item through the Widget Context Menu. Enabled by default.</p>
+</section>
+<section id="setting-editor-link-buttons">
+<span id="editor-link-buttons"></span><h3>Editor Link Buttons<a class="headerlink" href="#setting-editor-link-buttons" title="Link to this heading">¶</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.0.5.</span></p>
+</div>
+<p>Shows a link button beside ordinary Menu slots in the Popup Dialog and Floating Panel editors, opening the referenced menu for editing. The same setting also appears in the <a class="reference internal" href="#setting-popup-editor-link-buttons">Popup Dialog tab</a>.</p>
+<p>When disabled, you can still use <strong>Go to Linked Menu</strong> in the slot’s operations menu. The link button inside a Panel Row is always shown. See <a class="reference internal" href="popup_dialog_editor.html#popup-linked-menu"><span class="std std-ref">Popup Dialog link controls</span></a>.</p>
+</section>
+<section id="setting-persist-tree-state">
+<span id="persist-tree-state"></span><h3>Persist Tree State<a class="headerlink" href="#setting-persist-tree-state" title="Link to this heading">¶</a></h3>
+<p>Remembers expanded and collapsed groups in the menu tree after Blender closes.</p>
+</section>
+<section id="setting-show-tree-group-counts">
+<span id="show-tree-group-counts"></span><h3>Show Tree Group Counts<a class="headerlink" href="#setting-show-tree-group-counts" title="Link to this heading">¶</a></h3>
+<p>Shows how many menus belong to each group after filtering. For example, if two menus use Spacebar and both link to the same menu with no key assigned, the Spacebar heading shows <strong>2</strong>.</p>
+<p>Hover over the heading to see both counts in a tooltip, or click the heading to see them in the panel on the right. In this example, the fully expanded group has <strong>4 rows</strong> because the linked menu appears under each parent. Collapsing the group leaves both counts unchanged.</p>
+</section>
+<section id="setting-list-width">
+<span id="list-width"></span><h3>List Width<a class="headerlink" href="#setting-list-width" title="Link to this heading">¶</a></h3>
+<p>Width of the menu list on the left of the editor, as a percentage. Range: 1–80; default: 40.</p>
+</section>
+<section id="setting-list-rows">
+<span id="list-rows"></span><h3>List Rows<a class="headerlink" href="#setting-list-rows" title="Link to this heading">¶</a></h3>
+<p>Number of visible rows in the menu list. Range: 5–50; default: 10.</p>
+</section>
+<section id="setting-pme-popup-width">
+<span id="pme-popup-width"></span><h3>PME Popup Width<a class="headerlink" href="#setting-pme-popup-width" title="Link to this heading">¶</a></h3>
+<p>Width in pixels for PME’s popup editor and the slot editor popup opened from Menu Map. Range: 400–1600; default: 800. Takes effect the next time a popup opens.</p>
+</section>
+<section id="setting-search-keywords">
+<span id="search-keywords"></span><h3>Search Keywords<a class="headerlink" href="#setting-search-keywords" title="Link to this heading">¶</a></h3>
+<p>Chooses what Search / Select matches in addition to menu names. You can select multiple options:</p>
+<ul class="simple">
+<li><p><strong>Hotkey</strong>: the assigned hotkey text, such as <code class="docutils literal notranslate"><span class="pre">Ctrl+Shift+A</span></code>.</p></li>
+<li><p><strong>Extend Target</strong>: the destination class ID for Extend Panel / Extend Menu, such as <code class="docutils literal notranslate"><span class="pre">VIEW3D_MT_object</span></code>.</p></li>
+<li><p><strong>UID</strong>: PME’s internal UID string.</p></li>
+</ul>
+<p>Only Hotkey is enabled by default.</p>
+<p><strong>Menu Map</strong></p>
+</section>
+<section id="setting-menu-map-keep-open">
+<span id="keep-open-when-window-is-inactive"></span><h3>Keep Open When Window Is Inactive<a class="headerlink" href="#setting-menu-map-keep-open" title="Link to this heading">¶</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.5.</span></p>
+</div>
+<p>Keeps <a class="reference internal" href="menu_map.html"><span class="std std-doc">Menu Map</span></a> open when you bring another window to the front. While it stays open, Blender postpones auto-save, and saving the file from another window also saves the regions hidden by the map as hidden. Off by default.</p>
+<p><strong>Automation</strong></p>
+</section>
+<section id="setting-auto-backup">
+<span id="auto-backup"></span><h3>Auto Backup<a class="headerlink" href="#setting-auto-backup" title="Link to this heading">¶</a></h3>
+<p>Backs up all menus and tags when PME starts, when you disable PME, and when you quit Blender. No file is written if they match the latest backup. Edits you make in between are not in it: before a large change, create a backup yourself. Timestamped files go to the <strong>Menu Backups</strong> location under <a class="reference internal" href="#setting-resources-save-locations">Menu Backups / Logs</a>, and the 20 newest are kept. To keep overwriting one file instead, use <a class="reference internal" href="#setting-overwrite-backup-file">Overwrite Backup File</a>.</p>
+<p>Blender discards an add-on’s preferences when you disable it. Enabling PME again in the same Blender session restores your menus and PME settings. If you quit Blender first while <span class="guilabel">Auto-Save Preferences</span> is on (Blender’s default), they are gone the next time you enable PME. To bring the menus back from a backup:</p>
+<ol class="arabic simple">
+<li><p>Enable PME and choose <span class="guilabel">Import</span> &gt; <span class="guilabel">Replace if exists</span>.</p></li>
+<li><p>In the file browser, choose <span class="guilabel">Menu Backups</span>, open the subfolder for your Blender version, and select a file.</p></li>
+</ol>
+<p>The newest file can be a backup made after the menus were lost, containing only the default menu. In that case, select the one before it. PME settings outside menus and tags are not part of the backup.</p>
+</section>
+<section id="setting-show-file-after-export">
+<span id="show-file-after-export"></span><h3>Show File After Export<a class="headerlink" href="#setting-show-file-after-export" title="Link to this heading">¶</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.3: </span>Added selecting the exported file in the system file browser after export; enabled by default in 2.5.</p>
+</div>
+<p>After a menu export, PME selects the exported file in your system file browser. If file selection is unavailable, it opens the containing folder. On by default.</p>
+</section>
+<section id="setting-auto-tag-new-menus">
+<span id="auto-tag-new-menus"></span><h3>Auto-Tag New Menus<a class="headerlink" href="#setting-auto-tag-new-menus" title="Link to this heading">¶</a></h3>
+<p>In Tree Mode with Group by Tag, assigns the selected row’s group tag to newly created menus. If a menu appears in several groups, only the tag of the group where you selected it is inherited. Selecting the <code class="docutils literal notranslate"><span class="pre">Untagged</span></code> group leaves new menus untagged.</p>
+<p>In other views, assigns the tag when the tag filter is enabled with exactly one tag, for example when viewing only menus tagged <code class="docutils literal notranslate"><span class="pre">Modeling</span></code>.</p>
+</section>
+<section id="setting-scan-menus-on-startup">
+<span id="scan-menus-on-startup"></span><h3>Scan Menus on Startup<a class="headerlink" href="#setting-scan-menus-on-startup" title="Link to this heading">¶</a></h3>
+<p>Automatically scans all menus after Blender starts to detect broken references, missing operators, and add-on entries for the <a class="reference internal" href="#settings-dependencies">Dependencies</a> tab. Click the magnifying glass button beside it to scan manually at any time.</p>
+<p><strong>Performance</strong></p>
+</section>
+<section id="setting-cache-scripts">
+<span id="cache-scripts"></span><h3>Cache Scripts<a class="headerlink" href="#setting-cache-scripts" title="Link to this heading">¶</a></h3>
+<p>Caches external Python scripts loaded by Custom / Command slots, reducing loading overhead when the same script runs repeatedly.</p>
+<p><strong>Expert</strong></p>
+</section>
+<section id="setting-show-error-trace">
+<span id="show-error-trace"></span><h3>Show Error Trace<a class="headerlink" href="#setting-show-error-trace" title="Link to this heading">¶</a></h3>
+<p>Shows traceback information when a slot’s Python code raises an exception (Description / Poll / Custom / Command).</p>
+</section>
+<section id="setting-persist-sidearea-tabs">
+<span id="sidebar-tab-memory-retired"></span><h3>Sidebar Tab Memory (Retired)<a class="headerlink" href="#setting-persist-sidearea-tabs" title="Link to this heading">¶</a></h3>
+<p>PME 2.1 no longer displays or uses this legacy setting. Toggle Side Area does not separately read and restore Sidebar tab names, because accessing this Blender information directly can cause crashes. When <strong>Preserve Side Area State</strong> retains a supported editor’s state, the visible panel may return as part of it. Sidebar visibility and the opened area’s width or height are still remembered during the current Blender session. Existing settings can still be loaded.</p>
+</section>
+<section id="setting-show-command-tab-undo">
+<span id="show-command-tab-undo"></span><h3>Show Command Tab Undo<a class="headerlink" href="#setting-show-command-tab-undo" title="Link to this heading">¶</a></h3>
+<p>Shows the <strong>Undo Previous Command</strong> checkbox in the Command tab. See <a class="reference internal" href="macro_operator_editor.html"><span class="std std-doc">Macro Operator Editor</span></a> and <a class="reference internal" href="stack_key_editor.html"><span class="std std-doc">Stack Key Editor</span></a>.</p>
+</section>
+<section id="setting-preserve-side-area-space-state">
+<span id="preserve-side-area-state"></span><h3>Preserve Side Area State<a class="headerlink" href="#setting-preserve-side-area-space-state" title="Link to this heading">¶</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.1.</span></p>
+</div>
+<p>Restores an editor’s working state when reopened after Toggle Side Area closes or switches it. Off by default.
+Supported state includes Outliner search and filters, the Properties context, and the Node Editor’s node tree.
+File Browser / Asset Browser are excluded, and remembered state does not survive a Blender restart.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This experimental feature may destabilize Blender, and restoration may not work in every Blender version.</p>
+</div>
+<hr class="docutils" />
+</section>
+</section>
+<section id="settings-resources">
+<span id="resources"></span><h2>Resources<a class="headerlink" href="#settings-resources" title="Link to this heading">¶</a></h2>
+<img alt="Resources settings: script directories, custom icon directories, menu backups, and logs" src="../_images/resources.png" />
+<p>Configure where PME finds scripts and custom icons, and where it writes menu backups and logs.
+Use <strong>Script Directories</strong> for scripts and <strong>Custom Icon Directories</strong> for custom icons. The bottom box contains <strong>Menu Backups</strong> and <strong>Logs</strong>.</p>
+<div class="versionchanged">
+<p><span class="versionmodified changed">Changed in version 2.2.0: </span>Added multiple resource folders and separate menu backup and log destinations.
+These locations are saved in the <a class="reference internal" href="../reference/boot_options.html"><span class="std std-doc">boot config file</span></a>.</p>
+</div>
+<section id="setting-resources-root-directory">
+<span id="script-directories"></span><h3>Script Directories<a class="headerlink" href="#setting-resources-root-directory" title="Link to this heading">¶</a></h3>
+<p>Each row registers a folder containing scripts. Choose a folder with <strong>+</strong> to fill <strong>Name</strong> with its folder name.</p>
+<ul class="simple">
+<li><p><strong>Name</strong>: the display name in this list and in file browsers’ <strong>Quick Locations</strong>. Changing it does not rename the directory.</p></li>
+<li><p><strong>Path</strong>: the registered location. Edit it directly using an absolute path or a path relative to the folder containing the running Blender executable (for example, <code class="docutils literal notranslate"><span class="pre">blender.exe</span></code> on Windows).</p></li>
+</ul>
+<p>PME uses every registered folder. Script references such as <code class="docutils literal notranslate"><span class="pre">scripts/tool.py</span></code> are relative to these folders. See <a class="reference internal" href="../reference/file_locations.html"><span class="std std-doc">File Locations</span></a> for the folder structure and default locations.</p>
+<p>When different files share the same script path or icon name, the top of the tab lists them with their paths. Script conflicts are also listed at the top of the <a class="reference internal" href="#settings-dependencies">Dependencies</a> tab. These scripts and icons are not used until the names are unique. Scripts in <code class="docutils literal notranslate"><span class="pre">scripts/autorun/</span></code>, <code class="docutils literal notranslate"><span class="pre">scripts/register/</span></code>, and <code class="docutils literal notranslate"><span class="pre">scripts/unregister/</span></code> are the exception: every copy runs, so they are not listed.
+Script conflicts are checked when you add, change, or remove a folder, not at startup. After restarting Blender, or after adding, renaming, or moving files outside Blender, use the refresh button to the left of <strong>+</strong> in Script Directories.</p>
+</section>
+<section id="setting-resources-open-folder">
+<span id="row-menu"></span><h3>Row Menu<a class="headerlink" href="#setting-resources-open-folder" title="Link to this heading">¶</a></h3>
+<p>The menu at the right end of each row shows that folder’s script count and provides these actions:</p>
+<ul class="simple">
+<li><p><strong>Open Folder</strong>: open the registered location in the operating system’s file browser.</p></li>
+<li><p><strong>Choose Folder…</strong>: choose another location in the file browser.</p></li>
+<li><p><strong>Create Subfolders</strong>: create missing <code class="docutils literal notranslate"><span class="pre">scripts/</span></code> and <code class="docutils literal notranslate"><span class="pre">exports/</span></code> subfolders, preserving existing files.</p></li>
+<li><p><strong>Remove Resource Folder</strong>: remove the registration after confirmation. Files remain on disk, but slots that use its scripts no longer find them. Its icon folder stays registered. The last registration cannot be removed.</p></li>
+</ul>
+</section>
+<section id="setting-resources-icon-folders">
+<span id="custom-icon-directories"></span><h3>Custom Icon Directories<a class="headerlink" href="#setting-resources-icon-folders" title="Link to this heading">¶</a></h3>
+<p>Each row registers a folder whose PNG files are used as custom icons. PME reads the files directly inside it, not its subfolders.
+Add a folder with <strong>+</strong>, or edit <strong>Path</strong> directly. Paths use the same absolute and relative rules as resource folders.
+After adding or changing PNG files outside Blender, reload them with the refresh button to the left of <strong>+</strong> in Custom Icon Directories.</p>
+<p>The row menu shows the icon count and provides <strong>Open Folder</strong>, <strong>Choose Folder…</strong>, and <strong>Remove Icon Folder</strong>.
+The list can be empty; then only the bundled icons are available. Removing an icon folder keeps its files on disk.</p>
+</section>
+<section id="setting-resources-save-locations">
+<span id="menu-backups-logs"></span><h3>Menu Backups / Logs<a class="headerlink" href="#setting-resources-save-locations" title="Link to this heading">¶</a></h3>
+<p><strong>Menu Backups</strong> sets the destination for menu-setting backups. <strong>Logs</strong> sets the destination for diagnostic logs.
+Edit each path directly or choose a folder using the button at its right end.
+Destinations can be inside a resource folder or elsewhere. Changing the resource list does not change these output locations.</p>
+<p>Path changes are saved in the <a class="reference internal" href="../reference/boot_options.html"><span class="std std-doc">boot config file</span></a>; <strong>Save Preferences</strong> is not required.
+Changing a location does not move existing files.</p>
+<p>Related: <a class="reference internal" href="../reference/file_locations.html"><span class="std std-doc">File Locations</span></a>, <a class="reference internal" href="custom_icons.html"><span class="std std-doc">Custom Icons</span></a></p>
+<hr class="docutils" />
+</section>
+</section>
+<section id="settings-dependencies">
+<span id="dependencies"></span><h2>Dependencies<a class="headerlink" href="#settings-dependencies" title="Link to this heading">¶</a></h2>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.5: </span>Added the Dependencies tab to inspect script files and external add-ons referenced by menus.</p>
+</div>
+<p>See what your menus need from outside PME: the script files they call, and the add-ons that provide their operators, panels, menus and properties.</p>
+<section id="setting-dependencies-scripts">
+<span id="scripts"></span><h3>Scripts<a class="headerlink" href="#setting-dependencies-scripts" title="Link to this heading">¶</a></h3>
+<p>Lists the files in your <a class="reference internal" href="#setting-resources-root-directory">Script Directories</a> and shows which slots call each one. Create, edit and remove script files here. See <a class="reference internal" href="../reference/script_management.html"><span class="std std-doc">Managing Scripts</span></a> for the operations.</p>
+<p>When different files share the same script path, they are listed above this box as well as on the Resources tab.</p>
+</section>
+<section id="setting-dependencies-addons">
+<span id="add-ons"></span><h3>Add-ons<a class="headerlink" href="#setting-dependencies-addons" title="Link to this heading">¶</a></h3>
+<p>The list shows which add-ons provide the operators and panels in your menus. If you expect an entry in an empty list, enable the add-on and click the refresh button at the top right.</p>
+<p>When you confirm a slot, and when PME scans the menus (after startup, after an import, and with the refresh button), it looks up which add-on registered each operator, panel, menu, Python module and property that a slot names. PME keeps this record with its settings and writes it into exported files and backups, so it can still name the add-on after the add-on is disabled or removed, and after you import the menus into another Blender.</p>
+<ul class="simple">
+<li><p><strong>Name</strong>: the add-on’s name as PME last read it.</p></li>
+<li><p><strong>State</strong>: how Blender has the add-on now.</p>
+<ul>
+<li><p><strong>Enabled</strong>: loaded and running.</p></li>
+<li><p><strong>Disabled</strong>: installed but turned off.</p></li>
+<li><p><strong>Not installed</strong>: no copy was found where Blender keeps add-ons.</p></li>
+<li><p><strong>Not enabled</strong>: not enabled, and PME has not yet checked whether it is installed. This can show before the menus are scanned in the current session.</p></li>
+<li><p><strong>Enabled but not loaded</strong>: turned on in Blender’s Preferences, but not loaded (its files are missing, or it fails to load in this Blender version).</p></li>
+<li><p><strong>Installed in more than one place</strong>: copies with the same package name exist in more than one location, so PME cannot tell which one the menus used.</p></li>
+</ul>
+</li>
+<li><p><strong>N not found</strong>: shown on an enabled add-on when some recorded names are not registered now (for example, because a tool is switched off in the add-on’s own preferences or was renamed in a newer version). Hover to see the names, or click to jump to the slots that use them.</p></li>
+<li><p><strong>Show in Add-ons</strong> (gear): opens Blender’s Add-ons list with this add-on searched and expanded so you can enable it or change its preferences. This leaves PME settings; clear the Add-ons search field to see every add-on again. Hidden for add-ons that are not installed.</p></li>
+<li><p><strong>Used by</strong> (link): jumps to the slot that uses this add-on, or opens a list when there are several. Hover to see the recorded names.</p></li>
+</ul>
+<p>The refresh button at the top right of the box scans all menus again. A note above the list tells you when the menus have not been scanned in this session; the list then shows the saved record and can include add-ons that no menu uses any more.</p>
+<p>Keep these limits in mind when you read the list:</p>
+<ul class="simple">
+<li><p>An add-on can still be used by a menu even if it does not appear here. PME can record an add-on only while it is enabled, so a row appears after you confirm a slot or PME scans the menus with that add-on enabled, or after you import menus whose file carries the record.</p></li>
+<li><p>A name that a slot builds while it runs cannot be read, so it is not recorded.</p></li>
+<li><p>Add-ons bundled with Blender are listed like any other add-on.</p></li>
+<li><p><strong>Unknown provider</strong> collects properties that an add-on or a script added to Blender when Blender cannot tell which one added them. Rows for Blender itself and for Pie Menu Editor appear only when one of their recorded names is not found.</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+</section>
+<section id="settings-hotkeys">
+<span id="hotkeys"></span><h2>Hotkeys<a class="headerlink" href="#settings-hotkeys" title="Link to this heading">¶</a></h2>
+<p>Configures PME’s own hotkeys and shared input timing: the PME and Widget Context Menu shortcuts, plus HOLD / CHORD / TWEAK time and distance thresholds.</p>
+<section id="setting-pme-hotkey">
+<span id="pme-hotkey"></span><h3>PME Hotkey<a class="headerlink" href="#setting-pme-hotkey" title="Link to this heading">¶</a></h3>
+<p>Opens the <a class="reference internal" href="context_menu.html#capture-menu"><span class="std std-ref">Capture Menu</span></a> (Quick Capture). The default is <kbd class="kbd docutils literal notranslate">Ctrl</kbd>+<kbd class="kbd docutils literal notranslate">Shift</kbd>+<kbd class="kbd docutils literal notranslate">P</kbd>, registered in Blender’s <strong>Screen Editing</strong> keymap.</p>
+<p>Keep <strong>Also Use Ctrl+Shift+` (Grave Accent)</strong> enabled (default: on) if you also want the previous shortcut (<kbd class="kbd docutils literal notranslate">Ctrl</kbd>+<kbd class="kbd docutils literal notranslate">Shift</kbd>+<kbd class="kbd docutils literal notranslate">\</kbd>`) to open Quick Capture.</p>
+</section>
+<section id="setting-widget-context-menu-hotkey">
+<span id="widget-context-menu"></span><h3>Widget Context Menu<a class="headerlink" href="#setting-widget-context-menu-hotkey" title="Link to this heading">¶</a></h3>
+<p>Opens the context menu for UI elements captured through Interactive Panels, including buttons, properties, and panels. It provides actions such as adding the widget under the mouse to a PME menu or copying it.</p>
+<p>See <a class="reference internal" href="interactive_panels.html"><span class="std std-doc">Interactive Panels and Extend Panel</span></a> for details.</p>
+<p><strong>Hotkey Modes</strong></p>
+</section>
+<section id="setting-tweak-mode-threshold">
+<span id="drag-thresholds"></span><h3>Drag Thresholds<a class="headerlink" href="#setting-tweak-mode-threshold" title="Link to this heading">¶</a></h3>
+<p>These are Blender’s shared drag settings, also available in <strong>Preferences → Input → Mouse</strong>. They affect PME’s <strong>Tweak</strong> mode and Blender’s native drag gestures:</p>
+<ul class="simple">
+<li><p><strong>Mouse Drag Threshold</strong>: dragging while a mouse button is held.</p></li>
+<li><p><strong>Tablet Drag Threshold</strong>: dragging with a pen while a mouse button is held.</p></li>
+<li><p><strong>Drag Threshold</strong>: dragging while a keyboard key or another non-mouse button is held. This also applies when a pen or tablet button is mapped to a keyboard key.</p></li>
+</ul>
+<p>Blender’s UI scale adjusts these distances. Tweak starts when movement from the initial press exceeds the scaled threshold on either axis.</p>
+<div class="versionchanged">
+<p><span class="versionmodified changed">Changed in version 2.1.1: </span>Tweak now uses these input-specific settings and Blender’s UI scale. Previously, all Tweak shortcuts used the unscaled <strong>Drag Threshold</strong>, shown as <strong>Tweak Mode Threshold</strong>. Existing shortcuts adopt the new calculation, so their response distance can change. Saved settings are not rewritten.</p>
+</div>
+</section>
+<section id="setting-hold-mode-timeout">
+<span id="hold-mode-timeout"></span><h3>Hold Mode Timeout<a class="headerlink" href="#setting-hold-mode-timeout" title="Link to this heading">¶</a></h3>
+<p>Time after a key press before <strong>HOLD mode</strong> is recognized, in milliseconds. Range: 50–1000; default: 200.</p>
+</section>
+<section id="setting-chord-mode-timeout">
+<span id="chord-mode-timeout"></span><h3>Chord Mode Timeout<a class="headerlink" href="#setting-chord-mode-timeout" title="Link to this heading">¶</a></h3>
+<p>Time allowed for the next key after the first key in <strong>CHORD mode</strong>, in milliseconds. Range: 50–1000; default: 300.</p>
+</section>
+<section id="setting-show-next-key-chord">
+<span id="show-next-key-chord"></span><h3>Show Next Key Chord<a class="headerlink" href="#setting-show-next-key-chord" title="Link to this heading">¶</a></h3>
+<p>Shows a hint with the available next keys while entering a chord.</p>
+</section>
+<section id="setting-experimental-modes">
+<span id="native-click-click-drag"></span><h3>Native Click / Click Drag<a class="headerlink" href="#setting-experimental-modes" title="Link to this heading">¶</a></h3>
+<p>Shows Blender’s native <strong>Click / Click Drag</strong> in the Hotkey Mode menu. Hidden by default. Menus already using Click / Click Drag still show these choices when this setting is OFF.</p>
+<p>If Press handles the input on the same key, Click may not trigger. See <a class="reference internal" href="../reference/hotkey_modes.html#hotkey-mode-click-conflicts"><span class="std std-ref">When Click does not open</span></a>.</p>
+<p>Related: <a class="reference internal" href="editor_common_elements.html#hotkey-editor"><span class="std std-ref">Hotkey settings</span></a></p>
+<hr class="docutils" />
+</section>
+</section>
+<section id="settings-overlay">
+<span id="overlay"></span><h2>Overlay<a class="headerlink" href="#settings-overlay" title="Link to this heading">¶</a></h2>
+<p>Controls overlays shown while menus run, including Modal Operator controls and hints, and the Stack Key slot when <a class="reference internal" href="#setting-overlay-stack-key-slot-display"><span class="std std-ref">Slot Display</span></a> is Overlay Settings. Adjust font size, colors, position, and fade duration here.</p>
+<section id="setting-overlay-font-size">
+<span id="font-size"></span><h3>Font Size<a class="headerlink" href="#setting-overlay-font-size" title="Link to this heading">¶</a></h3>
+<p>Overlay font size in pixels, used for Modal Operator labels and for the Stack Key slot name shown when Slot Display is Overlay Settings. Range: 10–50; default: 24.</p>
+</section>
+<section id="setting-overlay-text-color">
+<span id="text-color"></span><h3>Text Color<a class="headerlink" href="#setting-overlay-text-color" title="Link to this heading">¶</a></h3>
+<p>Main overlay text color, in RGBA. Used for the current Modal Operator mode and for the Stack Key slot name shown when Slot Display is Overlay Settings.</p>
+</section>
+<section id="setting-overlay-secondary-color">
+<span id="secondary"></span><h3>Secondary<a class="headerlink" href="#setting-overlay-secondary-color" title="Link to this heading">¶</a></h3>
+<p>Secondary text color, in RGBA. Used for Modal value displays and for Stack Key supporting text shown when Slot Display is Overlay Settings.</p>
+</section>
+<section id="setting-overlay-background-color">
+<span id="background"></span><h3>Background<a class="headerlink" href="#setting-overlay-background-color" title="Link to this heading">¶</a></h3>
+<p>Overlay background color, in RGBA. Used only when <a class="reference internal" href="#setting-overlay-use-background">Use Background</a> is enabled.</p>
+</section>
+<section id="setting-overlay-use-background">
+<span id="use-background"></span><h3>Use Background<a class="headerlink" href="#setting-overlay-use-background" title="Link to this heading">¶</a></h3>
+<p>Draws a background panel behind the text.</p>
+</section>
+<section id="setting-overlay-use-shadow">
+<span id="use-shadow"></span><h3>Use Shadow<a class="headerlink" href="#setting-overlay-use-shadow" title="Link to this heading">¶</a></h3>
+<p>Adds a drop shadow to the text. Enabled by default.</p>
+</section>
+<section id="setting-overlay-alignment">
+<span id="alignment"></span><h3>Alignment<a class="headerlink" href="#setting-overlay-alignment" title="Link to this heading">¶</a></h3>
+<p>Positions the overlay within the screen, such as top, center, or bottom.</p>
+</section>
+<section id="setting-overlay-offset-x">
+<span id="offset-x"></span><h3>Offset X<a class="headerlink" href="#setting-overlay-offset-x" title="Link to this heading">¶</a></h3>
+<p>Horizontal offset from the screen edge, in pixels.</p>
+</section>
+<section id="setting-overlay-offset-y">
+<span id="offset-y"></span><h3>Offset Y<a class="headerlink" href="#setting-overlay-offset-y" title="Link to this heading">¶</a></h3>
+<p>Vertical offset from the screen edge, in pixels.</p>
+</section>
+<section id="setting-overlay-duration">
+<span id="duration"></span><h3>Duration<a class="headerlink" href="#setting-overlay-duration" title="Link to this heading">¶</a></h3>
+<p>Overlay display duration in seconds. Range: 1–10; default: 2.</p>
+<hr class="docutils" />
+</section>
+</section>
+<section id="settings-gpu-layout">
+<span id="gpu-layout"></span><h2>GPU Layout<a class="headerlink" href="#settings-gpu-layout" title="Link to this heading">¶</a></h2>
+<a class="reference internal image-reference" href="../_images/gpu-layout.png"><img alt="GPU Layout settings in PME" class="align-right" loading="lazy" src="../_images/gpu-layout.png" style="width: 25%;" />
+</a>
+<p>Choose how <a class="reference internal" href="floating_panel_editor.html"><span class="std std-doc">Floating Panels</span></a> behave and how to open Blender panels and menus as floating windows. <strong>General</strong> also applies to <a class="reference internal" href="vector_menu_editor.html"><span class="std std-doc">Vector Menus</span></a>.</p>
+<p><strong>General</strong></p>
+<section id="setting-show-unsupported-fpanel-ui">
+<span id="show-experimental-options"></span><h3>Show Experimental Options<a class="headerlink" href="#setting-show-unsupported-fpanel-ui" title="Link to this heading">¶</a></h3>
+<div class="versionchanged">
+<p><span class="versionmodified changed">Changed in version 2.5: </span>Renamed from <strong>Show Unsupported FPANEL UI</strong>.</p>
+</div>
+<p>Shows work-in-progress options for Floating Panels and Vector Menus. Enable it to <a class="reference internal" href="menu_map.html#map-shading-panels"><span class="std std-ref">add a whole Blender panel in Menu Map</span></a> or to use <strong>Add as Button</strong>, <strong>Add as Popover</strong> and <strong>Add as Panel</strong> for these menus in <a class="reference internal" href="interactive_panels.html"><span class="std std-doc">Interactive Panels</span></a>. Some controls may be unavailable.</p>
+</section>
+<section id="setting-show-unsupported-layout-notices">
+<span id="show-unsupported-layout-notices"></span><h3>Show Unsupported Layout Notices<a class="headerlink" href="#setting-show-unsupported-layout-notices" title="Link to this heading">¶</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.5: </span>Hid unsupported layout rows by default and added this toggle to inspect them when needed.</p>
+</div>
+<p>Turn this on to see a red row wherever PME cannot draw part of a Floating Panel or Vector Menu. Off by default. Error messages stay visible either way.</p>
+</section>
+<section id="setting-tooltip-max-width">
+<span id="tooltip-max-width"></span><h3>Tooltip Max Width<a class="headerlink" href="#setting-tooltip-max-width" title="Link to this heading">¶</a></h3>
+<p>Long tooltips wrap at <strong>600 pixels</strong> by default, before interface scaling. Choose a width from 160 to 1200 pixels. A narrow editor can wrap the text sooner.</p>
+<p><strong>Floating Panels</strong></p>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.5: </span>Added Minimize Animation, Window Keys, and Panel Toggles.</p>
+</div>
+</section>
+<section id="setting-fpanel-minimize-animation">
+<span id="minimize-animation"></span><h3>Minimize Animation<a class="headerlink" href="#setting-fpanel-minimize-animation" title="Link to this heading">¶</a></h3>
+<p>A <a class="reference internal" href="floating_panel_editor.html"><span class="std std-doc">Floating Panel</span></a> shrinks into its button when minimized and grows back when restored. Turn this off for an instant switch.</p>
+</section>
+<section id="setting-fpanel-window-keys">
+<span id="window-keys"></span><h3>Window Keys<a class="headerlink" href="#setting-fpanel-window-keys" title="Link to this heading">¶</a></h3>
+<p>With the pointer over a Floating Panel, use these keys to control its window. They are enabled by default. While typing or working outside the panel, the keys retain their usual functions.</p>
+<ul class="simple">
+<li><p>Hold <kbd class="kbd docutils literal notranslate">G</kbd> to move or <kbd class="kbd docutils literal notranslate">S</kbd> to scale. Move the pointer and release the key to confirm. Right-click or press <kbd class="kbd docutils literal notranslate">Esc</kbd> while holding the key to cancel.</p></li>
+<li><p>Press <kbd class="kbd docutils literal notranslate">M</kbd> to minimize, <kbd class="kbd docutils literal notranslate">F</kbd> to fit the height to the contents, or <kbd class="kbd docutils literal notranslate">X</kbd> to close the whole window, including any tabs shown in a column.</p></li>
+</ul>
+<p>Scaling follows Blender’s <strong>Preferences → Navigation</strong> zoom settings, just like <kbd class="kbd docutils literal notranslate">Ctrl</kbd> + middle-drag. The top and the side farthest from the pointer stay in place. Start in the middle to keep the panel centered. Drag an edge to resize the window without scaling its contents.</p>
+<p>If a narrow title bar hides the buttons and tabs, drag the bar to move the panel, or right-click it for <strong>Fit</strong>, <strong>Minimize</strong> and <strong>Close</strong>.</p>
+</section>
+<section id="setting-fpanel-panel-toggles">
+<span id="panel-toggles"></span><h3>Panel Toggles<a class="headerlink" href="#setting-fpanel-panel-toggles" title="Link to this heading">¶</a></h3>
+<p>Choose where the round panel buttons line up along the editor edge. The default is <strong>Bottom</strong>. Click a lit button to minimize its panel and click again to restore it. Drag across several buttons to switch them together.</p>
+<p><strong>Tabs</strong></p>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.5: </span>Added Floating Panel Tabs, Tab Style, and Tab Drag.</p>
+</div>
+</section>
+<section id="setting-fpanel-tabs">
+<span id="floating-panel-tabs"></span><h3>Floating Panel Tabs<a class="headerlink" href="#setting-fpanel-tabs" title="Link to this heading">¶</a></h3>
+<p>Open two Floating Panels in the same editor. Right-click one title bar and choose the <strong>Add Tab</strong> entry for the other panel. Use <strong>Detach Tab</strong> to separate them again. Tabs are enabled by default. Turning them off breaks up the group and leaves only the front panel open.</p>
+</section>
+<section id="setting-fpanel-tab-style">
+<span id="tab-style"></span><h3>Tab Style<a class="headerlink" href="#setting-fpanel-tab-style" title="Link to this heading">¶</a></h3>
+<p>Choose how to switch between panels that share a window.</p>
+<div class="sd-container-fluid sd-sphinx-override sd-mb-4 docutils">
+<div class="sd-row sd-row-cols-1 sd-row-cols-xs-1 sd-row-cols-sm-1 sd-row-cols-md-3 sd-row-cols-lg-3 sd-g-2 sd-g-xs-2 sd-g-sm-2 sd-g-md-2 sd-g-lg-2 docutils">
+<div class="sd-col sd-d-flex-column docutils">
+<figure class="align-default" id="id4">
+<a class="reference internal image-reference" href="../_images/tabs.png"><img alt="The cube and camera icons sit beside the active Light tab across the top." loading="lazy" src="../_images/tabs.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text"><strong>Tabs</strong> (default)</span><a class="headerlink" href="#id4" title="Link to this image">¶</a></p>
+<div class="legend">
+<p>Click a tab in the row across the title bar.</p>
+</div>
+</figcaption>
+</figure>
+</div>
+<div class="sd-col sd-d-flex-column docutils">
+<figure class="align-default" id="id5">
+<a class="reference internal image-reference" href="../_images/dropdown.png"><img alt="Clicking the arrow beside Light lists Mesh, Camera and Light." loading="lazy" src="../_images/dropdown.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text"><strong>Dropdown</strong></span><a class="headerlink" href="#id5" title="Link to this image">¶</a></p>
+<div class="legend">
+<p>Click the arrow and choose a panel from the list.</p>
+</div>
+</figcaption>
+</figure>
+</div>
+<div class="sd-col sd-d-flex-column docutils">
+<figure class="align-default" id="id6">
+<a class="reference internal image-reference" href="../_images/side-strip.png"><img alt="Cube, camera and sun icons run down the left edge of the panel." loading="lazy" src="../_images/side-strip.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text"><strong>Side Strip</strong></span><a class="headerlink" href="#id6" title="Link to this image">¶</a></p>
+<div class="legend">
+<p>Click a tab in the column along the left edge.</p>
+</div>
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>To change the style for one window, right-click its title bar and choose <strong>Tabs</strong> or <strong>Side Strip</strong>.</p>
+</section>
+<section id="setting-fpanel-tab-drag">
+<span id="tab-drag"></span><h3>Tab Drag<a class="headerlink" href="#setting-fpanel-tab-drag" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Arrange</strong> (default): click to switch. Drag a tab to reorder it, pull it out, or move it to another window. Drag one title bar onto another window to group the panels.</p></li>
+<li><p><strong>Switch</strong>: press and slide across tabs to switch as you go. Hold <kbd class="kbd docutils literal notranslate">Ctrl</kbd> while dragging to rearrange tabs or group windows.</p></li>
+</ul>
+<p>The mouse wheel switches tabs in either mode.</p>
+<p><strong>Blender UI (Beta)</strong></p>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.5: </span>Added the grip/button entry for opening Blender panels and menus directly as Floating Panels.</p>
+</div>
+</section>
+<section id="setting-fpanel-panel-entry">
+<span id="show-open-as-floating-panel"></span><h3>Show “Open as Floating Panel”<a class="headerlink" href="#setting-fpanel-panel-entry" title="Link to this heading">¶</a></h3>
+<p>Click the dotted grip in a Blender panel or menu to keep its controls open in a Floating Panel. If prompted, click the editor where you want it. This button is on by default. With <a class="reference internal" href="interactive_panels.html"><span class="std std-doc">Interactive Panels</span></a> active, choose <strong>Open as Floating Panel</strong> from <strong>PME Interactive</strong>.</p>
+</section>
+<section id="setting-fpanel-entry-appearance">
+<span id="appearance"></span><h3>Appearance<a class="headerlink" href="#setting-fpanel-entry-appearance" title="Link to this heading">¶</a></h3>
+<p><strong>Label</strong> shows the icon and <strong>Open as Floating Panel</strong>. <strong>Grip</strong> (default) uses a short row of dots. Click either to open the same panel.</p>
+</section>
+<section id="setting-fpanel-first-in-menus">
+<span id="first-in-menus"></span><h3>First in Menus<a class="headerlink" href="#setting-fpanel-first-in-menus" title="Link to this heading">¶</a></h3>
+<p>On by default. Turn it off to put the button last and keep Blender’s menu number shortcuts in their usual positions. This also moves the grip in floating submenus. The button in a Blender panel stays at the bottom.</p>
+<div class="sd-container-fluid sd-sphinx-override sd-mb-4 docutils">
+<div class="sd-row sd-row-cols-1 sd-row-cols-xs-1 sd-row-cols-sm-1 sd-row-cols-md-3 sd-row-cols-lg-3 sd-g-2 sd-g-xs-2 sd-g-sm-2 sd-g-md-2 sd-g-lg-2 docutils">
+<div class="sd-col sd-d-flex-column docutils">
+<figure class="align-default" id="id7">
+<a class="reference internal image-reference" href="../_images/label-first.png"><img alt="Open as Floating Panel appears above Location in the Clear menu." loading="lazy" src="../_images/label-first.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text"><strong>Label</strong> · First</span><a class="headerlink" href="#id7" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+</div>
+<div class="sd-col sd-d-flex-column docutils">
+<figure class="align-default" id="id8">
+<a class="reference internal image-reference" href="../_images/grip-first.png"><img alt="The dotted grip appears above Location." loading="lazy" src="../_images/grip-first.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text"><strong>Grip</strong> · First (default)</span><a class="headerlink" href="#id8" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+</div>
+<div class="sd-col sd-d-flex-column docutils">
+<figure class="align-default" id="id9">
+<a class="reference internal image-reference" href="../_images/grip-last.png"><img alt="Turning off First in Menus moves the grip below Origin." loading="lazy" src="../_images/grip-last.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text"><strong>Grip</strong> · Last</span><a class="headerlink" href="#id9" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p><strong>Debug (development and layout comparison)</strong></p>
+<p>Not needed for everyday editing. These options are used to compare layouts and test GPU rendering.</p>
+</section>
+<section id="setting-sync-fpanel-to-dialog">
+<span id="sync-fpanel-to-dialog"></span><h3>Sync FPANEL to DIALOG<a class="headerlink" href="#setting-sync-fpanel-to-dialog" title="Link to this heading">¶</a></h3>
+<p>Opens a Popup Dialog copy alongside the Floating Panel so you can compare their layouts.</p>
+<hr class="docutils" />
+</section>
+</section>
+<section id="settings-pie">
+<span id="pie-menu"></span><h2>Pie Menu<a class="headerlink" href="#settings-pie" title="Link to this heading">¶</a></h2>
+<p>Controls Pie Menu appearance and defaults, including titles, restoring the mouse position, and extra slot spacing. Radius and threshold settings share Blender’s standard input preferences and can be changed here as well.</p>
+<section id="setting-show-title">
+<span id="show-title"></span><h3>Show Title<a class="headerlink" href="#setting-show-title" title="Link to this heading">¶</a></h3>
+<p>Shows the menu name above the Pie Menu. Enabled by default.</p>
+</section>
+<section id="setting-restore-mouse-position">
+<span id="restore-mouse-position"></span><h3>Restore Mouse Position<a class="headerlink" href="#setting-restore-mouse-position" title="Link to this heading">¶</a></h3>
+<p>Restores the mouse to its starting position after the Pie Menu hotkey is released. When disabled, the mouse remains in the direction of the selected slot.</p>
+</section>
+<section id="setting-extra-pie-slot-gap-size">
+<span id="extra-pie-slot-gap-size"></span><h3>Extra Pie Slot Gap Size<a class="headerlink" href="#setting-extra-pie-slot-gap-size" title="Link to this heading">¶</a></h3>
+<p>Spacing for the two extra slots <strong>above</strong> and <strong>below</strong> the pie’s eight directions.</p>
+</section>
+<section id="setting-animation-timeout">
+<span id="animation-timeout-blender"></span><h3>Animation Timeout (Blender)<a class="headerlink" href="#setting-animation-timeout" title="Link to this heading">¶</a></h3>
+<p>The animation duration when a Pie Menu opens. Shared with Blender’s standard input preferences.</p>
+</section>
+<section id="setting-initial-timeout">
+<span id="initial-timeout-blender"></span><h3>Initial Timeout (Blender)<a class="headerlink" href="#setting-initial-timeout" title="Link to this heading">¶</a></h3>
+<p>The delay between opening a Pie Menu and accepting input. Shared with Blender’s standard input preferences.</p>
+</section>
+<section id="setting-menu-radius">
+<span id="menu-radius-blender"></span><h3>Menu Radius (Blender)<a class="headerlink" href="#setting-menu-radius" title="Link to this heading">¶</a></h3>
+<p>Pie Menu radius, shared with Blender’s standard input preferences. An individual menu’s <a class="reference internal" href="pie_menu_editor.html"><span class="std std-doc">Radius</span></a> setting overrides this value for that menu.</p>
+</section>
+<section id="setting-menu-threshold">
+<span id="menu-threshold-blender"></span><h3>Menu Threshold (Blender)<a class="headerlink" href="#setting-menu-threshold" title="Link to this heading">¶</a></h3>
+<p>The slot selection threshold (gesture distance), shared with Blender’s standard input preferences.</p>
+</section>
+<section id="setting-menu-confirm">
+<span id="menu-confirm-blender"></span><h3>Menu Confirm (Blender)<a class="headerlink" href="#setting-menu-confirm" title="Link to this heading">¶</a></h3>
+<p>The gesture confirmation threshold, shared with Blender’s standard input preferences.</p>
+<p>Related: <a class="reference internal" href="pie_menu_editor.html"><span class="std std-doc">Pie Menu Editor</span></a></p>
+<hr class="docutils" />
+</section>
+</section>
+<section id="settings-vector-menu">
+<span id="vector-menu"></span><h2>Vector Menu<a class="headerlink" href="#settings-vector-menu" title="Link to this heading">¶</a></h2>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.1.</span></p>
+</div>
+<p>These settings apply to all <a class="reference internal" href="vector_menu_editor.html"><span class="std std-doc">Vector Menus</span></a> the next time you open them.</p>
+<section id="setting-vector-menu-show-title">
+<span id="id2"></span><h3>Show Title<a class="headerlink" href="#setting-vector-menu-show-title" title="Link to this heading">¶</a></h3>
+<p>Shows the menu name at the center by default.</p>
+</section>
+<section id="setting-vector-menu-display-scale">
+<span id="display-scale"></span><h3>Display Scale<a class="headerlink" href="#setting-vector-menu-display-scale" title="Link to this heading">¶</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.4.</span></p>
+</div>
+<p>Scales text, icons, spacing and submenus together the next time you open a menu. The default is <strong>1.00</strong> (100%). Choose <strong>1.50</strong> for 150%.</p>
+</section>
+<section id="setting-vector-menu-panel-opacity">
+<span id="panel-opacity"></span><h3>Panel Opacity<a class="headerlink" href="#setting-vector-menu-panel-opacity" title="Link to this heading">¶</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.5.</span></p>
+</div>
+<p>Adjusts the opacity of panel backgrounds and expanded menu frames. The default is <strong>94%</strong>.</p>
+</section>
+<section id="setting-vector-menu-maximum-slot-width">
+<span id="maximum-slot-width"></span><h3>Maximum Slot Width<a class="headerlink" href="#setting-vector-menu-maximum-slot-width" title="Link to this heading">¶</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.2.</span></p>
+</div>
+<p>If a long label ends in an ellipsis, raise the width limit. The default is <strong>15 times the slot height</strong>. Space between neighboring directions can still limit the width.</p>
+<div class="sd-container-fluid sd-sphinx-override sd-mb-4 docutils">
+<div class="sd-row sd-row-cols-1 sd-row-cols-xs-1 sd-row-cols-sm-1 sd-row-cols-md-2 sd-row-cols-lg-2 sd-g-2 sd-g-xs-2 sd-g-sm-2 sd-g-md-2 sd-g-lg-2 docutils">
+<div class="sd-col sd-d-flex-column docutils">
+<figure class="align-default" id="id10">
+<a class="reference internal image-reference" href="../_images/slot-width-5.png"><img alt="The right slot shortens Apply Rotation &amp; Scale to Apply R…" loading="lazy" src="../_images/slot-width-5.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text"><strong>5</strong> · Shortened label</span><a class="headerlink" href="#id10" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+</div>
+<div class="sd-col sd-d-flex-column docutils">
+<figure class="align-default" id="id11">
+<a class="reference internal image-reference" href="../_images/slot-width-15.png"><img alt="The same slot now shows Apply Rotation &amp; Scale in full." loading="lazy" src="../_images/slot-width-15.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-text"><strong>15</strong> (default) · Full label</span><a class="headerlink" href="#id11" title="Link to this image">¶</a></p>
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p><strong>Visual Mode Entry</strong></p>
+</section>
+<section id="setting-vector-menu-hold-dwell">
+<span id="hold-dwell-ms"></span><h3>Hold Dwell (ms)<a class="headerlink" href="#setting-vector-menu-hold-dwell" title="Link to this heading">¶</a></h3>
+<p>Hold the hotkey and pause the pointer for <strong>200 ms</strong> by default to display the menu. The same delay applies when you pause on a child menu to enter it. <a class="reference internal" href="#setting-hold-mode-timeout">Hold Mode Timeout</a> controls the hotkey’s Hold mode separately.</p>
+<p><strong>Visual Navigation</strong></p>
+</section>
+<section id="setting-vector-menu-visual-low-speed-path">
+<span id="visual-low-speed-path-px"></span><h3>Visual Low Speed Path (px)<a class="headerlink" href="#setting-vector-menu-visual-low-speed-path" title="Link to this heading">¶</a></h3>
+<p>How far the pointer may move while pausing to enter a child menu. The default is <strong>14 pixels</strong>.</p>
+<p><strong>Gesture</strong></p>
+</section>
+<section id="setting-vector-menu-min-mark-distance">
+<span id="min-mark-distance"></span><h3>Min Mark Distance<a class="headerlink" href="#setting-vector-menu-min-mark-distance" title="Link to this heading">¶</a></h3>
+<p>How far you must move from the center to start a directional gesture. The default is <strong>15</strong>.</p>
+</section>
+<section id="setting-vector-menu-notification-duration">
+<span id="notification-duration-s"></span><h3>Notification Duration (s)<a class="headerlink" href="#setting-vector-menu-notification-duration" title="Link to this heading">¶</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.2.1.</span></p>
+</div>
+<p>Gesture feedback lasts <strong>0.70 seconds</strong> by default, including fade-out. Set it to <strong>0</strong> to hide it.</p>
+<p><strong>Visual Selection</strong></p>
+</section>
+<section id="setting-vector-menu-select-button">
+<span id="select-button"></span><h3>Select Button<a class="headerlink" href="#setting-vector-menu-select-button" title="Link to this heading">¶</a></h3>
+<p>Choose the mouse button for selecting a visible item. The default is <strong>Left Mouse</strong>.</p>
+<p><strong>Enum Presentation</strong></p>
+</section>
+<section id="setting-vector-menu-enum-strategy">
+<span id="enum-strategy"></span><h3>Enum Strategy<a class="headerlink" href="#setting-vector-menu-enum-strategy" title="Link to this heading">¶</a></h3>
+<div class="versionchanged">
+<p><span class="versionmodified changed">Changed in version 2.5: </span>Changed the default to <strong>Virtual Nest</strong> (<strong>Hover Menu</strong> was renamed to <strong>Slot Buttons</strong> in 2.4).</p>
+</div>
+<p><strong>Virtual Nest</strong> (default) opens a child level with one option per direction. <strong>Slot Buttons</strong> puts the choices inside the slot. In the slot’s <strong>Enum Presentation</strong>, use <strong>Global</strong> to follow this setting. Extra top and bottom slots always use <strong>Slot Buttons</strong>.</p>
+<hr class="docutils" />
+</section>
+</section>
+<section id="settings-menu">
+<span id="regular-menu"></span><h2>Regular Menu<a class="headerlink" href="#settings-menu" title="Link to this heading">¶</a></h2>
+<p>Controls how Regular Menus (dropdowns) open by default, including whether hovering opens submenus and the delay before they appear.</p>
+<section id="setting-open-on-mouse-over">
+<span id="open-on-mouse-over-blender"></span><h3>Open on Mouse Over (Blender)<a class="headerlink" href="#setting-open-on-mouse-over" title="Link to this heading">¶</a></h3>
+<p>Opens submenus when the mouse hovers over their entries. Shared with Blender’s standard input preferences.</p>
+</section>
+<section id="setting-top-level">
+<span id="top-level"></span><h3>Top Level<a class="headerlink" href="#setting-top-level" title="Link to this heading">¶</a></h3>
+<p>Delay before a top-level menu opens. Applies when <a class="reference internal" href="#setting-open-on-mouse-over">Open on Mouse Over</a> is enabled.</p>
+</section>
+<section id="setting-sub-level">
+<span id="sub-level"></span><h3>Sub Level<a class="headerlink" href="#setting-sub-level" title="Link to this heading">¶</a></h3>
+<p>Delay before a submenu opens. Applies when <a class="reference internal" href="#setting-open-on-mouse-over">Open on Mouse Over</a> is enabled.</p>
+<p>Related: <a class="reference internal" href="regular_menu_editor.html"><span class="std std-doc">Regular Menu Editor</span></a></p>
+<hr class="docutils" />
+</section>
+</section>
+<section id="settings-popup">
+<span id="popup-dialog"></span><h2>Popup Dialog<a class="headerlink" href="#settings-popup" title="Link to this heading">¶</a></h2>
+<p>Controls Popup Dialog defaults: spacer behavior, link buttons, the initial mode of new dialogs, and maximum Toolbar size.</p>
+<section id="setting-use-spacer-separator">
+<span id="use-spacer-separator-by-default"></span><h3>Use ‘Spacer’ Separator by Default<a class="headerlink" href="#setting-use-spacer-separator" title="Link to this heading">¶</a></h3>
+<p>Treats empty slots as <strong>Spacers</strong> (flexible space) by default. When disabled, they become fixed-width separators.</p>
+</section>
+<section id="setting-popup-editor-link-buttons">
+<span id="id3"></span><h3>Editor Link Buttons<a class="headerlink" href="#setting-popup-editor-link-buttons" title="Link to this heading">¶</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.0.5.</span></p>
+</div>
+<p>The same setting as <a class="reference internal" href="#setting-editor-link-buttons">Editor Link Buttons in General</a>.</p>
+</section>
+<section id="setting-default-popup-mode">
+<span id="default-mode"></span><h3>Default Mode<a class="headerlink" href="#setting-default-popup-mode" title="Link to this heading">¶</a></h3>
+<p>Chooses <strong>Pie Mode</strong> or <strong>Popup Mode</strong> as the default for new Popup Dialogs.</p>
+</section>
+<section id="setting-toolbars-max-width">
+<span id="max-width-toolbars"></span><h3>Max Width (Toolbars)<a class="headerlink" href="#setting-toolbars-max-width" title="Link to this heading">¶</a></h3>
+<p>Maximum width of a vertical Toolbar, in pixels. Default: 60.</p>
+</section>
+<section id="setting-toolbars-max-height">
+<span id="max-height-toolbars"></span><h3>Max Height (Toolbars)<a class="headerlink" href="#setting-toolbars-max-height" title="Link to this heading">¶</a></h3>
+<p>Maximum height of a horizontal Toolbar, in pixels. Default: 60.</p>
+<p>Related: <a class="reference internal" href="popup_dialog_editor.html"><span class="std std-doc">Popup Dialog Editor</span></a></p>
+<hr class="docutils" />
+</section>
+</section>
+<section id="settings-modal">
+<span id="modal-operator"></span><h2>Modal Operator<a class="headerlink" href="#settings-modal" title="Link to this heading">¶</a></h2>
+<p>Controls default mouse behavior and movement increments for each property type in Modal Operators. These defaults determine which direction and distance of movement changes a value. Override them for an individual Modal Operator in its advanced settings.</p>
+<section id="setting-mouse-movement-direction">
+<span id="mouse-movement-direction"></span><h3>Mouse Movement Direction<a class="headerlink" href="#setting-mouse-movement-direction" title="Link to this heading">¶</a></h3>
+<p>Chooses which mouse movement changes values, such as vertical, horizontal, or distance. Applies to Modal Operators globally.</p>
+</section>
+<section id="setting-mouse-threshold-int">
+<span id="mouse-threshold-int"></span><h3>Mouse Threshold (Int)<a class="headerlink" href="#setting-mouse-threshold-int" title="Link to this heading">¶</a></h3>
+<p>Mouse movement in pixels required to <strong>change an INT property by 1</strong>. Lower values are more sensitive; higher values require more movement.</p>
+</section>
+<section id="setting-mouse-threshold-float">
+<span id="mouse-threshold-float"></span><h3>Mouse Threshold (Float)<a class="headerlink" href="#setting-mouse-threshold-float" title="Link to this heading">¶</a></h3>
+<p>Mouse movement for one step of a FLOAT property, based on that property’s step value.</p>
+</section>
+<section id="setting-mouse-threshold-bool">
+<span id="mouse-threshold-bool"></span><h3>Mouse Threshold (Bool)<a class="headerlink" href="#setting-mouse-threshold-bool" title="Link to this heading">¶</a></h3>
+<p>Threshold for toggling BOOL properties. Enable the toggle on the left to use a threshold and edit the field.</p>
+</section>
+<section id="setting-mouse-threshold-enum">
+<span id="mouse-threshold-enum"></span><h3>Mouse Threshold (Enum)<a class="headerlink" href="#setting-mouse-threshold-enum" title="Link to this heading">¶</a></h3>
+<p>Threshold for switching ENUM items. Enable the toggle on the left to use a threshold and edit the field.</p>
+</section>
+<section id="setting-modal-modern-display">
+<span id="modern-display-beta"></span><h3>Modern Display (Beta)<a class="headerlink" href="#setting-modal-modern-display" title="Link to this heading">¶</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.4.1.</span></p>
+</div>
+<p>Replaces the text table shown while a Modal Operator runs with a single status card (experimental; off by default). When enabled, the editor header stops showing confirm and cancel text.</p>
+<p>From top to bottom, the card displays:</p>
+<ul class="simple">
+<li><p><strong>Menu name and active property</strong>: the current value in large type and its position within its range.</p></li>
+<li><p><strong>Slot rows</strong>: keys (drawn with Blender status-bar mouse and key icons), slot name, and value. While a slot receives input, its keys appear pressed in the accent color.</p></li>
+<li><p><strong>Modifiers and confirm/cancel keys</strong>: when a mouse-driven numeric property is present, <kbd class="kbd docutils literal notranslate">Shift</kbd> (Precision) and <kbd class="kbd docutils literal notranslate">Ctrl</kbd> (Snap) also appear and light up while held.</p></li>
+</ul>
+<p>The three fields below place the card relative to the editor where the Modal Operator started (separate from the Overlay tab’s Alignment and Offset):</p>
+<ul class="simple">
+<li><p><strong>Alignment</strong>: the corner or edge where the card appears (default: <strong>Bottom Left</strong>).</p></li>
+<li><p><strong>Offset X</strong> / <strong>Offset Y</strong>: distance from the editor edge, scaled by the interface scale (defaults: 60 and 40; the default Offset X clears the 3D Viewport toolbar).</p></li>
+</ul>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Value visuals and sizing details</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p>When a slot reads a property directly, ranged numbers show a progress bar, Booleans show a checkbox, and Enums show the item name with dots. A slot with a Custom display value shows only that text.</p></li>
+<li><p><kbd class="kbd docutils literal notranslate">Shift</kbd> and <kbd class="kbd docutils literal notranslate">Ctrl</kbd> appear only when a mouse-driven numeric slot can use them (its own hotkey must not already use that modifier).</p></li>
+<li><p>Colors and size follow the Blender theme and interface scale rather than the Overlay Font Size and colors.</p></li>
+<li><p>If the starting editor is smaller than the card (such as a short Timeline), the card extends over neighboring editors while staying inside the window. If the card is taller than the window, it shows as many rows as fit plus a count of the rest.</p></li>
+</ul>
+</div>
+</details><p>Related: <a class="reference internal" href="modal_operator_editor.html"><span class="std std-doc">Modal Operator Editor</span></a></p>
+<hr class="docutils" />
+</section>
+</section>
+<section id="settings-stack-key">
+<span id="stack-key"></span><h2>Stack Key<a class="headerlink" href="#settings-stack-key" title="Link to this heading">¶</a></h2>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.4.1: </span>Added cursor-side slot display and Show List on Hold settings.</p>
+</div>
+<p>Settings for Stack Keys: how a running slot is displayed (<strong>Display</strong>) and how the <a class="reference internal" href="stack_key_editor.html#stack-advanced-settings"><span class="std std-ref">Show List on Hold</span></a> list behaves (<strong>Show List on Hold</strong>). Values are stored alongside Overlay settings.</p>
+<section id="setting-overlay-stack-key-slot-display">
+<span id="slot-display"></span><h3>Slot Display<a class="headerlink" href="#setting-overlay-stack-key-slot-display" title="Link to this heading">¶</a></h3>
+<p>Where a Stack Key shows the slot it has just run.</p>
+<ul class="simple">
+<li><p><strong>Left of Cursor</strong> (default) / <strong>Right of Cursor</strong>: shows three rows beside the cursor (previous slot, current slot, and next slot). The rows follow the cursor and stay visible for <a class="reference internal" href="#setting-overlay-stack-key-display-time"><span class="std std-ref">Display Time</span></a> (with <strong>Quick Repeat</strong>, they stay until the repeat window closes, so pressing again while visible always advances).</p></li>
+<li><p><strong>Overlay Settings</strong>: shows only the slot that ran, using the Overlay tab’s <strong>Alignment</strong>, <strong>Offset</strong>, and <strong>Duration</strong> (or until the repeat window closes with Quick Repeat).</p></li>
+</ul>
+<p>The previous and next rows simply show neighboring slots in list order; they do not predict which slot the next press will run.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Appearance and behavior details for cursor-side rows</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p><strong>Appearance and fade</strong>: width is fixed to the Stack Key’s longest slot name so it does not jump between presses. Colors use Blender’s semi-transparent menu theme and each slot’s accent color, with interface text sizing (not Overlay Font Size or colors). The active slot appears slightly larger in its accent color, and fades last after the frame and neighboring rows.</p></li>
+<li><p><strong>Small editors and modal operators</strong>: the rows follow the cursor within the originating window while avoiding headers and sidebars. If they do not fit when pressed, display falls back to <strong>Overlay Settings</strong>; while the cursor crosses an editor too small to fit them, they hide temporarily. While a modal operator is active, the rows stay in place.</p></li>
+</ul>
+</div>
+</details></section>
+<section id="setting-overlay-stack-key-display-time">
+<span id="display-time"></span><h3>Display Time<a class="headerlink" href="#setting-overlay-stack-key-display-time" title="Link to this heading">¶</a></h3>
+<p>How long the cursor-side rows stay visible after a Stack Key runs a slot, in milliseconds. Range: 300–5000; default: 500. With <strong>Quick Repeat</strong>, the rows stay until the repeat window closes instead.</p>
+<p>When <strong>Slot Display</strong> is <strong>Overlay Settings</strong>, the Overlay <a class="reference internal" href="#setting-overlay-duration"><span class="std std-ref">Duration</span></a> is used instead (though this value remains editable while <a class="reference internal" href="#setting-sticky-key-display"><span class="std std-ref">Sticky Key Display</span></a> is enabled because that card also dims after Display Time).</p>
+</section>
+<section id="setting-overlay-stack-key-list-rows">
+<span id="rows"></span><h3>Rows<a class="headerlink" href="#setting-overlay-stack-key-list-rows" title="Link to this heading">¶</a></h3>
+<p>Maximum rows shown at once in the <a class="reference internal" href="stack_key_editor.html#stack-advanced-settings"><span class="std std-ref">Show List on Hold</span></a> list. Range: 3–40; default: 12. If the editor under the cursor has less room, fewer rows appear; if fewer than two rows fit, the list is skipped and releasing the key runs the short-press slot.</p>
+<p>When more enabled slots exist than fit in the list, the next row peeks out faded at that end. Scroll one row at a time using either method:</p>
+<ul class="simple">
+<li><p><strong>Wheel or trackpad</strong>: scroll over the list with the mouse wheel or a two-finger trackpad gesture (trackpad scrolling follows your fingers like Menu Map and respects system scroll direction).</p></li>
+<li><p><strong>Edge hover</strong>: rest the pointer on the outer half of the first or last row (or just beyond it). The inner half does not scroll so you can still pick that row. After a wheel or trackpad scroll, edge scrolling waits until you move the pointer.</p></li>
+</ul>
+</section>
+<section id="setting-overlay-stack-key-list-delay">
+<span id="delay"></span><h3>Delay<a class="headerlink" href="#setting-overlay-stack-key-list-delay" title="Link to this heading">¶</a></h3>
+<p>How long a Stack Key with Show List on Hold must be held before its list opens, in milliseconds. Range: 50–2000; default: 200. Releasing sooner counts as a short press. This is separate from <a class="reference internal" href="#setting-hold-mode-timeout"><span class="std std-ref">Hold Mode Timeout</span></a> for menus with Hold hotkey mode.</p>
+</section>
+<section id="setting-overlay-stack-key-list-scroll-speed">
+<span id="scroll-speed"></span><h3>Scroll Speed<a class="headerlink" href="#setting-overlay-stack-key-list-scroll-speed" title="Link to this heading">¶</a></h3>
+<p>Rows per second the list scrolls while the pointer rests on the outer half of its first or last row. Range: 2–40; default: 10.</p>
+<hr class="docutils" />
+</section>
+</section>
+<section id="settings-developer">
+<span id="developer"></span><h2>Developer<a class="headerlink" href="#settings-developer" title="Link to this heading">¶</a></h2>
+<p>Settings for development and diagnostics, rather than everyday editing. Includes Boot Config, logging, development flags for backups and exports, experimental displays, and Keymap Doctor.</p>
+<p><strong>Boot Config</strong></p>
+<section id="setting-boot-config-open-folder">
+<span id="open-boot-config-folder"></span><h3>Open Boot Config Folder<a class="headerlink" href="#setting-boot-config-open-folder" title="Link to this heading">¶</a></h3>
+<p>Opens the Boot Config folder in your operating system’s file browser.</p>
+</section>
+<section id="setting-enable-import-pme-alias">
+<span id="enable-import-pme-alias"></span><h3>Enable import pme Alias<a class="headerlink" href="#setting-enable-import-pme-alias" title="Link to this heading">¶</a></h3>
+<p>Registers <code class="docutils literal notranslate"><span class="pre">sys.modules['pme']</span></code> so external scripts or add-ons can access PME’s public API with <code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">pme</span></code>. Takes effect on the next startup.</p>
+</section>
+<section id="setting-enable-init-log">
+<span id="enable-init-log"></span><h3>Enable Init Log<a class="headerlink" href="#setting-enable-init-log" title="Link to this heading">¶</a></h3>
+<p>Records initialization diagnostics when the add-on starts. Takes effect on the next startup.</p>
+</section>
+<section id="setting-use-bundled-loader-manifest">
+<span id="use-bundled-loader-manifest"></span><h3>Use Bundled Loader Manifest<a class="headerlink" href="#setting-use-bundled-loader-manifest" title="Link to this heading">¶</a></h3>
+<p>Uses the bundled loader manifest for faster startup. If the manifest is missing or damaged, PME falls back to dynamic discovery. Takes effect on the next startup. Enabled by default.</p>
+</section>
+<section id="setting-auto-save-candidate-on-startup">
+<span id="auto-save-candidate-on-startup"></span><h3>Auto-Save Candidate on Startup<a class="headerlink" href="#setting-auto-save-candidate-on-startup" title="Link to this heading">¶</a></h3>
+<p>After a successful startup, saves the dynamically discovered module order as a candidate manifest beside <code class="docutils literal notranslate"><span class="pre">loader_manifest.json</span></code>. Used when maintaining loader manifests.</p>
+<p><strong>Logger</strong></p>
+</section>
+<section id="setting-logger-open-folder">
+<span id="open-log-folder"></span><h3>Open Log Folder<a class="headerlink" href="#setting-logger-open-folder" title="Link to this heading">¶</a></h3>
+<p>Opens the log output folder in your operating system’s file browser.</p>
+</section>
+<section id="setting-logger-use-colors">
+<span id="use-colors"></span><h3>Use Colors<a class="headerlink" href="#setting-logger-use-colors" title="Link to this heading">¶</a></h3>
+<p>Colors console output. Enabled by default.</p>
+</section>
+<section id="setting-logger-file-output">
+<span id="file-output-jsonl"></span><h3>File Output (JSONL)<a class="headerlink" href="#setting-logger-file-output" title="Link to this heading">¶</a></h3>
+<p>Writes a JSONL log file for each session.</p>
+</section>
+<section id="setting-logger-keep-last">
+<span id="keep-last"></span><h3>Keep Last<a class="headerlink" href="#setting-logger-keep-last" title="Link to this heading">¶</a></h3>
+<p>Number of recent log entries retained in the in-memory ring buffer. Range: 0–5000; default: 200.</p>
+</section>
+<section id="setting-logger-categories">
+<span id="logger-categories"></span><h3>Logger Categories<a class="headerlink" href="#setting-logger-categories" title="Link to this heading">¶</a></h3>
+<p>Controls enablement and Log Level for each category. By default, internal and development categories are off; only the user-facing <code class="docutils literal notranslate"><span class="pre">user_exec</span></code> category is on, capturing warnings and errors.</p>
+</section>
+<section id="setting-logger-apply-level">
+<span id="apply-level-apply-to-all"></span><h3>Apply Level / Apply to All<a class="headerlink" href="#setting-logger-apply-level" title="Link to this heading">¶</a></h3>
+<p>Applies the selected Log Level to <strong>all categories</strong>. Choose a level in the dropdown, then click <code class="docutils literal notranslate"><span class="pre">Apply</span> <span class="pre">to</span> <span class="pre">All</span></code>.</p>
+<p><strong>Backup</strong></p>
+</section>
+<section id="setting-overwrite-backup-file">
+<span id="overwrite-backup-file"></span><h3>Overwrite Backup File<a class="headerlink" href="#setting-overwrite-backup-file" title="Link to this heading">¶</a></h3>
+<p>Makes <a class="reference internal" href="#setting-auto-backup">Auto Backup</a> <strong>overwrite a single file</strong> instead of creating separate timestamped files.</p>
+<p><strong>Export</strong></p>
+</section>
+<section id="setting-sort-exported-menus">
+<span id="sort-exported-menus-by-name"></span><h3>Sort Exported Menus by Name<a class="headerlink" href="#setting-sort-exported-menus" title="Link to this heading">¶</a></h3>
+<p>Sorts exported menus by name. When disabled, export preserves PME’s internal order.</p>
+<p><strong>Sticky Key</strong></p>
+</section>
+<section id="setting-sticky-key-display">
+<span id="sticky-key-display"></span><h3>Sticky Key Display<a class="headerlink" href="#setting-sticky-key-display" title="Link to this heading">¶</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 2.4.1.</span></p>
+</div>
+<p>Displays an on-screen card showing the slots a Sticky Key runs, making press and release states visible during screen recordings or tutorials (experimental; off by default).</p>
+<ul class="simple">
+<li><p><strong>On press</strong>: a card showing the <strong>On Press</strong> slot name appears pressed in at the Overlay tab’s <a class="reference internal" href="#setting-overlay-alignment"><span class="std std-ref">Alignment</span></a> and Offset X / Y in the active editor, with an indicator lit on its right while held.</p></li>
+<li><p><strong>While held</strong>: after the Stack Key <a class="reference internal" href="#setting-overlay-stack-key-display-time"><span class="std std-ref">Display Time</span></a>, the card dims so it stays out of the way.</p></li>
+<li><p><strong>On release</strong>: the card switches to the <strong>On Release</strong> slot name, rises back up, and disappears shortly afterward.</p></li>
+</ul>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Appearance and when the card is hidden</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p>Unnamed slots show the menu name. The card shares the shape and colors of the Stack Key rows rather than the Overlay Font Size and colors.</p></li>
+<li><p>The card is not shown when a Macro Operator runs the Sticky Key, when a Vector Menu slot runs it while the Vector Menu stays open (the Vector Menu displays its own slot), or when <strong>On Press</strong> ends the Sticky Key early via <code class="docutils literal notranslate"><span class="pre">return_value</span></code>.</p></li>
+</ul>
+</div>
+</details><p><strong>Keymap Doctor</strong></p>
+</section>
+<section id="setting-keymap-diagnostics">
+<span id="keymap-doctor"></span><h3>Keymap Doctor<a class="headerlink" href="#setting-keymap-diagnostics" title="Link to this heading">¶</a></h3>
+<p><strong>Scan Keymaps</strong> compares each PME hotkey with Blender’s active user keymap and reports conflicts within the same keymap. It also lists empty PME entries, PME entries that may have become embedded in the <code class="docutils literal notranslate"><span class="pre">active</span></code> layer, and hotkeys that could not be fully checked.</p>
+<p>Combinations intentionally handled by PME’s dispatcher, such as different Hotkey Modes, different chords, or mouse modifiers, are reported as information rather than counted as conflicts. Duplicate Hotkey Modes or chords and extra ghost entries remain conflicts.</p>
+<p>Scanning, copying the summary, and exporting a report do not change keymaps. <strong>Clean Up Empty Items</strong> removes only PME entries confirmed to be empty. Conflicting entries are not automatically changed or deleted.</p>
+</section>
+</section>
+<hr class="docutils" />
+<section id="related-pages">
+<h2>Related Pages<a class="headerlink" href="#related-pages" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference internal" href="editor_common_elements.html"><span class="std std-doc">Common Editor Elements</span></a></p></li>
+<li><p><a class="reference internal" href="editor_common_elements.html#hotkey-editor"><span class="std std-ref">Hotkey settings</span></a></p></li>
+<li><p><a class="reference internal" href="../reference/boot_options.html"><span class="std std-doc">Boot Options</span></a></p></li>
+<li><p><a class="reference internal" href="../reference/developer_options.html"><span class="std std-doc">Developer Options</span></a></p></li>
+<li><p><a class="reference internal" href="../reference/file_locations.html"><span class="std std-doc">File Locations</span></a></p></li>
+</ul>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="../reference/command_text.html">
+              <div class="page-info">
+                <div class="context">
+                  <span>Next</span>
+                </div>
+                <div class="title">Writing and Running Code</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          <a class="prev-page" href="custom_icons.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Previous</span>
+                </div>
+                
+                <div class="title">Custom Icons</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2025, Pluglug and contributors
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Settings</a><ul>
+<li><a class="reference internal" href="#settings-general">General</a><ul>
+<li><a class="reference internal" href="#setting-n-panel-preferences">N-Panel Preferences</a></li>
+<li><a class="reference internal" href="#setting-expand-slot-tools">Expand Slot Tools</a></li>
+<li><a class="reference internal" href="#setting-operator-editor">Operator Editor</a></li>
+<li><a class="reference internal" href="#setting-multiline-command-editor">Multi-line Command Editor</a></li>
+<li><a class="reference internal" href="#setting-recent-menu-targets">Recent Menu Targets</a></li>
+<li><a class="reference internal" href="#setting-editor-link-buttons">Editor Link Buttons</a></li>
+<li><a class="reference internal" href="#setting-persist-tree-state">Persist Tree State</a></li>
+<li><a class="reference internal" href="#setting-show-tree-group-counts">Show Tree Group Counts</a></li>
+<li><a class="reference internal" href="#setting-list-width">List Width</a></li>
+<li><a class="reference internal" href="#setting-list-rows">List Rows</a></li>
+<li><a class="reference internal" href="#setting-pme-popup-width">PME Popup Width</a></li>
+<li><a class="reference internal" href="#setting-search-keywords">Search Keywords</a></li>
+<li><a class="reference internal" href="#setting-menu-map-keep-open">Keep Open When Window Is Inactive</a></li>
+<li><a class="reference internal" href="#setting-auto-backup">Auto Backup</a></li>
+<li><a class="reference internal" href="#setting-show-file-after-export">Show File After Export</a></li>
+<li><a class="reference internal" href="#setting-auto-tag-new-menus">Auto-Tag New Menus</a></li>
+<li><a class="reference internal" href="#setting-scan-menus-on-startup">Scan Menus on Startup</a></li>
+<li><a class="reference internal" href="#setting-cache-scripts">Cache Scripts</a></li>
+<li><a class="reference internal" href="#setting-show-error-trace">Show Error Trace</a></li>
+<li><a class="reference internal" href="#setting-persist-sidearea-tabs">Sidebar Tab Memory (Retired)</a></li>
+<li><a class="reference internal" href="#setting-show-command-tab-undo">Show Command Tab Undo</a></li>
+<li><a class="reference internal" href="#setting-preserve-side-area-space-state">Preserve Side Area State</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#settings-resources">Resources</a><ul>
+<li><a class="reference internal" href="#setting-resources-root-directory">Script Directories</a></li>
+<li><a class="reference internal" href="#setting-resources-open-folder">Row Menu</a></li>
+<li><a class="reference internal" href="#setting-resources-icon-folders">Custom Icon Directories</a></li>
+<li><a class="reference internal" href="#setting-resources-save-locations">Menu Backups / Logs</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#settings-dependencies">Dependencies</a><ul>
+<li><a class="reference internal" href="#setting-dependencies-scripts">Scripts</a></li>
+<li><a class="reference internal" href="#setting-dependencies-addons">Add-ons</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#settings-hotkeys">Hotkeys</a><ul>
+<li><a class="reference internal" href="#setting-pme-hotkey">PME Hotkey</a></li>
+<li><a class="reference internal" href="#setting-widget-context-menu-hotkey">Widget Context Menu</a></li>
+<li><a class="reference internal" href="#setting-tweak-mode-threshold">Drag Thresholds</a></li>
+<li><a class="reference internal" href="#setting-hold-mode-timeout">Hold Mode Timeout</a></li>
+<li><a class="reference internal" href="#setting-chord-mode-timeout">Chord Mode Timeout</a></li>
+<li><a class="reference internal" href="#setting-show-next-key-chord">Show Next Key Chord</a></li>
+<li><a class="reference internal" href="#setting-experimental-modes">Native Click / Click Drag</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#settings-overlay">Overlay</a><ul>
+<li><a class="reference internal" href="#setting-overlay-font-size">Font Size</a></li>
+<li><a class="reference internal" href="#setting-overlay-text-color">Text Color</a></li>
+<li><a class="reference internal" href="#setting-overlay-secondary-color">Secondary</a></li>
+<li><a class="reference internal" href="#setting-overlay-background-color">Background</a></li>
+<li><a class="reference internal" href="#setting-overlay-use-background">Use Background</a></li>
+<li><a class="reference internal" href="#setting-overlay-use-shadow">Use Shadow</a></li>
+<li><a class="reference internal" href="#setting-overlay-alignment">Alignment</a></li>
+<li><a class="reference internal" href="#setting-overlay-offset-x">Offset X</a></li>
+<li><a class="reference internal" href="#setting-overlay-offset-y">Offset Y</a></li>
+<li><a class="reference internal" href="#setting-overlay-duration">Duration</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#settings-gpu-layout">GPU Layout</a><ul>
+<li><a class="reference internal" href="#setting-show-unsupported-fpanel-ui">Show Experimental Options</a></li>
+<li><a class="reference internal" href="#setting-show-unsupported-layout-notices">Show Unsupported Layout Notices</a></li>
+<li><a class="reference internal" href="#setting-tooltip-max-width">Tooltip Max Width</a></li>
+<li><a class="reference internal" href="#setting-fpanel-minimize-animation">Minimize Animation</a></li>
+<li><a class="reference internal" href="#setting-fpanel-window-keys">Window Keys</a></li>
+<li><a class="reference internal" href="#setting-fpanel-panel-toggles">Panel Toggles</a></li>
+<li><a class="reference internal" href="#setting-fpanel-tabs">Floating Panel Tabs</a></li>
+<li><a class="reference internal" href="#setting-fpanel-tab-style">Tab Style</a></li>
+<li><a class="reference internal" href="#setting-fpanel-tab-drag">Tab Drag</a></li>
+<li><a class="reference internal" href="#setting-fpanel-panel-entry">Show “Open as Floating Panel”</a></li>
+<li><a class="reference internal" href="#setting-fpanel-entry-appearance">Appearance</a></li>
+<li><a class="reference internal" href="#setting-fpanel-first-in-menus">First in Menus</a></li>
+<li><a class="reference internal" href="#setting-sync-fpanel-to-dialog">Sync FPANEL to DIALOG</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#settings-pie">Pie Menu</a><ul>
+<li><a class="reference internal" href="#setting-show-title">Show Title</a></li>
+<li><a class="reference internal" href="#setting-restore-mouse-position">Restore Mouse Position</a></li>
+<li><a class="reference internal" href="#setting-extra-pie-slot-gap-size">Extra Pie Slot Gap Size</a></li>
+<li><a class="reference internal" href="#setting-animation-timeout">Animation Timeout (Blender)</a></li>
+<li><a class="reference internal" href="#setting-initial-timeout">Initial Timeout (Blender)</a></li>
+<li><a class="reference internal" href="#setting-menu-radius">Menu Radius (Blender)</a></li>
+<li><a class="reference internal" href="#setting-menu-threshold">Menu Threshold (Blender)</a></li>
+<li><a class="reference internal" href="#setting-menu-confirm">Menu Confirm (Blender)</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#settings-vector-menu">Vector Menu</a><ul>
+<li><a class="reference internal" href="#setting-vector-menu-show-title">Show Title</a></li>
+<li><a class="reference internal" href="#setting-vector-menu-display-scale">Display Scale</a></li>
+<li><a class="reference internal" href="#setting-vector-menu-panel-opacity">Panel Opacity</a></li>
+<li><a class="reference internal" href="#setting-vector-menu-maximum-slot-width">Maximum Slot Width</a></li>
+<li><a class="reference internal" href="#setting-vector-menu-hold-dwell">Hold Dwell (ms)</a></li>
+<li><a class="reference internal" href="#setting-vector-menu-visual-low-speed-path">Visual Low Speed Path (px)</a></li>
+<li><a class="reference internal" href="#setting-vector-menu-min-mark-distance">Min Mark Distance</a></li>
+<li><a class="reference internal" href="#setting-vector-menu-notification-duration">Notification Duration (s)</a></li>
+<li><a class="reference internal" href="#setting-vector-menu-select-button">Select Button</a></li>
+<li><a class="reference internal" href="#setting-vector-menu-enum-strategy">Enum Strategy</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#settings-menu">Regular Menu</a><ul>
+<li><a class="reference internal" href="#setting-open-on-mouse-over">Open on Mouse Over (Blender)</a></li>
+<li><a class="reference internal" href="#setting-top-level">Top Level</a></li>
+<li><a class="reference internal" href="#setting-sub-level">Sub Level</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#settings-popup">Popup Dialog</a><ul>
+<li><a class="reference internal" href="#setting-use-spacer-separator">Use ‘Spacer’ Separator by Default</a></li>
+<li><a class="reference internal" href="#setting-popup-editor-link-buttons">Editor Link Buttons</a></li>
+<li><a class="reference internal" href="#setting-default-popup-mode">Default Mode</a></li>
+<li><a class="reference internal" href="#setting-toolbars-max-width">Max Width (Toolbars)</a></li>
+<li><a class="reference internal" href="#setting-toolbars-max-height">Max Height (Toolbars)</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#settings-modal">Modal Operator</a><ul>
+<li><a class="reference internal" href="#setting-mouse-movement-direction">Mouse Movement Direction</a></li>
+<li><a class="reference internal" href="#setting-mouse-threshold-int">Mouse Threshold (Int)</a></li>
+<li><a class="reference internal" href="#setting-mouse-threshold-float">Mouse Threshold (Float)</a></li>
+<li><a class="reference internal" href="#setting-mouse-threshold-bool">Mouse Threshold (Bool)</a></li>
+<li><a class="reference internal" href="#setting-mouse-threshold-enum">Mouse Threshold (Enum)</a></li>
+<li><a class="reference internal" href="#setting-modal-modern-display">Modern Display (Beta)</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#settings-stack-key">Stack Key</a><ul>
+<li><a class="reference internal" href="#setting-overlay-stack-key-slot-display">Slot Display</a></li>
+<li><a class="reference internal" href="#setting-overlay-stack-key-display-time">Display Time</a></li>
+<li><a class="reference internal" href="#setting-overlay-stack-key-list-rows">Rows</a></li>
+<li><a class="reference internal" href="#setting-overlay-stack-key-list-delay">Delay</a></li>
+<li><a class="reference internal" href="#setting-overlay-stack-key-list-scroll-speed">Scroll Speed</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#settings-developer">Developer</a><ul>
+<li><a class="reference internal" href="#setting-boot-config-open-folder">Open Boot Config Folder</a></li>
+<li><a class="reference internal" href="#setting-enable-import-pme-alias">Enable import pme Alias</a></li>
+<li><a class="reference internal" href="#setting-enable-init-log">Enable Init Log</a></li>
+<li><a class="reference internal" href="#setting-use-bundled-loader-manifest">Use Bundled Loader Manifest</a></li>
+<li><a class="reference internal" href="#setting-auto-save-candidate-on-startup">Auto-Save Candidate on Startup</a></li>
+<li><a class="reference internal" href="#setting-logger-open-folder">Open Log Folder</a></li>
+<li><a class="reference internal" href="#setting-logger-use-colors">Use Colors</a></li>
+<li><a class="reference internal" href="#setting-logger-file-output">File Output (JSONL)</a></li>
+<li><a class="reference internal" href="#setting-logger-keep-last">Keep Last</a></li>
+<li><a class="reference internal" href="#setting-logger-categories">Logger Categories</a></li>
+<li><a class="reference internal" href="#setting-logger-apply-level">Apply Level / Apply to All</a></li>
+<li><a class="reference internal" href="#setting-overwrite-backup-file">Overwrite Backup File</a></li>
+<li><a class="reference internal" href="#setting-sort-exported-menus">Sort Exported Menus by Name</a></li>
+<li><a class="reference internal" href="#setting-sticky-key-display">Sticky Key Display</a></li>
+<li><a class="reference internal" href="#setting-keymap-diagnostics">Keymap Doctor</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="../_static/documentation_options.js?v=38d273f4"></script>
+    <script src="../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    </body>
+</html>

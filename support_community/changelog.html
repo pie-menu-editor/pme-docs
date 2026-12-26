@@ -1,0 +1,1897 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="prev" title="Support" href="get_support.html">
+        <link rel="canonical" href="https://docs.pie-menu-editor.com/support_community/changelog.html">
+
+    <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
+        <title>Change Log - Pie Menu Editor 2.5 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=f6139fca" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/editor-overview.css?v=5840019f" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/hotkey-modes.css?v=682cae44" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  --color-brand-primary: #0d82d0;
+  --color-brand-content: #0d82d0;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #88c0d0;
+  --color-brand-content: #88c0d0;
+  --color-background-primary: #2e3440;
+  --color-background-secondary: #3b4252;
+  --color-background-hover: #434c5e;
+  --color-background-border: #4c566a;
+  --color-foreground-primary: #eceff4;
+  --color-foreground-secondary: #d8dee9;
+  --color-foreground-muted: #aeb7c5;
+  --color-link: #88c0d0;
+  --color-link-underline: #81a1c1;
+  --color-card-background: #3b4252;
+  --color-card-border: #4c566a;
+  --color-sidebar-background: #2b303b;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #88c0d0;
+  --color-brand-content: #88c0d0;
+  --color-background-primary: #2e3440;
+  --color-background-secondary: #3b4252;
+  --color-background-hover: #434c5e;
+  --color-background-border: #4c566a;
+  --color-foreground-primary: #eceff4;
+  --color-foreground-secondary: #d8dee9;
+  --color-foreground-muted: #aeb7c5;
+  --color-link: #88c0d0;
+  --color-link-underline: #81a1c1;
+  --color-card-background: #3b4252;
+  --color-card-border: #4c566a;
+  --color-sidebar-background: #2b303b;
+  
+      }
+    }
+  }
+</style>
+
+<script type="text/javascript">
+    (function () {
+        if (window.__PMEBeaconInitialized) {
+            return;
+        }
+
+        window.__PMEBeaconInitialized = true;
+
+        !function(e,t,n){function a(){var e=t.getElementsByTagName("script")[0],n=t.createElement("script");n.type="text/javascript",n.async=!0,n.src="https://beacon-v2.helpscout.net",e.parentNode.insertBefore(n,e)}if(e.Beacon=n=function(t,n,a){e.Beacon.readyQueue.push({method:t,options:n,data:a})},n.readyQueue=[],"complete"===t.readyState)return a();e.attachEvent?e.attachEvent("onload",a):e.addEventListener("load",a,!1)}(window,document,window.Beacon||function(){});
+        window.Beacon('init', 'e458ab6a-6436-4e96-a0b6-038336504b24');
+        window.Beacon('config', {
+            display: {
+                style: 'manual'
+            }
+        });
+
+        window.PMEDocs = window.PMEDocs || {};
+        window.PMEDocs.beaconPrefillTemplates = {
+            supportRequest: [
+                'Summary:',
+                '- What went wrong?',
+                '',
+                'Steps to reproduce:',
+                '1.',
+                '2.',
+                '3.',
+                '',
+                'What happened:',
+                '- Describe the actual result.',
+                '',
+                'Environment:',
+                '- Blender version:',
+                '- PME version:',
+                '- OS:',
+                '',
+                'Attachments:',
+                '- PME setup JSON:',
+                '- Console output / screenshot:',
+                '- Small .blend file (if relevant):',
+                '',
+                'Additional notes:',
+                '- Anything else that may help.'
+            ].join('\n')
+        };
+
+        window.PMEDocs.openSupportBeacon = function (event, templateName) {
+            if (event) {
+                event.preventDefault();
+            }
+
+            if (typeof window.Beacon === 'function') {
+                const prefillText = window.PMEDocs.beaconPrefillTemplates[templateName];
+                if (prefillText) {
+                    window.Beacon('prefill', {
+                        text: prefillText
+                    });
+                }
+
+                window.Beacon('open');
+                window.Beacon('navigate', '/ask/message/');
+                return false;
+            }
+
+            return true;
+        };
+
+        document.addEventListener('click', function (event) {
+            const trigger = event.target.closest('[data-beacon-open]');
+            if (!trigger) {
+                return;
+            }
+
+            window.PMEDocs.openSupportBeacon(event, trigger.dataset.beaconTemplate);
+        });
+    }());
+</script></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../index.html"><div class="brand">Pie Menu Editor 2.5 documentation</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+  
+  <span class="sidebar-brand-text">Pie Menu Editor 2.5 documentation</span>
+  
+</a><form class="sidebar-search-container" method="get" action="../search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/basic_pie_menu.html">Create Your First Pie Menu</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../reference/examples.html">Examples &amp; Ideas</a><input aria-label="Toggle navigation of Examples &amp; Ideas" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../reference/scripting_workflow.html">Code Examples</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Editors</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../editors/editor_common_elements.html">Common Editor Elements</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/menu_map.html">Menu Map</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/hotkey_modes.html">Hotkey Mode</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/pie_menu_editor.html">Pie Menu Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/vector_menu_editor.html">Vector Menu Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/regular_menu_editor.html">Regular Menu Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/popup_dialog_editor.html">Popup Dialog Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/floating_panel_editor.html">Floating Panel Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/sticky_key_editor.html">Sticky Key Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/stack_key_editor.html">Stack Key Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/macro_operator_editor.html">Macro Operator Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/modal_operator_editor.html">Modal Operator Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/property_editor.html">Property Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/property_stack_editor.html">Property Stack Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/context_router_editor.html">Context Router Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/side_panel_editor.html">Side Panel Editor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/hiding_unused_panels.html">Hiding Unused Panels</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/interactive_panels.html">Interactive Panels and Extend Panel</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/ui_customization.html">UI Customization</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/context_menu.html">Capture Menu</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/custom_icons.html">Custom Icons</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/settings.html">Settings</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Scripting</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../reference/command_text.html">Writing and Running Code</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/scripting.html">Scripting Reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/gpulayout.html">GPULayout Members</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/script_management.html">Managing Scripts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/bundled_utilities.html">Bundled Utilities</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../editors/context_browser.html">Context Browser</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Authoring API</span></p>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../reference/authoring/index.html">Overview</a><input aria-label="Toggle navigation of Overview" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/concepts.html">Concepts</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/results.html">Results and guards</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/menus.html">Menus</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/slots.html">Slots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/layout.html">Layout rows and panels</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/settings.html">Menu type settings</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/hotkeys.html">Hotkeys</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/property.html">Property</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/property_stack.html">Property Stack</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/router.html">Context Router</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/export_validate.html">Export, import and validation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/resources.html">Resources</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/authoring/execution.html">Execution, user properties and identity</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../reference/authoring/recipes/index.html">Recipes</a><input aria-label="Toggle navigation of Recipes" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/layout_build_panel_rows.html">Build a panel from a list of rows</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/property_stack_new.html">Author a Property Stack and show its state</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/property_switch.html">Turn a setting into a Property switch</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/router_add_branch.html">Add a Router branch and edit its condition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/authoring/recipes/slots_link_child_menu.html">Link a child menu and keep its icon flags</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../reference/keymap_guide.html">Choosing a Keymap</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/keymap_duplicates.html">Keymap Conflicts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/poll_method.html">Poll Method</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/terminology.html">Glossary</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/file_locations.html">File Locations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/boot_options.html">Boot Options</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/developer_options.html">Developer Options</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/original_author_videos.html">Video Tutorials</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Support</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="faq.html">FAQ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="faq.html#known-issues">Known Issues</a></li>
+<li class="toctree-l1"><a class="reference internal" href="get_support.html">Support</a></li>
+<li class="toctree-l1 current current-page"><a class="current reference internal" href="#">Change Log</a></li>
+</ul>
+
+</div>
+</div>
+<nav class="documentation-languages" aria-label="Language">
+  
+  <a href="changelog.html" lang="en" hreflang="en" aria-label="English" title="English" aria-current="true"><span aria-hidden="true">🇺🇸</span></a>
+  
+  <a href="../ja/support_community/changelog.html" lang="ja" hreflang="ja" aria-label="日本語" title="日本語"><span aria-hidden="true">🇯🇵</span></a>
+  
+</nav>
+<script>
+(() => {
+  const links = [...document.querySelectorAll('.documentation-languages a')];
+  const targets = links.map(link => link.getAttribute('href'));
+  function syncFragment() {
+    links.forEach((link, index) => { link.href = targets[index] + window.location.hash; });
+  }
+  syncFragment();
+  window.addEventListener('hashchange', syncFragment);
+})();
+</script>
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="view-this-page">
+  <a class="muted-link" href="../_sources/support_community/changelog.md.txt" title="View this page">
+    <svg><use href="#svg-eye"></use></svg>
+    <span class="visually-hidden">View this page</span>
+  </a>
+</div>
+<div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="changelog">
+<span id="change-log"></span><h1>Change Log<a class="headerlink" href="#changelog" title="Link to this heading">¶</a></h1>
+<section id="changelog-2-5-0">
+<span id="id1"></span><h2>2.5.0 (2026.12.23)<a class="headerlink" href="#changelog-2-5-0" title="Link to this heading">¶</a></h2>
+<section id="menu-map">
+<h3>Menu Map<a class="headerlink" href="#menu-map" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Drag and drop Blender UI directly onto menus</strong> — The candidate column now renders Blender panels, menus, tools, and brushes as they appear in Blender. Drag individual items, a single value from a dropdown, or whole panels onto your menus and edit slots in a popup right over the map. (PR #3708, #3717, #3723, #3727, #3728, #3772, #3773, #3779, #3780, #3781, #3785, #3793, #3799, #3818, #3901, #3930, #3933, #3936, #3968, #3973)</p></li>
+<li><p><strong>Hotkey-rooted editing and Key Palette</strong> — Open Menu Map from hotkeys and use the on-screen keyboard (Key Palette) to inspect what Blender and PME assign to each key. Pull commands from other contexts into your menus, or compare and edit multiple hotkeys side by side. Drag a captured command or a brush onto a key to assign it. (PR #3842, #3845, #3879, #3900, #3902, #3906, #3907, #3908, #3926, #3927, #3938, #3961, #3966)</p></li>
+<li><p><strong>Extend editing, all-menu view, and direct launch</strong> — Edit Extend targets, open all menus on the map at once, launch directly from Capture or PME Interactive, and navigate with resizable side panels. (PR #3724, #3813, #3816, #3924, #3931, #3932, #3934)</p></li>
+</ul>
+</section>
+<section id="floating-panel">
+<h3>Floating Panel<a class="headerlink" href="#floating-panel" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Float Blender panels and menus without creating a menu</strong> — Tear off Blender panels and menus straight into a Floating Panel using the grip without saving a PME menu first. Submenus and collapsible rows inside a Floating Panel can also be detached into their own panels. (PR #3588, #3593, #3601, #3611, #3613, #3616, #3618, #3638, #3641, #3657, #3660, #3722, #3725, #3922)</p></li>
+<li><p><strong>Window tabs and minimized dock</strong> — Combine open Floating Panels into one tabbed window with drag reordering, docking, and tear-off, top/side-strip/dropdown tab styles, mouse-wheel switching, <code class="docutils literal notranslate"><span class="pre">Shift</span></code> multi-tab display, and grayed-out tabs when Poll fails. Minimized panels tuck into edge buttons you can drag across to toggle multiple panels at once. (PR #3574, #3589, #3590, #3598, #3600, #3602, #3603, #3604, #3605, #3606, #3612, #3614, #3622, #3623, #3626, #3630, #3633, #3634, #3635, #3636, #3642, #3644)</p></li>
+<li><p><strong>Window keys, appearance, and in-place Capture</strong> — Added per-panel icons and accent colors, window keys (<code class="docutils literal notranslate"><span class="pre">G</span></code> move, <code class="docutils literal notranslate"><span class="pre">S</span></code> scale, <code class="docutils literal notranslate"><span class="pre">M</span></code> minimize, <code class="docutils literal notranslate"><span class="pre">F</span></code> fit, <code class="docutils literal notranslate"><span class="pre">X</span></code> close), compact display, right-click Capture directly from Floating Panels, hold menus on operator buttons, and key-capture buttons. (PR #3585, #3597, #3608, #3609, #3620, #3621, #3627, #3637, #3653, #3664, #3673, #3676, #3677, #3694, #3736, #3745, #3746, #3760)</p></li>
+</ul>
+</section>
+<section id="gpulayout">
+<h3>GPULayout<a class="headerlink" href="#gpulayout" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Closer visual parity with Blender</strong> — Added Blender tool icons (including third-party tools), code-drawn keyframe/bone-color/strip/key-event icons, GPU <code class="docutils literal notranslate"><span class="pre">Auto</span> <span class="pre">Icon</span></code> drawing, material previews and brush selection, dynamic operator tooltips, and scrollable GPU popups. (PR #3607, #3628, #3705, #3709, #3713, #3735, #3737, #3739, #3743, #3756, #3759, #3767, #3783, #3795, #3798, #3832, #3834, #3835, #3843, #3844, #3955, #3956)</p></li>
+<li><p><strong>Broad performance optimization</strong> — Thoroughly reduced redraw and update overhead across Floating Panels, Vector Menus, and Preferences during idle display, playback, viewport navigation, numeric dragging, color pickers, and icon grids. (PR #3631, #3640, #3643, #3645, #3646, #3647, #3649, #3650, #3659, #3661, #3662, #3663, #3665, #3666, #3668, #3670, #3672, #3681, #3683, #3685, #3686, #3687, #3688, #3689, #3691, #3693, #3695, #3696, #3697, #3698, #3702, #3703, #3704, #3707, #3712, #3714, #3715, #3919, #3923, #3928, #3937)</p></li>
+<li><p><strong>Supported members reference and unsupported-row notices</strong> — Documented supported Blender <code class="docutils literal notranslate"><span class="pre">UILayout</span></code> members in GPULayout. Unsupported layout rows are now hidden by default and can be shown with <span class="guilabel">Show Unsupported Layout Notices</span>. (PR #3762, #3765, #3948)</p></li>
+</ul>
+</section>
+<section id="add-on-dependencies-and-diagnostics">
+<h3>Add-on Dependencies and Diagnostics<a class="headerlink" href="#add-on-dependencies-and-diagnostics" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Added <span class="guilabel">Dependencies</span> tab in Settings</strong> — Automatically tracks external add-ons referenced by your menus (operators, panels, menus, added properties, and imported modules), identifies which add-on provides a missing operator, and jumps straight to Blender’s Add-ons settings. (PR #3786, #3787, #3789, #3825, #3836, #3882, #3888, #3912, #3915, #3916, #3917, #3921)</p></li>
+<li><p><strong>COMMAND argument compatibility warnings</strong> — Warns in the editor when a COMMAND uses arguments not accepted by the running Blender version. (PR #3881)</p></li>
+</ul>
+</section>
+<section id="vector-menu-context-router-capture-and-editing">
+<h3>Vector Menu, Context Router, Capture, and Editing<a class="headerlink" href="#vector-menu-context-router-capture-and-editing" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Refined Vector Menu layout and interaction</strong> — Joined adjacent panels with adjustable background opacity, grouped boxes and panels at spacers, added X/Y expanded offset editing with direction lock, centered icon-only slots, improved single-control directional selection, aligned execution/gesture/tooltip behavior, and fixed flicker and missed key releases on hidden panel rows. (PR #3684, #3740, #3742, #3751, #3755, #3758, #3761, #3820, #3826, #3889, #3890, #3891, #3903, #3905, #3909, #3911, #3940)</p></li>
+<li><p><strong>Context Router Property targets and stronger Capture</strong> — Added Property targets with direct capture to Context Router. Improved automatic naming from drawn button labels and arguments, and expanded capture to deeply nested and collection-owned properties. (PR #3692, #3701, #3744, #3748, #3797, #3802, #3817, #3819)</p></li>
+<li><p><strong>Menu creation and editing workflow updates</strong> — Organized <span class="guilabel">By Hotkey</span>, <span class="guilabel">New Menu</span>, and <span class="guilabel">By Tag</span> across capture and destination menus, and categorized the Add Menu popup with per-mode tooltips. <span class="guilabel">Multi-line Command Editor</span> is now on by default (Blender 5.2+) and also applies to the Context Console panel; the legacy Quick Capture shortcut remains available alongside PME Hotkey. (PR #3655, #3733, #3768, #3770, #3771, #3775, #3796, #3830, #3935, #3943)</p></li>
+<li><p><strong>Settings organization and default adjustments</strong> — Reorganized Settings—especially <span class="guilabel">Settings &gt; GPU Layout</span>—and refined several defaults. Renamed <span class="guilabel">PME Tools</span> to <span class="guilabel">PME Interactive</span> (hidden in button right-click menus by default) and <span class="guilabel">Show Unsupported FPANEL UI</span> to <span class="guilabel">Show Experimental Options</span>. (PR #3777, #3939)</p></li>
+</ul>
+</section>
+<section id="compatibility-foundation-stability-and-documentation">
+<h3>Compatibility Foundation, Stability, and Documentation<a class="headerlink" href="#compatibility-foundation-stability-and-documentation" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Stronger compatibility foundation for Blender 4.5–5.x</strong> — Reduced reliance on Blender’s internal details to improve resilience across Blender 4.5 through 5.3. Fixed popup placement on scaled displays, cursor jumps near window edges, Timeline header menus, recovery from unreadable state files, and various property lookup, Undo, and reload issues. (PR #3730, #3732, #3750, #3752, #3754, #3769, #3791, #3794, #3806, #3812, #3814, #3815, #3823, #3824, #3828, #3837, #3841, #3847, #3848, #3849, #3851, #3855, #3859, #3861, #3865, #3867, #3868, #3869, #3873, #3875, #3877, #3878, #3885, #3887, #3892, #3904)</p></li>
+<li><p><strong>Fixed backup paths on Linux and macOS</strong> — When using settings saved on Windows, automatic backups could create a folder named after an entire Windows path such as <code class="docutils literal notranslate"><span class="pre">C:\Users\...</span></code>. Existing files stay where they are, so copy any you need to the <a class="reference internal" href="../reference/file_locations.html#user-resources"><span class="std std-ref">new locations</span></a>. (PR #3962, #3964)</p></li>
+<li><p><strong>Updated settings reference and tooltips</strong> — Added visual comparisons to the settings documentation and polished UI tooltips. (PR #3945, #3947)</p></li>
+</ul>
+</section>
+</section>
+<section id="changelog-2-4-1">
+<span id="id2"></span><h2>2.4.1 (2026.11.29)<a class="headerlink" href="#changelog-2-4-1" title="Link to this heading">¶</a></h2>
+<section id="stack-key">
+<h3>Stack Key<a class="headerlink" href="#stack-key" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Tap to cycle, hold to pick from a list</strong> — Enable <code class="docutils literal notranslate"><span class="pre">Show</span> <span class="pre">List</span> <span class="pre">on</span> <span class="pre">Hold</span></code> in the Stack Key’s gear menu to use the same hotkey two ways: tap and release to cycle as usual, or hold and move to a row to run it directly (<code class="docutils literal notranslate"><span class="pre">Press</span></code> mode, off by default). (PR #3497, #3516, #3517)</p></li>
+<li><p><strong>See the current slot beside the cursor</strong> — Cycling displays three rows centered on the slot you ran. <code class="docutils literal notranslate"><span class="pre">Auto</span> <span class="pre">Icon</span></code> and Command slot colors are supported, and the hold list shows slot descriptions. Adjust placement and row count in <code class="docutils literal notranslate"><span class="pre">Settings</span> <span class="pre">&gt;</span> <span class="pre">Stack</span> <span class="pre">Key</span></code>. (PR #3495, #3515, #3516, #3518, #3519, #3520, #3521)</p></li>
+</ul>
+</section>
+<section id="modal-operator-sticky-key-and-macro-operator">
+<h3>Modal Operator, Sticky Key and Macro Operator<a class="headerlink" href="#modal-operator-sticky-key-and-macro-operator" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Navigate the view during a Modal Operator</strong> — Orbit, pan, or zoom with the middle mouse button, trackpad, or NDOF device and keep adjusting without interruption. Inputs bound to a slot take priority. (PR #3511)</p></li>
+<li><p><strong>Aligned numeric adjustment with Blender’s transform controls</strong> — Precision adjustment moved from <code class="docutils literal notranslate"><span class="pre">Ctrl</span></code> to <code class="docutils literal notranslate"><span class="pre">Shift</span></code> (1/10 step). <code class="docutils literal notranslate"><span class="pre">Ctrl</span></code> snaps in 10-step increments, <code class="docutils literal notranslate"><span class="pre">Ctrl</span> <span class="pre">+</span> <span class="pre">Shift</span></code> snaps in single steps, and fast drags and <code class="docutils literal notranslate"><span class="pre">Lock</span> <span class="pre">Mouse</span></code> behave more smoothly. (PR #3509, #3523)</p></li>
+<li><p><strong>See Modal Operator values and controls on one card</strong> — Enable <code class="docutils literal notranslate"><span class="pre">Settings</span> <span class="pre">&gt;</span> <span class="pre">Modal</span> <span class="pre">Operator</span> <span class="pre">&gt;</span> <span class="pre">Modern</span> <span class="pre">Display</span> <span class="pre">(Beta)</span></code> to display the active value, slot keys, and confirm/cancel controls together (off by default). (PR #3548)</p></li>
+<li><p><strong>Show Sticky Key presses and releases on screen</strong> — Enable <code class="docutils literal notranslate"><span class="pre">Settings</span> <span class="pre">&gt;</span> <span class="pre">Developer</span> <span class="pre">&gt;</span> <span class="pre">Sticky</span> <span class="pre">Key</span> <span class="pre">Display</span></code> to show <code class="docutils literal notranslate"><span class="pre">On</span> <span class="pre">Press</span></code> and <code class="docutils literal notranslate"><span class="pre">On</span> <span class="pre">Release</span></code> slot names as you press and release the key—useful for checking behavior and screen recordings (off by default). (PR #3545)</p></li>
+<li><p><strong>Choose whether a Macro records an undo step</strong> — Turn off <code class="docutils literal notranslate"><span class="pre">Add</span> <span class="pre">to</span> <span class="pre">Undo</span> <span class="pre">History</span></code> for view- or UI-only macros to keep the undo stack clean (on by default; macros with it off are also excluded from <code class="docutils literal notranslate"><span class="pre">Adjust</span> <span class="pre">Last</span> <span class="pre">Operation</span></code>). Editing a nested macro now updates its parent. (PR #3487, #3490)</p></li>
+</ul>
+</section>
+<section id="vector-menu-and-floating-panel">
+<h3>Vector Menu and Floating Panel<a class="headerlink" href="#vector-menu-and-floating-panel" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Add Blender panels to a Vector Menu</strong> — With <code class="docutils literal notranslate"><span class="pre">Show</span> <span class="pre">Unsupported</span> <span class="pre">FPANEL</span> <span class="pre">UI</span></code> enabled, use <code class="docutils literal notranslate"><span class="pre">PME</span> <span class="pre">Tools</span></code> in Interactive Panels to add a panel to the Vector Menu you are editing as a button, popover, or embedded panel. (PR #3469)</p></li>
+<li><p><strong>Pick and adjust shading from previews</strong> — In embedded Shading panels, pick MatCap, HDRI, and Studio Light presets from sphere previews, and drag the sphere to adjust Solid shading shadow direction just like in Blender. (PR #3547, #3549, #3550, #3552, #3556)</p></li>
+<li><p><strong>Match Blender’s display in embedded panels</strong> — Buttons, headings, and tooltips follow Blender’s interface translations, and panels now support preview icons from other add-ons, theme-colored icons, and Blender’s multi-column widths. (PR #3461, #3463, #3555, #3560)</p></li>
+<li><p><strong>Keep dragging sliders past the screen edge</strong> — When Blender’s <code class="docutils literal notranslate"><span class="pre">Continuous</span> <span class="pre">Grab</span></code> is enabled, you can keep dragging slider values continuously past the screen edge. (PR #3558)</p></li>
+<li><p><strong>Fixed Vector Menu display and history</strong> — Fixed nested menus for operator choices and selection highlights on direction buttons. Commands with multiple operations can now open <code class="docutils literal notranslate"><span class="pre">Adjust</span> <span class="pre">Last</span> <span class="pre">Operation</span></code>. (PR #3527, #3537)</p></li>
+</ul>
+</section>
+<section id="menu-map-and-menu-editing">
+<h3>Menu Map and Menu Editing<a class="headerlink" href="#menu-map-and-menu-editing" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>View multiple menus on one Menu Map</strong> — Select two or more menus in <code class="docutils literal notranslate"><span class="pre">Select</span> <span class="pre">Mode</span></code> and open the map to inspect their hierarchies side by side. Shared child menus appear once with links from each parent. (PR #3544)</p></li>
+<li><p><strong>Spot broken links and errors where you edit</strong> — Missing menus, missing operators, and syntax errors in code fields are marked with a red indicator right next to the affected slot, button, or branch. (PR #3488, #3493, #3494, #3512, #3532, #3542)</p></li>
+<li><p><strong>Inspect command failures in one popup</strong> — With <code class="docutils literal notranslate"><span class="pre">Show</span> <span class="pre">Error</span> <span class="pre">Trace</span></code> enabled, a single popup shows the menu name, slot name, and cause when a command fails, without opening the system console. (PR #3474)</p></li>
+</ul>
+</section>
+<section id="presets-and-backups">
+<h3>Presets and Backups<a class="headerlink" href="#presets-and-backups" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Expanded reference tracking on preset export</strong> — Exports now include references written in Property slots, Poll expressions, description scripts, and Context Router commands. Scripts can also produce diff-friendly JSON for Git, run pre-import checks for a target Blender version, and lock Property Stack IDs. (PR #3538)</p></li>
+<li><p><strong>Organize automatic backups by Blender environment</strong> — Each environment stores backups in its own folder sorted by date, even when several machines or Blender versions share a destination. Existing backups for the current environment are moved automatically on the next backup. (PR #3496)</p></li>
+<li><p><strong>Explicit custom icon folders</strong> — Adding a script folder no longer registers its <code class="docutils literal notranslate"><span class="pre">icons</span></code> subfolder automatically. Add the folder containing your PNG files to <code class="docutils literal notranslate"><span class="pre">Custom</span> <span class="pre">Icon</span> <span class="pre">Directories</span></code> instead (existing folders continue to work). (PR #3467)</p></li>
+</ul>
+</section>
+</section>
+<section id="changelog-2-4-0">
+<span id="id3"></span><h2>2.4.0 (2026.11.19)<a class="headerlink" href="#changelog-2-4-0" title="Link to this heading">¶</a></h2>
+<section id="id4">
+<h3>Menu Map<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>See and reorganize menu connections on a map</strong> — Built for menus with large hierarchies. From the node-tree button next to the editor name, view the selected menu and every menu reachable through its links on one map. Inspect references and paths, jump to targets, and relink or move slots directly on the map. (PR #3319, PR #3346, PR #3350, PR #3351, PR #3366, PR #3370, PR #3375, PR #3376, PR #3387, PR #3389, PR #3390, PR #3391, PR #3403, PR #3405, PR #3406, PR #3411)</p></li>
+</ul>
+</section>
+<section id="vector-menu">
+<h3>Vector Menu<a class="headerlink" href="#vector-menu" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Added Display Scale</strong> — Scale text, icons, lines, spacing, and child menus together in <span class="guilabel">Settings &gt; Vector Menu</span>; applies from the next call. (PR #3311)</p></li>
+<li><p><strong>Button background colors for Command slots</strong> — Command slots in Vector Menus can use the same button background color as Floating Panel buttons via <span class="guilabel">Button Background Color</span> in the slot menu, with automatic text-color contrast. (PR #3413, PR #3414, PR #3446)</p></li>
+<li><p><strong>More directional menus from Custom slots</strong> — Content drawn with <code class="docutils literal notranslate"><span class="pre">L.menu_pie()</span></code> follows Pie Menu directions, a slot with a single <code class="docutils literal notranslate"><span class="pre">L.prop_enum()</span></code> applies that choice when chosen by direction, and <code class="docutils literal notranslate"><span class="pre">L.operator(...,</span> <span class="pre">depress=True)</span></code> displays as selected. (PR #3396, PR #3397, PR #3404, PR #3440)</p></li>
+<li><p><strong>Slot descriptions on hover</strong> — Hovering over an executable slot displays its description. (PR #3307)</p></li>
+<li><p><strong>Improved unavailable item display</strong> — Child menus that fail Poll and operators that cannot run stay in place and appear grayed out, including deeper child menus. (PR #3304, PR #3434, PR #3442, PR #3445)</p></li>
+<li><p><strong>Improved gesture recognition</strong> — Fixed small wobbles at the end of a stroke or around corners confirming the wrong direction, and confirmed items opened by continuing in the same direction on release. (PR #3254, PR #3255, PR #3263, PR #3282, PR #3295, PR #3412)</p></li>
+<li><p><strong>Fixed Command Undo and submenus</strong> — Fixed Undo settings not applying to Command slots in Vector Menus and Context Routers, and Regular Menu submenus expanded inside slots failing to open or pass arguments. (PR #3292, PR #3372)</p></li>
+<li><p><strong>Renamed Enum presentation option</strong> — Renamed <span class="guilabel">Hover Menu</span> to <span class="guilabel">Slot Buttons</span>; existing settings are preserved. (PR #3428)</p></li>
+</ul>
+</section>
+<section id="id5">
+<h3>Floating Panel<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Scrolling and eight-direction resizing</strong> — Resize panels from any edge or corner. When shortened, the body scrolls so every item stays reachable. (PR #3258)</p></li>
+<li><p><strong>Edit inside list rows</strong> — Edit numbers, sliders, colors, and choices directly inside embedded list rows. (PR #3407)</p></li>
+<li><p><strong>Multi-select and dynamic choices</strong> — Added support for multi-select options such as Snap To and dynamic enums such as Transform Orientation. (PR #3301, PR #3305, PR #3310)</p></li>
+<li><p><strong>Improved numeric dragging and interaction stability</strong> — Fixed cursor jumps at screen edges, integer drag sensitivity, and Lock Mouse behavior in Modal operators. Also fixed interactions stalling when panel height changes or after closing a color picker. (PR #3250, PR #3251, PR #3256, PR #3257, PR #3260, PR #3261, PR #3262, PR #3267, PR #3270, PR #3271, PR #3275, PR #3280, PR #3293)</p></li>
+<li><p><strong>Fixed display and execution issues</strong> — Fixed Custom slot errors in Floating Panels expanded from a Vector Menu, values not writing back through <code class="docutils literal notranslate"><span class="pre">panel()</span></code>, and disabled operators appearing enabled. (PR #3341, PR #3342, PR #3344, PR #3423, PR #3434)</p></li>
+</ul>
+</section>
+<section id="slot-editing-context-router">
+<h3>Slot Editing / Context Router<a class="headerlink" href="#slot-editing-context-router" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Multi-line Command and Custom editing</strong> — Enable <span class="guilabel">Multi-line Command Editor</span> to edit Command and Custom slots across multiple lines using <kbd class="kbd docutils literal notranslate">Shift</kbd>+<kbd class="kbd docutils literal notranslate">Enter</kbd> (Blender 5.2+, off by default; enabled automatically when importing menus with line breaks). (PR #3179, PR #3181)</p></li>
+<li><p><strong>Removed Command and Custom length limit</strong> — Removed the previous ~1,000-character limit so long code can be saved, run, exported, and imported as is. (PR #3177)</p></li>
+<li><p><strong>Added <span class="guilabel">No Match</span> to Context Router</strong> — Choose <span class="guilabel">Pass Through</span> (hand off to the next menu on the same key or Blender’s default action) or <span class="guilabel">Run Otherwise</span> when no branch matches. New Routers default to Pass Through; existing Routers load as Run Otherwise to preserve behavior. (PR #3180)</p></li>
+<li><p><strong>Open another menu while editing</strong> — <span class="guilabel">Open in PME</span> can now switch to another menu while a slot editor is open (closing unsaved changes). (PR #3428)</p></li>
+</ul>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p><strong>File compatibility with earlier versions</strong></p>
+<p>Files exported from menus containing the following cannot be imported in 2.3.1 or earlier. The import reports that a newer version is required.</p>
+<ul class="simple">
+<li><p>Command, Custom, Poll, or Description text longer than the previous limit</p></li>
+<li><p>Context Routers with No Match set to Pass Through</p></li>
+</ul>
+<p>Files without these continue to load in earlier versions. (PR #3180, PR #3428)</p>
+</div>
+</section>
+<section id="panel-group">
+<h3>Panel Group<a class="headerlink" href="#panel-group" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Improved registration, placement, and header display</strong> — Panels keep their registration and open/closed state after renaming and with long names, and new Panel Groups start in the 3D View sidebar with a tab set. Fixed Header Panel Groups not appearing and registration failing outside the sidebar. (PR #3287, PR #3294, PR #3296, PR #3303, PR #3309)</p></li>
+</ul>
+</section>
+<section id="scripting-api">
+<h3>Scripting / API<a class="headerlink" href="#scripting-api" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Bundled context functions</strong> — Added helpers for the active tool, mesh selection type, and mesh element under the pointer, along with <span class="guilabel">Bundled Utilities</span> and <span class="guilabel">Managing Scripts</span> documentation. (PR #3401)</p></li>
+<li><p><strong>Read input event <code class="docutils literal notranslate"><span class="pre">E</span></code> in Property scripts</strong> — Setter and On Update scripts can read <code class="docutils literal notranslate"><span class="pre">E</span></code> when changing values from a Vector Menu or Floating Panel, enabling modifier-key behavior. (PR #3439)</p></li>
+<li><p><strong>Added a Python API for editing menus</strong> — Built with Blender MCP workflows in mind, <code class="docutils literal notranslate"><span class="pre">pme.editing</span></code> lets scripts create, edit, duplicate, delete, and export menus. Documented under <span class="guilabel">Authoring API</span>. (PR #3332, PR #3334, PR #3337, PR #3340, PR #3345, PR #3349, PR #3353, PR #3355, PR #3357, PR #3359, PR #3361, PR #3363, PR #3365, PR #3369, PR #3374, PR #3378, PR #3380, PR #3382, PR #3384, PR #3386, PR #3421, PR #3429, PR #3431, PR #3432)</p></li>
+<li><p><strong>Published an Agent Skill for customization</strong> — Published “pme-customize” on <a class="reference external" href="https://github.com/Pluglug/pme-customize">GitHub</a> so AI agents can create and edit PME menus and shortcuts. Install with <code class="docutils literal notranslate"><span class="pre">npx</span> <span class="pre">skills</span> <span class="pre">add</span> <span class="pre">Pluglug/pme-customize</span> <span class="pre">--skill</span> <span class="pre">pme-customize</span></code>. (PR #3392, PR #3444, PR #3449)</p></li>
+<li><p><strong>Added a mode-switching preset to bundled menus</strong> — Added a 105-menu preset that opens a menu matching the active object type and mode with <kbd class="kbd docutils literal notranslate">Tab</kbd>, and organized bundled menus into folders by author. (PR #3448)</p></li>
+</ul>
+</section>
+<section id="other-improvements-and-fixes">
+<h3>Other Improvements and Fixes<a class="headerlink" href="#other-improvements-and-fixes" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Faster large imports and lighter UI</strong> — Greatly sped up importing files with many menus with progress reporting, and reduced overhead in Preferences and in idle/first-display Vector Menus and Floating Panels. (PR #3175, PR #3249, PR #3259, PR #3266, PR #3288, PR #3290, PR #3399)</p></li>
+<li><p><strong>Fixed Popup Area, import, and warning issues</strong> — Fixed Popup Area crashes and multi-instance layout issues, duplicate or failing imports with Context Routers, and false warnings from whitespace-padded names or Hidden Panel Groups. (PR #3284, PR #3285, PR #3286, PR #3289, PR #3437)</p></li>
+</ul>
+</section>
+</section>
+<section id="changelog-2-3-1">
+<span id="id6"></span><h2>2.3.1 (2026.11.05)<a class="headerlink" href="#changelog-2-3-1" title="Link to this heading">¶</a></h2>
+<section id="id7">
+<h3>GPULayout<a class="headerlink" href="#id7" title="Link to this heading">¶</a></h3>
+<ul>
+<li><p><strong>Convert between menu types</strong> — Convert between Pie Menus and Vector Menus, and between Popup Dialogs and Floating Panels, carrying over existing items to a new copy. (PR #3138)</p>
+<p>Use <span class="guilabel">Copy as…</span> under <span class="guilabel">Extra Tools</span>. The original menu is disabled with its settings intact, the copy inherits the hotkey, and any settings that cannot carry over are shown beforehand. Linked child menus are shared rather than duplicated.</p>
+</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Disabling the original menu also stops links to that menu from working. Those links do not automatically switch to the converted copy.</p>
+</div>
+</section>
+<section id="creating-and-using-menus">
+<h3>Creating and Using Menus<a class="headerlink" href="#creating-and-using-menus" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Create and link submenus from a slot</strong> — Added <span class="guilabel">Submenu</span> to the item menus in Pie Menus, Vector Menus, Popup Dialogs, and Floating Panels to move an item into a new child menu or link an existing one via recent menus, tags, or search. (PR #3165, PR #3167)</p></li>
+<li><p><strong>Keep using Sticky Keys and Stack Keys inside Vector Menus</strong> — Sticky Key items can choose whether to keep the Vector Menu open or close it (open by default). Stack Keys also keep the menu open after running so you can continue immediately. (PR #3138)</p></li>
+</ul>
+</section>
+<section id="improvements-and-fixes">
+<h3>Improvements and Fixes<a class="headerlink" href="#improvements-and-fixes" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Lighter Vector Menu and Floating Panel drawing</strong> — Reduced overhead when values or display states change, making operations such as dragging across multiple settings smoother. (PR #3131, PR #3132, PR #3133, PR #3135)</p></li>
+<li><p><strong>Fixed editor, list, and add-on compatibility issues</strong> — Fixed misaligned row controls in Popup Dialog and Floating Panel editors, embedded list scrollbar dragging, and returning to the original tab after disabling <span class="guilabel">Maximize Preferences</span> with Addon Tabs. (PR #3166, PR #3168, PR #3170)</p></li>
+</ul>
+</section>
+</section>
+<section id="changelog-2-3-0">
+<span id="id8"></span><h2>2.3.0 (2026.11.01)<a class="headerlink" href="#changelog-2-3-0" title="Link to this heading">¶</a></h2>
+<section id="vector-menu-floating-panel">
+<h3>Vector Menu / Floating Panel<a class="headerlink" href="#vector-menu-floating-panel" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Improved performance</strong> — Reduced display and interaction overhead in Vector Menus and Floating Panels, improving responsiveness in heavy scenes and while dragging across multiple settings. (PR #3104, PR #3108, PR #3110, PR #3113, PR #3116, PR #3120, PR #3121, PR #3124)</p></li>
+<li><p><strong>Easier child Vector Menu creation</strong> — Use <span class="guilabel">Vector Slot Menu &gt; Expand to Vector Menu</span> to turn an existing item into a child Vector Menu directly. In Capture, picking an existing menu link jumps straight to its target. (PR #2924)</p></li>
+<li><p><strong>Improved narrow-area display and conditional panels</strong> — Fixed panels inside Vector Menus vanishing in narrow areas and slots disappearing behind choice popups. Context Router’s <span class="guilabel">Expand Panel</span> can now display the matched Floating Panel, and hidden-panel errors are fixed. (PR #2957, PR #2984, PR #3106, PR #3115)</p></li>
+</ul>
+</section>
+<section id="script-editing-management">
+<h3>Script Editing / Management<a class="headerlink" href="#script-editing-management" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Edit scripts from where they are used</strong> — Open referenced scripts directly from the Slot Editor in Blender’s Text Editor or your external editor. When errors occur, jump straight to the failing line or copy details for a report. (PR #3059)</p></li>
+<li><p><strong>Added Scripts list and Text Editor integration</strong> — Search, create, edit, and check <span class="guilabel">Used by</span> references in <span class="guilabel">Settings &gt; Resources</span>, and switch, save, or copy script call references from the Text Editor sidebar’s <span class="guilabel">PME</span> tab. (PR #3074, PR #3105)</p></li>
+</ul>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p><strong>Change to script execution</strong></p>
+<p>External scripts executed by PME now receive <code class="docutils literal notranslate"><span class="pre">__name__</span> <span class="pre">=</span> <span class="pre">&quot;__main__&quot;</span></code>, matching <strong>Run Script</strong> in Blender’s Text Editor. Code inside <code class="docutils literal notranslate"><span class="pre">if</span> <span class="pre">__name__</span> <span class="pre">==</span> <span class="pre">&quot;__main__&quot;:</span></code>, which previously did not run, will now execute (including autorun scripts).</p>
+<p>If an existing script uses this guard, verify that its body should run when called from PME and adjust it to avoid running the same code twice. (PR #3059)</p>
+</div>
+</section>
+<section id="menu-organization-sharing">
+<h3>Menu Organization / Sharing<a class="headerlink" href="#menu-organization-sharing" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Stronger reference tracking and export from Command/Custom slots</strong> — Menus and PME Properties called from Command or Custom slots now support incoming reference checks, jump-to-target, Tree Mode nesting, PM Health checks, and <span class="guilabel">Include Referenced Menus</span> export. Opening the export folder now highlights the exported file in your file manager. (PR #2893, PR #2956, PR #2961, PR #2967, PR #2971, PR #2976, PR #2978)</p></li>
+</ul>
+</section>
+<section id="panels-embedded-blender-ui">
+<h3>Panels / Embedded Blender UI<a class="headerlink" href="#panels-embedded-blender-ui" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Removed Floating Panel Beta label</strong> — Floating Panel is no longer marked Beta. (PR #3125)</p></li>
+<li><p><strong>Expanded support for lists, search fields, and popovers</strong> — Embedded standard lists support selection, renaming, scrolling, and filtering, alongside search fields and controls that open panels or menus. (PR #2830, PR #3068, PR #3076, PR #3079, PR #3081)</p></li>
+<li><p><strong>Improved embedded panel folding and fixes</strong> — Open/closed states are remembered per menu (reset on restart). Fixed display issues with columns and subrows, commands failing to run, and color pickers closing on Undo/Redo. (PR #2942, PR #2990, PR #3001, PR #3098, PR #3119, PR #3123)</p></li>
+</ul>
+</section>
+<section id="other-improvements-fixes">
+<h3>Other Improvements / Fixes<a class="headerlink" href="#other-improvements-fixes" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Changed Side Area size retention</strong> — With <span class="guilabel">Remember Width</span> enabled, switching editor types keeps the current size, and reopening restores the last remembered size for that side (replacing per-editor-type sizing). (PR #2904)</p></li>
+<li><p><strong>Improved shared hotkey selection</strong> — Multiple menus on the same key now select the first available menu in list order, fixing cases where a failing Poll blocked later menus and improving Chord-to-Vector Menu handoff. (PR #2996)</p></li>
+<li><p><strong>Fixed file-opening, Macro, and Modal issues</strong> — Fixed crashes opening files from Floating Panels, Edit Mode restoration via Vector Menus, Macros failing to register repeated actions, and Modals locking up after a failed launch. (PR #2902, PR #2999, PR #3099, PR #3101)</p></li>
+</ul>
+</section>
+</section>
+<section id="changelog-2-2-1">
+<span id="id9"></span><h2>2.2.1 (2026.10.21)<a class="headerlink" href="#changelog-2-2-1" title="Link to this heading">¶</a></h2>
+<section id="id10">
+<h3>Vector Menu<a class="headerlink" href="#id10" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Adjustable notification duration</strong> — Adjust how long execution notifications appear in Gesture Mode (0 seconds hides them; default 0.7 seconds). (PR #2854)</p></li>
+<li><p><strong>Fixed panel submenus and child menu navigation</strong> — Fixed Submenu display errors inside expanded Floating Panels and being unable to enter child Vector Menus containing hidden panels. (PR #2865, PR #2866)</p></li>
+</ul>
+</section>
+<section id="area-operations">
+<h3>Area Operations<a class="headerlink" href="#area-operations" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Improved Side Area and Move Area behavior</strong> — Improved toggling, resizing, and reopening Side Areas after layout splits or manual changes, and fixed Move Area targeting the wrong border or failing to restore the cursor on error. (PR #2842, PR #2857, PR #2858, PR #2859)</p></li>
+</ul>
+</section>
+<section id="menu-editing-other-fixes">
+<h3>Menu Editing / Other Fixes<a class="headerlink" href="#menu-editing-other-fixes" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Improved Auto Tag in Tree Mode</strong> — New menus created in tag-grouped view inherit the selected group’s tag, and the selected group persists after renaming tags or rebuilding the tree. (PR #2843)</p></li>
+<li><p><strong>Fixed editor, Modal, and Capture issues</strong> — Fixed slot editor state leaking when switching targets, Modal saved-key loading and integer property errors, Scene property capture, and errors after saving Property Stack diagnostics. (PR #2801, PR #2847, PR #2855, PR #2862, PR #2863)</p></li>
+</ul>
+</section>
+</section>
+<section id="changelog-2-2-0">
+<span id="id11"></span><h2>2.2.0 (2026.10.16)<a class="headerlink" href="#changelog-2-2-0" title="Link to this heading">¶</a></h2>
+<section id="id12">
+<h3>Vector Menu<a class="headerlink" href="#id12" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Added Wait for a Pointer Press</strong> — After pressing the hotkey, start the gesture where you press a mouse button or pen, or bind left, middle, right button, and pen to different menus on the same hotkey (off by default). (PR #2785, PR #2797)</p></li>
+<li><p><strong>Improved display, navigation, and invocation</strong> — Improved menu name and gesture path visuals, child navigation, and added a maximum slot width option. Fixed invoking Vector Menus from transparent sidebar areas in Node and Image Editors. (PR #2786, PR #2806, PR #2824, PR #2825)</p></li>
+</ul>
+</section>
+<section id="resources">
+<h3>Resources<a class="headerlink" href="#resources" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Support for multiple resource folders</strong> — Register multiple script folders and custom icon folders separately, including paths relative to the Blender executable, while preserving existing settings. Improved Quick Locations access and conflict/missing-folder guidance. (PR #2688, PR #2803, PR #2812, PR #2817)</p></li>
+</ul>
+</section>
+<section id="id13">
+<h3>GPULayout<a class="headerlink" href="#id13" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Improved performance and stability</strong> — Made Vector Menus and Floating Panels lighter, fixed crashes during area operations such as Focus Mode, and kept Floating Panels working after maximizing and restoring an area. (PR #2787, PR #2796, PR #2798, PR #2805, PR #2810, PR #2813, PR #2814, PR #2822)</p></li>
+</ul>
+</section>
+<section id="id14">
+<h3>Other Improvements and Fixes<a class="headerlink" href="#id14" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Improved Macro Adjust Last Operation and bundled menus</strong> — Fixed Adjust Last Operation not updating Macros combining scripts and Blender operators, and updated bundled Edge Crease / Bevel Weight and Numpad Pie menus for current Blender versions. (PR #2724, PR #2802)</p></li>
+<li><p><strong>Faster imports and general fixes</strong> — Sped up imports with many menus, and fixed editing state preservation, disable/re-enable errors, and Blender 5.3 API changes. (PR #2719, PR #2723, PR #2728, PR #2735, PR #2745, PR #2746, PR #2765, PR #2769, PR #2770, PR #2771, PR #2777, PR #2779, PR #2800, PR #2823)</p></li>
+</ul>
+</section>
+</section>
+<section id="changelog-2-1-1">
+<span id="id15"></span><h2>2.1.1 (2026.10.07)<a class="headerlink" href="#changelog-2-1-1" title="Link to this heading">¶</a></h2>
+<section id="hotkeys">
+<h3>Hotkeys<a class="headerlink" href="#hotkeys" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Renamed Click Drag to Tweak</strong> — Renamed PME’s drag-to-open mode to <code class="docutils literal notranslate"><span class="pre">Tweak</span></code> to distinguish it from Blender’s native <code class="docutils literal notranslate"><span class="pre">Click</span> <span class="pre">Drag</span></code> (existing assignments are preserved). (PR #2665)</p></li>
+<li><p><strong>Open different menus by drag direction</strong> — Tweak supports eight directions so one key can call different menus (existing assignments keep directionless <code class="docutils literal notranslate"><span class="pre">Any</span></code>). (PR #2665)</p></li>
+<li><p><strong>Aligned drag threshold with Blender settings</strong> — Tweak follows per-device drag thresholds and UI scale. <strong>The distance required for existing assignments may change.</strong> Adjust it under <span class="guilabel">Settings &gt; Hotkeys</span>. (PR #2679)</p></li>
+<li><p><strong>Added key repeat</strong> — Enable repeated input while holding a key per menu via <span class="guilabel">Browse Keys &gt; Repeat</span> (off by default). (PR #2653)</p></li>
+<li><p><strong>Improved hotkey UI and safety</strong> — Added icon mode menus and direction arrows, and renamed <span class="guilabel">Experimental Modes</span> to <span class="guilabel">Native Click / Click Drag</span>. Blocked left-click bindings on <code class="docutils literal notranslate"><span class="pre">Screen</span> <span class="pre">Editing</span></code> that could lock users out of repairing their setup. (PR #2617, PR #2680)</p></li>
+</ul>
+</section>
+<section id="id16">
+<h3>GPULayout<a class="headerlink" href="#id16" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Prevented unintended actions after interaction</strong> — Releasing the hotkey after clicking or dragging in a Vector Menu now consistently closes the menu instead of triggering another item. Removed <span class="guilabel">Suppress Anchor Release After Select</span>; <strong>this also applies if you previously turned it off.</strong> (PR #2692)</p></li>
+<li><p><strong>Improved Property controls, feedback, and stability</strong> — Fixed PME Property links and Bool gestures in Vector Menus, improved Bool notification icons/colors, added property names to color pickers, fixed Blender autosave being delayed while a Floating Panel is open, and fixed embedded menu actions misfiring. (PR #2612, PR #2616, PR #2656, PR #2687, PR #2690, PR #2693, PR #2695)</p></li>
+</ul>
+</section>
+<section id="menu-settings-editing">
+<h3>Menu Settings / Editing<a class="headerlink" href="#menu-settings-editing" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Temporarily disable Context Router branches</strong> — Toggle individual branches on or off without losing their conditions or targets. (PR #2669)</p></li>
+<li><p><strong>Improved duplication, editing, and error inspection</strong> — Fixed settings lost on duplication, deleted menus lingering in the list, Select Mode highlight feedback, and inspecting missing properties in Pie Menus and Popup Dialogs. (PR #2649, PR #2651, PR #2653, PR #2655, PR #2659)</p></li>
+</ul>
+</section>
+<section id="pie-menu-area-operations-performance">
+<h3>Pie Menu / Area Operations / Performance<a class="headerlink" href="#pie-menu-area-operations-performance" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Improved Pie Menu, Popup Area, and Side Area behavior</strong> — Fixed settings restoration after closing native-Click Pie Menus, Auto Close on newly opened Popup Areas, and toggling existing adjacent areas (with faster closing) in Toggle Side Area. (PR #2613, PR #2668, PR #2675, PR #2681)</p></li>
+<li><p><strong>Lighter startup and display</strong> — Reduced overhead for hotkey startup with large menu sets, GPULayout, notifications, While True HUD, and Preferences. (PR #2648, PR #2650, PR #2652, PR #2662, PR #2664, PR #2670, PR #2676, PR #2677)</p></li>
+</ul>
+</section>
+<section id="translations-diagnostics">
+<h3>Translations / Diagnostics<a class="headerlink" href="#translations-diagnostics" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>UI translations in 14 languages</strong> — Added support for Dutch, Polish, Hungarian, Russian, Swedish, Spanish, German, Ukrainian, Japanese, Korean, Traditional and Simplified Chinese, Turkish, and Indonesian (hotkey modifiers, Settings tab names, and user-defined names remain in English). (PR #2007, PR #2615, PR #2640, PR #2654, PR #2663, PR #2667)</p></li>
+<li><p><strong>Improved privacy in shared logs</strong> — Tightened command recording and file path redaction in shared logs. (PR #2686)</p></li>
+</ul>
+</section>
+</section>
+<section id="changelog-2-1-0">
+<span id="id17"></span><h2>2.1.0 (2026.10.03)<a class="headerlink" href="#changelog-2-1-0" title="Link to this heading">¶</a></h2>
+<section id="id18">
+<h3>Vector Menu<a class="headerlink" href="#id18" title="Link to this heading">¶</a></h3>
+<p>A new menu inspired by Maya’s marking menus, designed around Blender workflows and PME’s freedom to customize.</p>
+<ul class="simple">
+<li><p><strong>Added Vector Menu</strong> — Trigger actions with mouse gestures without waiting for the menu to appear, or display the items and pick visually. (PR #741, PR #1083, PR #1673)</p></li>
+<li><p><strong>Navigate nested levels smoothly</strong> — Move into child Vector Menus and back to their parents without breaking your flow. (PR #1878, PR #1935)</p></li>
+<li><p><strong>Customize eight directions and two extra slots</strong> — Arrange items just like a Pie Menu, with support for embedded Floating Panels. (PR #1748, PR #1965, PR #2395, PR #2411)</p></li>
+</ul>
+</section>
+<section id="property-stack-context-router">
+<h3>Property Stack / Context Router<a class="headerlink" href="#property-stack-context-router" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Added Property Stack</strong> — Combine multiple settings and conditions into one switch with “all” or “any” matching and custom on/off values. (PR #598, PR #817, PR #1168)</p></li>
+<li><p><strong>Added Context Router</strong> — The successor to <a class="reference external" href="https://gist.github.com/Pluglug/ebdf6ad377922569a34cdeb71ea97ed3">Context Sensitive Menu</a> lets you switch menus and actions by mode or selection directly in the UI, embed conditional contents inside Pie Menus, Popup Dialogs, or panels, and define fallback actions. (PR #822, PR #1149, PR #1474, PR #1569, PR #2382)</p></li>
+<li><p><strong>Condition presets and custom property conditions</strong> — Add common conditions for object type, mode, mesh selection, editor, or snapping from a menu, and include PME Properties or other Property Stacks as conditions. (PR #1008, PR #1148, PR #1168, PR #2350)</p></li>
+<li><p><strong>On-screen status indicator (While True HUD)</strong> — Property Stack’s <span class="guilabel">While True HUD</span> displays a message or border in a chosen editor with customizable color, icon, and position. (PR #2312)</p></li>
+</ul>
+</section>
+<section id="pme-property-property-stack-ids">
+<h3>PME Property / Property Stack IDs<a class="headerlink" href="#pme-property-property-stack-ids" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Separate display names from Python references</strong> — PME Property and Property Stack now use a Property ID for scripts (auto-generated when needed, e.g., <code class="docutils literal notranslate"><span class="pre">My</span> <span class="pre">Toggle</span></code> → <code class="docutils literal notranslate"><span class="pre">my_toggle</span></code>). Copy paths or edit and lock IDs in <span class="guilabel">Preview</span>; renaming or changing IDs preserves stored values and Undo/Redo history. (PR #667, PR #868, PR #1923, PR #2553, PR #2556, PR #2579)</p></li>
+</ul>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>PME IDs must start with an ASCII letter and contain only ASCII letters, digits, and underscores, up to 63 characters. Spaces, other symbols, Python keywords such as <code class="docutils literal notranslate"><span class="pre">class</span></code>, and the reserved names <code class="docutils literal notranslate"><span class="pre">keys</span></code>, <code class="docutils literal notranslate"><span class="pre">values</span></code>, <code class="docutils literal notranslate"><span class="pre">items</span></code>, and <code class="docutils literal notranslate"><span class="pre">get</span></code> are not allowed.</p>
+<p>When migrating a PME Property from 2.0 or earlier, PME automatically locks its existing name as the ID if that name is valid, preserving script references. If the ID changes, update existing scripts to use the path shown in <span class="guilabel">Preview</span>.</p>
+</div>
+</section>
+<section id="menu-creation-editing">
+<h3>Menu Creation / Editing<a class="headerlink" href="#menu-creation-editing" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Redesigned Quick Capture</strong> — Replaced the old Ctrl+Shift+backquote menu with a capture flow where you review what was captured and pick a target menu via search, tags, or recent menus (default hotkey: Ctrl+Shift+P). (PR #1813, PR #1870, PR #2064)</p></li>
+<li><p><strong>Turn action history into a Macro with Re-Capture</strong> — Pick multiple recent actions and bundle them into one Macro in execution order. (PR #1813, PR #1905)</p></li>
+<li><p><strong>Direct editing, Select Mode, and stronger tags</strong> — Open the menu editor directly from Quick Capture or placed menus, bulk-manage menus in <span class="guilabel">Select Mode</span>, and search, rename, reorder, and filter tags with all/any matching. (PR #1585, PR #1621, PR #1623, PR #1637, PR #1645, PR #1655, PR #1856, PR #2021, PR #2388)</p></li>
+<li><p><strong>Check menu issues with PM Health</strong> — Spot unavailable commands, broken hotkeys, and broken links from the list, and filter to menus with issues. (PR #1064, PR #1807)</p></li>
+<li><p><strong>Expand Blender menus and editing fixes</strong> — Expand Blender menus inline or place them as dropdowns, expand Regular Menus inside Pie Menus and Popup Dialogs, and fixed row/column copy losses, Pie Menu Nest behavior, and long Macro commands. (PR #1170, PR #1267, PR #1610, PR #2015, PR #2059)</p></li>
+</ul>
+</section>
+<section id="icons">
+<h3>Icons<a class="headerlink" href="#icons" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Auto Icon for tools and assets, plus custom icon refresh</strong> — <span class="guilabel">Auto Icon</span> assigns matching icons to tools and brushes automatically, and custom icon refresh works again without restarting Blender. (PR #1424, PR #1745, PR #1834, PR #1842, PR #2344, PR #2373)</p></li>
+</ul>
+</section>
+<section id="popup-dialog-floating-panel-popup-area">
+<h3>Popup Dialog / Floating Panel / Popup Area<a class="headerlink" href="#popup-dialog-floating-panel-popup-area" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Property Split and per-placement sizing</strong> — Align labels and fields with <span class="guilabel">Property Split</span>, and tune position and width per slot for Popup Dialogs in Pie Menus and Floating Panels in Vector Menus. (PR #1101, PR #1114, PR #1927)</p></li>
+<li><p><strong>Floating Panel placement aligned with Blender’s UI</strong> — Limited Floating Panels so they do not overlap the Sidebar (N-panel) or Toolbar; position and width adjust automatically when those regions toggle and restore when space returns. Also improved multi-panel performance and fixed Blender 4.5 display issues. (PR #1958, PR #1963, PR #1980, PR #2307, PR #2310, PR #2607)</p></li>
+<li><p><strong>Fixed Popup Area save/reload crashes</strong> — Fixed crashes when reopening files saved with a Popup Area open; open popups now save and restore as regular Blender windows. (PR #2594)</p></li>
+</ul>
+</section>
+<section id="toggle-side-area">
+<h3>Toggle Side Area<a class="headerlink" href="#toggle-side-area" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Improved toggling, switching, and state restoration</strong> — Prevented closing existing adjacent areas by mistake, enabled switching editors without closing first, and added optional state restoration for supported editors such as Outliner, Properties, and Node Editor (reset on restart). Retired legacy <span class="guilabel">Ignore Area</span> and separate Sidebar tab memory (old settings still load safely). (PR #1604, PR #1780, PR #1810, PR #1888)</p></li>
+</ul>
+<p>Try <span class="guilabel">Preserve Side Area State</span> under <span class="guilabel">Settings &gt; General &gt; Expert</span> (off by default, experimental); see its <a class="reference internal" href="../editors/settings.html#setting-preserve-side-area-space-state"><span class="std std-ref">supported scope and warnings</span></a>. Because future Blender updates may affect restoration, <span class="guilabel">Exec on Open</span> / <span class="guilabel">Exec on Close</span> remains the most reliable option.</p>
+</section>
+<section id="id19">
+<h3>GPULayout<a class="headerlink" href="#id19" title="Link to this heading">¶</a></h3>
+<p>Significantly expanded GPULayout support so Blender menus and panels can be used directly inside Floating Panels and Vector Menus.</p>
+<ul class="simple">
+<li><p><strong>Keyboard navigation and stronger color controls</strong> — Added keyboard popup navigation, drag-to-copy color swatches, Esc cancel with single-step Undo, and support for all Blender color picker styles (<code class="docutils literal notranslate"><span class="pre">Circle</span> <span class="pre">(HSL)</span></code>, <code class="docutils literal notranslate"><span class="pre">Square</span> <span class="pre">(HS</span> <span class="pre">+</span> <span class="pre">V)</span></code>, <code class="docutils literal notranslate"><span class="pre">Square</span> <span class="pre">(HV</span> <span class="pre">+</span> <span class="pre">S)</span></code>). (PR #867, PR #902, PR #905, PR #906, PR #914, PR #920, PR #1766)</p></li>
+<li><p><strong>Expanded Blender panel and menu interaction (Beta)</strong> — Enable the beta options under <span class="guilabel">Settings &gt; GPU Layout</span> for multi-value numeric dragging, checkbox sweeping, direct text input, unit displays, embedded panel and submenu interaction, and render-engine switching. Supported items stay visible even when a panel contains unsupported ones. (PR #847, PR #946, PR #959, PR #967, PR #1851, PR #2036, PR #2338, PR #2357, PR #2359, PR #2371)</p></li>
+</ul>
+</section>
+<section id="export-import-backup-installation">
+<h3>Export / Import / Backup / Installation<a class="headerlink" href="#export-import-backup-installation" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Blender Extensions support</strong> — Install and update PME through <span class="guilabel">Get Extensions</span>. When migrating from 2.0.5.x or earlier, export your menus to JSON first (<a class="reference internal" href="../getting_started/installation.html#install-2-1-migrate"><span class="std std-ref">migration instructions</span></a>). Also fixed settings resetting on re-enable in Blender 5.x. (PR #1942, PR #2245, PR #2591)</p></li>
+<li><p><strong>Stronger export and backup workflows</strong> — Added bulk export from <span class="guilabel">Select Mode</span>, quick folder shortcuts, per-environment backup separation, and startup recovery if backup writing fails. Unified export on v2 and removed v1 JSON export (1.18.x / 1.19.x imports remain supported). (PR #864, PR #1646, PR #2315, PR #2372, PR #2413)</p></li>
+</ul>
+</section>
+<section id="execution-and-editing-foundations">
+<h3>Execution and Editing Foundations<a class="headerlink" href="#execution-and-editing-foundations" title="Link to this heading">¶</a></h3>
+<p>Since 2.0.5, PME’s core shared foundation has been rebuilt so new menu modes, Blender actions, and existing customizations work together consistently.</p>
+<ul class="simple">
+<li><p><strong>Unified identification and editing</strong> — Rebuilt menu/item identification independent of names or order, along with shared editing and failure recovery across add, move, duplicate, and paste flows. (Issue #407, Issue #409, Issue #412, PR #507, PR #948, PR #1268, PR #1380, PR #1813)</p></li>
+<li><p><strong>Consistent execution context and availability</strong> — Aligned target lookups, script execution state handoff, and Poll/enabled checks across every invocation path. (Issue #408, Issue #411, Issue #442, PR #404, PR #406, PR #413, PR #458, PR #579, PR #588, PR #589, PR #641, PR #1230, PR #1480)</p></li>
+<li><p><strong>Shared continuous interaction and value editing</strong> — Unified input handling across Macro, Modal, Sticky Key, and Stack Key, as well as execution, confirmation, cancellation, and Undo in Floating Panels and Vector Menus. (Issue #395, Issue #410, PR #1026, PR #1620, PR #1693, PR #1699, PR #1783, PR #2052, PR #2059)</p></li>
+</ul>
+<p>These changes affect existing menus and scripts even if you do not use the new features. If an existing setup behaves differently than before, please <a class="reference internal" href="get_support.html#get-support"><span class="std std-ref">let us know</span></a> with steps to reproduce it.</p>
+</section>
+</section>
+<section id="changelog-2-0-5-5">
+<span id="id20"></span><h2>2.0.5.5 (2026.07.23)<a class="headerlink" href="#changelog-2-0-5-5" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Fixed Poll conditions for referenced and embedded menus</strong> — Context-sensitive Polls such as <code class="docutils literal notranslate"><span class="pre">return</span> <span class="pre">C.mode</span> <span class="pre">==</span> <span class="pre">'SCULPT'</span></code> now evaluate against the current Blender context even when a menu is referenced or embedded inside a Dialog or another menu. (Issue #1496, PR #1538)</p></li>
+</ul>
+</section>
+<section id="changelog-2-0-5-4">
+<span id="id21"></span><h2>2.0.5.4 (2026.07.20)<a class="headerlink" href="#changelog-2-0-5-4" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Fixed a Blender 5.1+ crash when opening a Pie Menu through <code class="docutils literal notranslate"><span class="pre">panel()</span></code>.</strong> (Issue #1440, PR #1441)</p></li>
+</ul>
+</section>
+<section id="changelog-2-0-5-3">
+<span id="id22"></span><h2>2.0.5.3 (2026.07.19)<a class="headerlink" href="#changelog-2-0-5-3" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Avoided Blender 5.1+ crash in expanded Brush Settings</strong> — Worked around the crash tracked by <a class="reference external" href="https://projects.blender.org/blender/blender/issues/161637">Blender #161637</a> while keeping Brush Direction usable. (Issue #1418, PR #1422)</p></li>
+<li><p><strong>Temporarily disabled in-session custom icon refresh on 2.0.5.x</strong> — For stability, restart Blender after adding or changing custom icons. (Issue #1423, PR #1428)</p></li>
+</ul>
+</section>
+<section id="changelog-2-0-5-2">
+<span id="id23"></span><h2>2.0.5.2 (2026.05.31)<a class="headerlink" href="#changelog-2-0-5-2" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Fixed Poll context lookup</strong> — Poll expressions such as <code class="docutils literal notranslate"><span class="pre">return</span> <span class="pre">C.mode</span> <span class="pre">==</span> <span class="pre">'EDIT_MESH'</span></code> now read the invoking context reliably. (Issue #555)</p></li>
+</ul>
+</section>
+<section id="changelog-2-0-5-1">
+<span id="id24"></span><h2>2.0.5.1 (2026.05.25)<a class="headerlink" href="#changelog-2-0-5-1" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Applied Poll conditions across all invocation paths</strong> — Poll checks now run consistently across hotkeys, HOLD / TWEAK / CHORD, script calls, previews, embedded draws, and Macro / Modal / Sticky / Floating Panel routes. (PR #404, PR #406, PR #413)</p></li>
+<li><p><strong>Safe cancellation for unavailable operators and notification fix</strong> — Operators that cannot run in the current context cancel safely, and Stack Key notifications no longer linger unnecessarily. (PR #446, PR #449)</p></li>
+</ul>
+</section>
+<section id="changelog-2-0-5">
+<span id="id25"></span><h2>2.0.5 (2026.05.16)<a class="headerlink" href="#changelog-2-0-5" title="Link to this heading">¶</a></h2>
+<section id="menu-management-editing">
+<h3>Menu Management / Editing<a class="headerlink" href="#menu-management-editing" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Added linked-menu navigation and inspection</strong> — Jump directly from a MENU slot to its target menu, see incoming references next to a menu’s name, and create a missing linked menu on the spot. (PR #336)</p></li>
+<li><p><strong>Improved linked-slot editing and broken-reference visibility</strong> — Jump to linked menus while adding slots from the context menu, distinguish <code class="docutils literal notranslate"><span class="pre">[PANEL]</span></code> / <code class="docutils literal notranslate"><span class="pre">[LINKED]</span></code> slots, and spot disabled or missing menu references separately from unset slots. Toggle preview link buttons with <span class="guilabel">Editor Link Buttons</span>. (PR #336, PR #340, PR #392)</p></li>
+<li><p><strong>Improved Preferences list, Tree Mode, and presets</strong> — Added drag-resizable/collapsible list width, Tree Mode group counts, improved Poll presets, and a CUSTOM preset for Blender Quick Favorites. (PR #321, PR #399)</p></li>
+</ul>
+</section>
+<section id="popup-dialog-floating-panel">
+<h3>Popup Dialog / Floating Panel<a class="headerlink" href="#popup-dialog-floating-panel" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Added collapsible panels</strong> — Place another menu inside a Popup Dialog or Floating Panel as a collapsible panel, with optional header buttons and <code class="docutils literal notranslate"><span class="pre">Default</span> <span class="pre">Closed</span></code> (requires Blender 4.2+; cannot be used or imported in 4.1 or earlier). (PR #317, PR #340)</p></li>
+<li><p><strong>Improved row editing</strong> — Move, copy, or insert slots directly at the start or end of another row without creating an empty placeholder first. (PR #316)</p></li>
+</ul>
+</section>
+<section id="id26">
+<h3>GPULayout<a class="headerlink" href="#id26" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Added Floating Panel tooltips</strong> — COMMAND buttons can display PME descriptions and slot description overrides as GPU tooltips. (PR #312, PR #314)</p></li>
+<li><p><strong>Improved display and interaction stability</strong> — Improved popup open/close state, Boolean property visuals and behavior, filtering of unsupported icons, and panel cleanup/placement when areas change. (PR #318, PR #323, PR #326, PR #331)</p></li>
+</ul>
+</section>
+<section id="id27">
+<h3>Stack Key<a class="headerlink" href="#id27" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Added Remember Slot and Advance On</strong> — Renamed <span class="guilabel">Remember State</span> to <span class="guilabel">Remember Slot</span> and added <span class="guilabel">Advance On</span>. Choose between <span class="guilabel">Every Press</span> (always advance) and <span class="guilabel">Quick Repeat</span> (recall the previous tool normally and advance only on rapid repeated presses). Existing Stack Keys keep <span class="guilabel">Every Press</span> behavior. (Issue #35, PR #328)</p></li>
+<li><p><strong>Per-slot icons</strong> — Assign icons to individual Stack Key slots and display them in notifications. (Issue #35, PR #328)</p></li>
+</ul>
+</section>
+<section id="export-import">
+<h3>Export / Import<a class="headerlink" href="#export-import" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Stable export order and bundled references</strong> — JSON exports now follow the Preferences list order, and partial exports include referenced menus without duplication (<span class="guilabel">Include Referenced Menus</span>). Renamed <span class="guilabel">Selected Menu</span> to <span class="guilabel">Current Menu</span> and improved suggested export filenames. (PR #381, PR #385)</p></li>
+</ul>
+</section>
+<section id="safety-internal-foundation">
+<h3>Safety / Internal Foundation<a class="headerlink" href="#safety-internal-foundation" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><strong>Unified disabled PME menus as runtime stops</strong> — Disabling <code class="docutils literal notranslate"><span class="pre">PM.enabled</span></code> stops the menu across hotkeys, references from other menus, script calls, and registered panels. To disable only the hotkey, clear the Hotkey setting instead. (PR #392)</p></li>
+<li><p><strong>Hardened Macro safety</strong> — Macros containing missing operators are caught before Blender runs them to prevent crashes, with warning icons on affected Macro Editor rows. Added <code class="docutils literal notranslate"><span class="pre">bpy.ops.pme.invoke_macro(...)</span></code> for cleaner external calls. (PR #355, PR #357, PR #358, PR #359, PR #360, PR #361, PR #362, PR #363, PR #364, PR #371)</p></li>
+<li><p><strong>Added script notification helper and Blender 5.1 fixes</strong> — Added <code class="docutils literal notranslate"><span class="pre">notify()</span></code> for transient script notifications, and fixed Blender 5.1 add-on preference search and logger initialization crashes. (PR #303, PR #349, PR #350, PR #351, PR #380)</p></li>
+</ul>
+</section>
+</section>
+<section id="changelog-2-0-4">
+<span id="id28"></span><h2>2.0.4 (2026.05.02)<a class="headerlink" href="#changelog-2-0-4" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Floating Panel button background colors</strong> — Assign per-button background colors to COMMAND buttons from the Slot menu or with <code class="docutils literal notranslate"><span class="pre">Shift+OSKey+LMB</span></code>. (PR #273)</p></li>
+<li><p><strong>Improved custom-property editing and Undo/Redo</strong> — Added support for Rig UI style <code class="docutils literal notranslate"><span class="pre">[&quot;PropName&quot;]</span></code> and dotted custom properties in Floating Panels, and fixed display corruption or crashes on Undo/Redo. (PR #260)</p></li>
+<li><p><strong>Added <code class="docutils literal notranslate"><span class="pre">Square</span> <span class="pre">(SV</span> <span class="pre">+</span> <span class="pre">H)</span></code> color picker</strong> — Floating Panel color pickers now match Blender’s <code class="docutils literal notranslate"><span class="pre">Square</span> <span class="pre">(SV</span> <span class="pre">+</span> <span class="pre">H)</span></code> picker preference. (PR #285)</p></li>
+<li><p><strong>Recent Menus for right-click add and wider search</strong> — Add Blender UI controls directly to recently invoked menus (<span class="guilabel">Settings &gt; General &gt; Recent Menu Targets</span>), and search menus by Extend Target. (PR #268, PR #274)</p></li>
+<li><p><strong>Fixed embedded panels and Modal issues</strong> — Improved <code class="docutils literal notranslate"><span class="pre">panel()</span></code> initial open/closed state and header appearance, external add-on Modal updates, and cursor behavior with <span class="guilabel">Lock Mouse</span>. (PR #264, PR #266, PR #287, PR #292)</p></li>
+</ul>
+</section>
+<section id="changelog-2-0-3">
+<span id="id29"></span><h2>2.0.3 (2026.04.20)<a class="headerlink" href="#changelog-2-0-3" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Made <code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">pme</span></code> opt-in</strong> — The <code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">pme</span></code> alias is now off by default. If existing scripts or add-ons rely on it, enable <span class="guilabel">Enable import pme Alias</span> under <span class="guilabel">Settings &gt; Developer</span> and restart Blender.</p></li>
+<li><p><strong>Better automatic naming on capture</strong> — Operations that previously captured with generic names like <code class="docutils literal notranslate"><span class="pre">Add</span> <span class="pre">Node</span></code> (such as adding nodes, modifiers, or switching tools) now receive specific item names automatically. (PR #199)</p></li>
+<li><p><strong>Improved GPULayout color picker and sliders</strong> — Matched swatch brightness and circular HSV behavior more closely to Blender, added RGB/HSV tabs, Hex input, and macOS Command-key text shortcuts, and aligned numeric sliders with effective ranges on Shape Keys, Modifiers, and more. (PR #211, PR #245, PR #246, PR #248)</p></li>
+<li><p><strong>More responsive floating panels and menu edits</strong> — Panels and subpanels now stay in sync with selection and external property changes, and menu edits appear more reliably without reopening. (PR #213, PR #235, PR #238)</p></li>
+<li><p><strong>Added boot options and lighter startup</strong> — Introduced external pre-startup configuration (<code class="docutils literal notranslate"><span class="pre">boot_config.json</span></code>) and lighter normal startup, along with developer startup logs, a keymap diagnostics helper, and a dedicated <a class="reference internal" href="get_support.html"><span class="doc std std-doc">bug report page</span></a>. See <a class="reference internal" href="../reference/boot_options.html"><span class="std std-doc">Boot Options</span></a> and <a class="reference internal" href="../reference/developer_options.html"><span class="std std-doc">Developer Options</span></a>. (PR #201, PR #204, PR #253)</p></li>
+<li><p><strong>Stabilized side areas on Blender 5.1</strong> — Fixed an issue that made side areas unstable on Blender 5.1. (PR #227)</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="changelog-2-0-2-3">
+<span id="id30"></span><h2>2.0.2.3 (2026.03.28)<a class="headerlink" href="#changelog-2-0-2-3" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Fixed Blender 5.1 / macOS enable crash</strong> — Reworked how notification and update state is stored to resolve an enable-time crash in affected environments. Read and skipped notification states reset once after this update. (PR #190)</p></li>
+<li><p><strong>Improved compatibility with older menus</strong> — Fixed missing operators breaking pie layouts in Blender 5.1+ and tightened stability for Legacy JSON v1 imports. (PR #198)</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="changelog-2-0-2-2">
+<span id="id31"></span><h2>2.0.2.2 (2026.03.15)<a class="headerlink" href="#changelog-2-0-2-2" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Fixed command-entry hangs</strong> — Reworked input parsing to resolve hangs triggered by certain command strings in the editor. (PR #178)</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="changelog-2-0-2-1">
+<span id="id32"></span><h2>2.0.2.1 (2026.03.15)<a class="headerlink" href="#changelog-2-0-2-1" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Hardened hotkey recovery and property capture</strong> — Improved reliability of startup hotkey recovery and the right-click property capture introduced in 2.0.2. (PR #174)</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="changelog-2-0-2">
+<span id="id33"></span><h2>2.0.2 (2026.03.14)<a class="headerlink" href="#changelog-2-0-2" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Major right-click property capture upgrade</strong> — Many buttons that previously showed “Can’t Add This Widget”—including theme colors, add-on preferences, deeply nested properties, and custom properties (<code class="docutils literal notranslate"><span class="pre">[&quot;prop&quot;]</span></code>)—can now be captured. PME2 prioritizes context-relative paths over fixed data paths so captured commands naturally follow the active object or current brush. (PR #155)</p></li>
+<li><p><strong>Added Side Area open/close commands</strong> — Added <code class="docutils literal notranslate"><span class="pre">open_cmd</span></code> and <code class="docutils literal notranslate"><span class="pre">close_cmd</span></code> to <code class="docutils literal notranslate"><span class="pre">pme.sidearea_toggle</span></code> to run setup or cleanup alongside toggling. (PR #164)</p></li>
+<li><p><strong>Added update notifications and Tree Mode search reveal</strong> — Check for or skip new releases from the Settings tab, and automatically expand groups and scroll to matching menus when searching in Tree Mode. (PR #159, PR #166)</p></li>
+<li><p><strong>Startup hotkey recovery, GPU panel fixes, and Blender 5.1 support</strong> — Automatically retry hotkeys that fail to register on enable, stabilized embedded UV Maps / Shape Keys panels in GPU floating panels, and verified Blender 5.1 compatibility. (PR #152, PR #167)</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="changelog-2-0-1">
+<span id="id34"></span><h2>2.0.1 (2026.03.04)<a class="headerlink" href="#changelog-2-0-1" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Browsable hotkey key menus</strong> — Assign special keys like <code class="docutils literal notranslate"><span class="pre">F13</span></code>–<code class="docutils literal notranslate"><span class="pre">F24</span></code> and modifier combinations from a hierarchical menu instead of typing them manually. (PR #147)</p></li>
+<li><p><strong>Per-slot COMMAND Undo option</strong> — Enable Undo independently on individual COMMAND slots via <code class="docutils literal notranslate"><span class="pre">Settings</span> <span class="pre">&gt;</span> <span class="pre">General</span> <span class="pre">&gt;</span> <span class="pre">Show</span> <span class="pre">Command</span> <span class="pre">Undo</span></code>. (PR #149)</p></li>
+<li><p><strong>Stronger startup hotkey recovery</strong> — Improved retry reliability and reporting when hotkeys cannot be registered on startup. (PR #148)</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="changelog-2-0-0">
+<span id="id35"></span><h2>2.0.0 (2026.02.20)<a class="headerlink" href="#changelog-2-0-0" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>PME2 stable release</strong> — PME2 is now available as a stable release for Blender 5.0+. This release is not about keeping an aging codebase on life support—it is a ground-up rebuild so PME can keep evolving as a platform for a wide range of creative work.</p></li>
+<li><p><strong>PME1 data compatibility</strong> — Despite major internal changes, PME2 imports PME 1.18.x JSON and backup files and migrates data directly from <code class="docutils literal notranslate"><span class="pre">userpref.blend</span></code>. Each migration path was validated against Blender’s data structures, with automatic retry on the next startup if a migration fails. (PR #94, PR #98, PR #134, PR #143)</p></li>
+<li><p><strong>JSON Schema v2</strong> — Rebuilt the export format from the ground up. Moving away from PME1’s positional arrays that required reading the source code, every field now has a name, type, and description in a <a class="reference external" href="https://pie-menu-editor.github.io/pme-docs/schema/pme2-2.0.json">public JSON Schema</a>. Menus and slots can express not just <em>what they do</em>, but <em>how they look</em> and <em>when they are available</em>. This schema is built to handle whatever you throw at it for the next decade. (PR #94, PR #98, PR #114, PR #134)</p></li>
+<li><p><strong>GPU Layout System</strong> — Built a custom GPU rendering engine aimed at Blender <code class="docutils literal notranslate"><span class="pre">UILayout</span></code> compatibility. The same draw code runs on both Blender’s standard UILayout and GPU panels, blending naturally into Blender’s theme. (PR #101, PR #130, PR #132, PR #135)</p></li>
+<li><p><strong>Floating Panel</strong> — A persistent custom panel powered by the GPU Layout System. Panels stay in your area, match Blender’s theme, and let you keep your own controls wherever you want, preserving position, size, and opacity across the session. (PR #101, PR #132, PR #135)</p></li>
+<li><p><strong>UID-based references</strong> — Every menu now has a stable unique ID, so renaming freely never breaks references. Dependency tracking, broken-link detection, upgrade resilience, Git-friendly JSON, and safe preset updates all build on this foundation. (PR #98, PR #134)</p></li>
+<li><p><strong>Extend Panel redesign</strong> — Rebuilt how custom menus inject into Blender’s built-in panels and menus. Decoupling target, position, and order from the menu name lets you stack multiple menus on the same panel, toggle them with Poll conditions, reorder freely, and share without name collisions. (PR #98)</p></li>
+<li><p><strong>Descriptions and tooltips</strong> — Custom macros, complex commands—forgetting what you built was a rite of passage in PME1. PME2 lets you attach plain-text or dynamic Python descriptions to menus and slots, and tooltips automatically show referenced menu names even when left blank. (PR #101, PR #114)</p></li>
+<li><p><strong>User Resources</strong> — Separated scripts, icons, backups, and exports from both the add-on and Blender’s config folder into <code class="docutils literal notranslate"><span class="pre">~/Documents/Pie</span> <span class="pre">Menu</span> <span class="pre">Editor/</span></code> (configurable in Settings → Resources), keeping your files safe across updates and easy to sync with Syncthing or Git. (PR #138)</p></li>
+<li><p><strong>Public API</strong> — Added a new public <code class="docutils literal notranslate"><span class="pre">pme</span></code> API (Experimental) for external scripts and add-ons. Type <code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">pme</span></code> in Blender’s console to search, invoke menus, and execute code through a stable interface. (PR #72, PR #99)</p></li>
+<li><p><strong>Settings UI and everyday stability</strong> — Reorganized Settings into icon-based tabs and fixed everyday Side Area issues including width memory, N-Panel tab restoration, and crashes. (PR #126, PR #129, PR #138)</p></li>
+<li><p><strong>Foundation built for the long haul</strong> — Rebuilt PME1’s fixed-order internals and legacy layers from the ground up so PME2 can confidently absorb future Blender changes and major new features. (PR #71, PR #75, PR #94, PR #143)</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="changelog-1-19-2">
+<span id="id36"></span><h2>1.19.2 (2026.01.11)<a class="headerlink" href="#changelog-1-19-2" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Final stable PME-F v1.x release</strong> — This build was intended as the last stable release of the v1.x line before development focus moved to PME2.</p></li>
+<li><p><strong>Side area width clamp fix</strong> — Toggling side areas no longer corrupts layouts when widths become extreme or edge-case values slip through.</p></li>
+<li><p><strong>Better main/side View3D detection</strong> — PME now prefers the current area when resolving the main View3D, and closing from the side context works more reliably when both areas use the expected keymap setup.</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="changelog-1-19-1">
+<span id="id37"></span><h2>1.19.1 (2025.11.24)<a class="headerlink" href="#changelog-1-19-1" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>CHORDS stability fixes</strong> — Improved reliability under rapid repeated input, fixed a freeze caused by overlapping modal timers, added a PRESS fallback on chord timeout, and fixed chord hints in the header. (PR #54)</p></li>
+<li><p><strong>Side area and screen-layout fixes</strong> — Vertical side areas now close more consistently, use Blender 4.3+ <code class="docutils literal notranslate"><span class="pre">area_join()</span></code> correctly, and preserve dimensions more reliably during toggles. (PR #54)</p></li>
+<li><p><strong>Blender 5.x compatibility follow-ups</strong> — Preference restore paths that could drift on Blender 5.x were disabled, property serialization was updated, custom icons are more stable, and risky toolbar layout hacks are disabled on Blender 5.0+. (PR #54)</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="changelog-1-19-0">
+<span id="id38"></span><h2>1.19.0 (2025.10.25)<a class="headerlink" href="#changelog-1-19-0" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Blender 5.0 compatibility refresh</strong> — PME-F updated several core property and preference paths for Blender 5.0, removed older compatibility layers, and fixed related API regressions. (PR #48, PR #49, PR #50, PR #52)</p></li>
+<li><p><strong>New click-style hotkey modes</strong> — Added experimental <code class="docutils literal notranslate"><span class="pre">Click</span></code> and <code class="docutils literal notranslate"><span class="pre">Click</span> <span class="pre">Drag</span></code> activation modes, including click-drag direction options. (PR #50)</p></li>
+<li><p><strong>Import, tags, and JSON improvements</strong> — Import became more stable, export gained a compatibility-oriented JSON mode, and tag filters now stay in sync more reliably when menus are renamed or duplicated. (PR #50, PR #53)</p></li>
+<li><p><strong>Side area and area-type improvements</strong> — Added <code class="docutils literal notranslate"><span class="pre">TOP</span></code> / <code class="docutils literal notranslate"><span class="pre">BOTTOM</span></code> side area support and improved dynamic area-type detection for side-area workflows. (PR #50)</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="changelog-1-18-9">
+<span id="id39"></span><h2>1.18.9 (2025.07.21)<a class="headerlink" href="#changelog-1-18-9" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Blender 4.5 compatibility</strong> — PME-F was updated for Blender 4.5 while keeping support for Blender 3.2 and newer. (PR #39)</p></li>
+<li><p><strong>Side area toggle fixes</strong> — Side area toggle now works correctly with Blender 4.5’s drawing system and high-DPI displays. (PR #39)</p></li>
+<li><p><strong>Popup, toolbar, and panel fixes</strong> — Popup area size control was restored, panel attribute errors were fixed, and unnecessary toolbar memory access was removed. (PR #39)</p></li>
+<li><p><strong>Missing icon error cleanup</strong> — Missing icons no longer spam <code class="docutils literal notranslate"><span class="pre">TypeError</span></code> messages. (PR #37)</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="changelog-1-18-8">
+<span id="id40"></span><h2>1.18.8 (2025.01.05)<a class="headerlink" href="#changelog-1-18-8" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Safer context overrides</strong> — Major override flows were migrated from legacy context dictionaries to <code class="docutils literal notranslate"><span class="pre">temp_override</span></code>, with stronger validation via <code class="docutils literal notranslate"><span class="pre">ContextOverride</span></code>. (PR #22, PR #27)</p></li>
+<li><p><strong>Better error visibility</strong> — PME now exposes PMI-related errors more clearly and adds <code class="docutils literal notranslate"><span class="pre">Settings</span> <span class="pre">&gt;</span> <span class="pre">General</span> <span class="pre">&gt;</span> <span class="pre">Show</span> <span class="pre">Error</span> <span class="pre">Trace</span></code> for console traceback output. (PR #27)</p></li>
+<li><p><strong>UI and menu stability improvements</strong> — Legacy icons were refreshed, unstable <code class="docutils literal notranslate"><span class="pre">c_last_btn</span></code> access was removed, <code class="docutils literal notranslate"><span class="pre">bpy.context.area</span> <span class="pre">is</span> <span class="pre">None</span></code> cases were handled more safely, and side area detection was improved. (PR #27)</p></li>
+<li><p><strong>Compatibility cleanup</strong> — Minimum supported Blender version is now 3.2, deprecated <code class="docutils literal notranslate"><span class="pre">blf.size(...,</span> <span class="pre">dpi=72)</span></code> usage was removed, and examples/docs were updated around <code class="docutils literal notranslate"><span class="pre">bpy.ops.pme.exec_override()</span></code>. (PR #27)</p></li>
+<li><p><strong>New documentation site</strong> — PME documentation moved to the new docs site. (PR #27)</p></li>
+</ul>
+<hr class="docutils" />
+</section>
+<section id="changelog-1-18-7">
+<span id="id41"></span><h2>1.18.7 (2023.04.11)<a class="headerlink" href="#changelog-1-18-7" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Blender 3.6.0 Alpha Support</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-18-6">
+<span id="id42"></span><h2>1.18.6 (2022.08.13)<a class="headerlink" href="#changelog-1-18-6" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Fixed Click Drag and Hold hotkey modes in Blender 3.2.0+</p></li>
+</ul>
+</section>
+<section id="changelog-1-18-5">
+<span id="id43"></span><h2>1.18.5 (2022.05.02)<a class="headerlink" href="#changelog-1-18-5" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Header Tools</p></li>
+</ul>
+</section>
+<section id="changelog-1-18-4">
+<span id="id44"></span><h2>1.18.4 (2021.11.11)<a class="headerlink" href="#changelog-1-18-4" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Toggle side-area operator fix for recent Blender builds.</p></li>
+</ul>
+</section>
+<section id="changelog-1-18-3">
+<span id="id45"></span><h2>1.18.3 (2021.06.28)<a class="headerlink" href="#changelog-1-18-3" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Support Blender 3 Alpha</p></li>
+</ul>
+</section>
+<section id="changelog-1-18-2">
+<span id="id46"></span><h2>1.18.2 (2021.04.24)<a class="headerlink" href="#changelog-1-18-2" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Bug Fix for Panel Groups in Blender 2.93</p></li>
+</ul>
+</section>
+<section id="changelog-1-18-1">
+<span id="id47"></span><h2>1.18.1 (2021.03.12)<a class="headerlink" href="#changelog-1-18-1" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Blender 2.93 Alpha Support</p></li>
+</ul>
+</section>
+<section id="changelog-1-18-0">
+<span id="id48"></span><h2>1.18.0 (2020.10.30)<a class="headerlink" href="#changelog-1-18-0" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Key Chords</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-17-5">
+<span id="id49"></span><h2>1.17.5 (2020.09.23)<a class="headerlink" href="#changelog-1-17-5" title="Link to this heading">¶</a></h2>
+<ul>
+<li><p>Blender 2.91 Support</p></li>
+<li><p>Customizable number of menu list rows</p></li>
+<li><p>New global variable for scripts to store user data:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">U</span><span class="o">.</span><span class="n">foo</span> <span class="o">=</span> <span class="s2">"value"</span>
+<span class="n">U</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">foo</span><span class="o">=</span><span class="s2">"value1"</span><span class="p">,</span> <span class="n">bar</span><span class="o">=</span><span class="s2">"value2"</span><span class="p">)</span>
+<span class="n">U</span><span class="o">.</span><span class="n">foo</span>
+<span class="n">U</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"foo"</span><span class="p">,</span> <span class="s2">"default_value"</span><span class="p">)</span>
+</pre></div>
+</div>
+</li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-17-3">
+<span id="id50"></span><h2>1.17.3 (2020.07.20)<a class="headerlink" href="#changelog-1-17-3" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Option to use check-boxes instead of toggle-buttons.</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-17-2">
+<span id="id51"></span><h2>1.17.2 (2020.05.12)<a class="headerlink" href="#changelog-1-17-2" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>PME Preferences in 3D View area</p></li>
+<li><p>Pie extra slot gap size</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-17-1">
+<span id="id52"></span><h2>1.17.1 (2020.04.27)<a class="headerlink" href="#changelog-1-17-1" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>New backup folder: <code class="docutils literal notranslate"><span class="pre">scripts/addons/pie_menu_editor_data/backups</span></code></p></li>
+<li><p>Support keymaps with commas</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-17-0">
+<span id="id53"></span><h2>1.17.0 (2020.03.27)<a class="headerlink" href="#changelog-1-17-0" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>10 Pie Slots</p></li>
+<li><p>Sub-panels</p></li>
+<li><p>Wider Popups</p></li>
+</ul>
+</section>
+<section id="changelog-1-16-4">
+<span id="id54"></span><h2>1.16.4 (2019.10.13)<a class="headerlink" href="#changelog-1-16-4" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Blender 2.81 Support</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-16-2">
+<span id="id55"></span><h2>1.16.2 (2019.09.21)<a class="headerlink" href="#changelog-1-16-2" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Blender 2.81 Support</p></li>
+<li><p>Auto-backups (pie_menu_editor/data/backup folder)</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-16-0">
+<span id="id56"></span><h2>1.16.0 (2019.08.09)<a class="headerlink" href="#changelog-1-16-0" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Remember StackKey State</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-23">
+<span id="id57"></span><h2>1.15.23 (2019.06.26)<a class="headerlink" href="#changelog-1-15-23" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-22">
+<span id="id58"></span><h2>1.15.22 (2019.06.09)<a class="headerlink" href="#changelog-1-15-22" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-21">
+<span id="id59"></span><h2>1.15.21 (2019.06.04)<a class="headerlink" href="#changelog-1-15-21" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Toggle-able menu slots</p></li>
+<li><p>Add existing menus to pies, menus, or popups</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-20">
+<span id="id60"></span><h2>1.15.20 (2019.04.11)<a class="headerlink" href="#changelog-1-15-20" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-19">
+<span id="id61"></span><h2>1.15.19 (2019.03.25)<a class="headerlink" href="#changelog-1-15-19" title="Link to this heading">¶</a></h2>
+<p>Bug Fixes</p>
+<ul class="simple">
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-18-fix-1">
+<span id="fix-1-2019-03-24"></span><h2>1.15.18 fix 1 (2019.03.24)<a class="headerlink" href="#changelog-1-15-18-fix-1" title="Link to this heading">¶</a></h2>
+</section>
+<section id="changelog-1-15-18">
+<span id="id62"></span><h2>1.15.18 (2019.03.21)<a class="headerlink" href="#changelog-1-15-18" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-17">
+<span id="id63"></span><h2>1.15.17 (2019.03.12)<a class="headerlink" href="#changelog-1-15-17" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Blender 2.8 Beta Support</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-16-fix-1">
+<span id="fix-1-2019-03-07"></span><h2>1.15.16 fix 1 (2019.03.07)<a class="headerlink" href="#changelog-1-15-16-fix-1" title="Link to this heading">¶</a></h2>
+</section>
+<section id="changelog-1-15-16">
+<span id="id64"></span><h2>1.15.16 (2019.02.14)<a class="headerlink" href="#changelog-1-15-16" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-15">
+<span id="id65"></span><h2>1.15.15 (2019.02.13)<a class="headerlink" href="#changelog-1-15-15" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-14">
+<span id="id66"></span><h2>1.15.14 (2019.01.21)<a class="headerlink" href="#changelog-1-15-14" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-13-fix-1">
+<span id="fix-1-2019-01-15"></span><h2>1.15.13 fix 1 (2019.01.15)<a class="headerlink" href="#changelog-1-15-13-fix-1" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Fix for multi-column Regular Menus</p></li>
+<li><p>Multi-column fix</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-13">
+<span id="id67"></span><h2>1.15.13 (2019.01.14)<a class="headerlink" href="#changelog-1-15-13" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Blender 2.8 Beta Support</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-12-fix-2">
+<span id="fix-2-2019-01-11"></span><h2>1.15.12 fix 2 (2019.01.11)<a class="headerlink" href="#changelog-1-15-12-fix-2" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Fixes for Blender 2.8 Beta</p></li>
+<li><p>New Python API changes.</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-12">
+<span id="id68"></span><h2>1.15.12 (2019.01.07)<a class="headerlink" href="#changelog-1-15-12" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Blender 2.8 Beta Support</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-11-fix-7">
+<span id="fix-7-2019-01-05"></span><h2>1.15.11 fix 7 (2019.01.05)<a class="headerlink" href="#changelog-1-15-11-fix-7" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Fixes for Blender 2.8 Beta</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-11-fix-4">
+<span id="fix-4-2018-12-28"></span><h2>1.15.11 fix 4 (2018.12.28)<a class="headerlink" href="#changelog-1-15-11-fix-4" title="Link to this heading">¶</a></h2>
+</section>
+<section id="changelog-1-15-11-fix-3">
+<span id="fix-3-2018-12-28"></span><h2>1.15.11 fix 3 (2018.12.28)<a class="headerlink" href="#changelog-1-15-11-fix-3" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Fixes for PME 1.15.11</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-11">
+<span id="id69"></span><h2>1.15.11 (2018.12.23)<a class="headerlink" href="#changelog-1-15-11" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Blender 2.8 Beta Support</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-10-fix-1">
+<span id="fix-1-2018-12-15"></span><h2>1.15.10 fix 1 (2018.12.15)<a class="headerlink" href="#changelog-1-15-10-fix-1" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Some Fixes for Blender 2.8 builds</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-10">
+<span id="id70"></span><h2>1.15.10 (2018.12.10)<a class="headerlink" href="#changelog-1-15-10" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-9">
+<span id="id71"></span><h2>1.15.9 (2018.12.10)<a class="headerlink" href="#changelog-1-15-9" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-8-fix-3-2018-12-06">
+<span id="fix-3-2018-12-06"></span><h2>1.15.8 fix 3 (2018.12.06)<a class="headerlink" href="#changelog-1-15-8-fix-3-2018-12-06" title="Link to this heading">¶</a></h2>
+</section>
+<section id="changelog-1-15-8-fix-3-2018-12-04">
+<span id="fix-3-2018-12-04"></span><h2>1.15.8 fix 3 (2018.12.04)<a class="headerlink" href="#changelog-1-15-8-fix-3-2018-12-04" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Some Fixes for Blender 2.8 builds</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-8">
+<span id="id72"></span><h2>1.15.8 (2018.12.03)<a class="headerlink" href="#changelog-1-15-8" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Blender 2.8 Beta Support</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-7-fix-3">
+<span id="fix-3-2018-11-20"></span><h2>1.15.7 fix 3 (2018.11.20)<a class="headerlink" href="#changelog-1-15-7-fix-3" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Fix for the latest Blender 2.8 builds</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-7">
+<span id="id73"></span><h2>1.15.7 (2018.11.08)<a class="headerlink" href="#changelog-1-15-7" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Latest Blender 2.8 Builds Support</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-6">
+<span id="id74"></span><h2>1.15.6 (2018.10.10)<a class="headerlink" href="#changelog-1-15-6" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Latest Blender 2.8 Builds Support</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-5">
+<span id="id75"></span><h2>1.15.5 (2018.09.13)<a class="headerlink" href="#changelog-1-15-5" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Blender 2.8 Alpha Support</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-4">
+<span id="id76"></span><h2>1.15.4 (2018.08.27)<a class="headerlink" href="#changelog-1-15-4" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Blender 2.8 Alpha Support</p></li>
+<li><p>Python 3.7 Support</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-3">
+<span id="id77"></span><h2>1.15.3 (2018.06.25)<a class="headerlink" href="#changelog-1-15-3" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Show/Hide/Toggle Side Area</p></li>
+<li><p>Show/Hide/Toggle Sidebar</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-2">
+<span id="id78"></span><h2>1.15.2 (2018.05.16)<a class="headerlink" href="#changelog-1-15-2" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference internal" href="../editors/property_editor.html#property-advanced"><span class="std std-ref">Store Property Values in .blend Files</span></a></p></li>
+<li><p><a class="reference internal" href="../editors/property_editor.html#property-callbacks"><span class="std std-ref">On Property Init Function</span></a></p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-1">
+<span id="id79"></span><h2>1.15.1 (2018.05.09)<a class="headerlink" href="#changelog-1-15-1" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://blenderartists.org/t/addon-pie-menu-editor-1-15-0/662456/1261?u=roaoao">Context Sensitive Buttons</a></p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-15-0">
+<span id="id80"></span><h2>1.15.0 (2018.05.08)<a class="headerlink" href="#changelog-1-15-0" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference internal" href="../editors/property_editor.html"><span class="std std-doc">Property Editor</span></a></p></li>
+<li><p><a class="reference internal" href="../editors/ui_customization.html#pme-menu-panel-extension"><span class="std std-ref">Extending Panels</span></a></p></li>
+<li><p><a class="reference external" href="https://i.imgur.com/Hwrs49a.mp4">Tag/Untag Group of Menus</a></p></li>
+<li><p><a class="reference external" href="https://i.imgur.com/jKvxCLg.mp4">Save/Restore Tree View State</a></p></li>
+<li><p><a class="reference external" href="https://i.imgur.com/bsaKFdq.mp4">Select Menu by Name or Hotkey</a></p></li>
+<li><p><a class="reference internal" href="../reference/scripting.html"><span class="std std-doc">Auto-run Python Script Files</span></a></p></li>
+<li><p><a class="reference internal" href="../reference/scripting.html"><span class="std std-doc">Custom Global Functions</span></a></p></li>
+<li><p><a class="reference internal" href="../reference/scripting.html"><span class="std std-doc">New Global Variables: menu, slot</span></a></p></li>
+<li><p><a class="reference internal" href="../reference/scripting.html#pme-common-functions"><span class="std std-ref">New Function: props(name)</span></a></p></li>
+<li><p><a class="reference internal" href="../reference/scripting.html#pme-command-tab-functions"><span class="std std-ref">Updated Function: open_menu(menu, slot, **kwargs)</span></a></p></li>
+<li><p>Blender 2.8 Support</p></li>
+</ul>
+</section>
+<section id="changelog-1-14-15">
+<span id="id81"></span><h2>1.14.15 (2018.04.06)<a class="headerlink" href="#changelog-1-14-15" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://i.imgur.com/oV5lASt.mp4">Move Edge Script</a> (idea by <a class="reference external" href="https://blenderartists.org/forum/showthread.php?392910&amp;p=3299258&amp;viewfull=1#post3299258">MickHanks</a>)</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-14-13">
+<span id="id82"></span><h2>1.14.13 (2018.02.14)<a class="headerlink" href="#changelog-1-14-13" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://i.imgur.com/zpCo97J.mp4">Call Pie Menus from Other Add-ons</a></p></li>
+</ul>
+</section>
+<section id="changelog-1-14-9">
+<span id="id83"></span><h2>1.14.9 (2017.10.24)<a class="headerlink" href="#changelog-1-14-9" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://wiki.blender.org/uploads/7/7f/Pme1.14.9_modal_hide_hotkey.png">Option to Hide Modal Sub-Hotkey</a></p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-14-7">
+<span id="id84"></span><h2>1.14.7 (2017.10.15)<a class="headerlink" href="#changelog-1-14-7" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://wiki.blender.org/uploads/c/cd/Pme1.14.7_modal_adv_settings.png">New Modal Operator Options</a></p></li>
+<li><p><a class="reference external" href="https://i.imgur.com/Q1nlcm5.mp4">Customizable Modal Overlay Text</a></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">custom_icon()</span></code> Function</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">**kwargs</span></code> for <a class="reference internal" href="../reference/scripting.html#pme-command-tab-functions"><span class="std std-ref">open_menu()</span></a> Function</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-14-6">
+<span id="id85"></span><h2>1.14.6 (2017.10.07)<a class="headerlink" href="#changelog-1-14-6" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://youtu.be/-RQFK1kqqVw">Macro Operator Tutorial</a> by <a class="reference external" href="https://blenderartists.org/forum/member.php?104883-jimpaw80">Jimmy Livefjord</a></p></li>
+<li><p>Fixed Hotkey tab</p></li>
+</ul>
+</section>
+<section id="changelog-1-14-3">
+<span id="id86"></span><h2>1.14.3 (2017.09.27)<a class="headerlink" href="#changelog-1-14-3" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="http://i.imgur.com/Gu3nRSV.mp4">Popup Area’s On-Open command</a></p></li>
+<li><p>Modal Operators:</p>
+<ul>
+<li><p>Angle properties support</p></li>
+<li><p><a class="reference external" href="http://i.imgur.com/ekVYd6y.mp4">Cursor is locked in the current area</a></p></li>
+<li><p><a class="reference external" href="http://i.imgur.com/xB3H3Ll.mp4">Panning</a> (unlocks the cursor)</p></li>
+</ul>
+</li>
+<li><p><a class="reference external" href="https://youtu.be/-rknBwAPypk">Stack Key Tutorial</a> by <a class="reference external" href="https://blenderartists.org/forum/member.php?104883-jimpaw80">Jimmy Livefjord</a></p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-14-2">
+<span id="id87"></span><h2>1.14.2 (2017.09.22)<a class="headerlink" href="#changelog-1-14-2" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="http://i.imgur.com/rumYTRt.gifv">Popup Area</a></p></li>
+<li><p>Modal Subsurf Modifier Example</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-14-1">
+<span id="id88"></span><h2>1.14.1 (2017.09.19)<a class="headerlink" href="#changelog-1-14-1" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference internal" href="../editors/popup_dialog_editor.html#popup-edit-menus"><span class="std std-ref">Copy/Paste Item hotkeys</span></a></p></li>
+<li><p>Maximize Button</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-14-0">
+<span id="id89"></span><h2>1.14.0 (2017.09.17)<a class="headerlink" href="#changelog-1-14-0" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference internal" href="../editors/modal_operator_editor.html"><span class="std std-doc">Modal Operator Editor</span></a></p></li>
+<li><p><a class="reference internal" href="../editors/ui_customization.html#pme-toolbar"><span class="std std-ref">Toolbars</span></a></p></li>
+<li><p><a class="reference internal" href="../editors/editor_common_elements.html#hotkey-mode"><span class="std std-ref">Tweak Hotkeys</span></a></p></li>
+<li><p>1 Hotkey - 3 Pie Menus</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">'Any'</span></code> Hotkey Modifier</p></li>
+<li><p><a class="reference internal" href="../editors/context_menu.html#capture-menu"><span class="std std-ref">RMB Context Menu Entry</span></a></p></li>
+<li><p>Blender 2.8 Support</p></li>
+<li><p><a class="reference external" href="https://wiki.blender.org/uploads/e/ef/Pme1.14.0_pm_title.png">Hide Pie Menu Title</a></p></li>
+<li><p><a class="reference external" href="https://wiki.blender.org/uploads/b/b7/Pme1.14.0_expand_item_menu.gif">Expand Item Menu</a></p></li>
+<li><p><a class="reference external" href="https://wiki.blender.org/uploads/6/60/Pme1.14.0_group_by.png">Group Menus by Type/Hotkey</a></p></li>
+<li><p><a class="reference internal" href="../reference/scripting.html#pme-common-functions"><span class="std std-ref">New Global Functions</span></a></p></li>
+<li><p><strong>Pop-up Dialog Editor</strong>:</p>
+<ul>
+<li><p><a class="reference internal" href="../editors/popup_dialog_editor.html#popup-advanced"><span class="std std-ref">‘Pop-up’ Mode</span></a></p></li>
+<li><p><a class="reference internal" href="../editors/popup_dialog_editor.html#popup-layout"><span class="std std-ref">Alignment tools</span></a></p></li>
+<li><p><a class="reference internal" href="../editors/popup_dialog_editor.html#popup-edit-menus"><span class="std std-ref">Hotkeys</span></a></p></li>
+<li><p><a class="reference internal" href="../editors/popup_dialog_editor.html#popup-layout"><span class="std std-ref">New way to expand popup dialogs</span></a></p></li>
+<li><p><a class="reference external" href="https://wiki.blender.org/uploads/9/99/Pme1.14.0_resize_all.png">Resize All Rows</a></p></li>
+</ul>
+</li>
+</ul>
+</section>
+<section id="changelog-1-13-6">
+<span id="id90"></span><h2>1.13.6 (2017.06.10)<a class="headerlink" href="#changelog-1-13-6" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://wiki.blender.org/uploads/b/b9/Pme1.13.5_popup.png">Open existing panel in a popup</a></p></li>
+<li><p>Bug fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-13-4">
+<span id="id91"></span><h2>1.13.4 (2017.04.09)<a class="headerlink" href="#changelog-1-13-4" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://wiki.blender.org/uploads/4/4d/Pme1.13.4_tags.png">Group and filter menus by custom tags</a></p></li>
+<li><p><a class="reference external" href="https://wiki.blender.org/uploads/b/bf/Pme1.13.4_block_ui.png">Block UI</a> option for Sticky Keys</p></li>
+</ul>
+</section>
+<section id="changelog-1-13-1">
+<span id="id92"></span><h2>1.13.1 (2017.02.23)<a class="headerlink" href="#changelog-1-13-1" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://wiki.blender.org/uploads/e/e2/Pme1.13.1_fixed_columns.gif">Columns with Fixed Width</a></p></li>
+<li><p><a class="reference external" href="https://wiki.blender.org/uploads/0/0d/Pme1.13.1_dummy_modal.gif">Dummy Modal operator</a>
+Can be used to pause Macro Operator (press Enter or LMB to resume)</p></li>
+<li><p>Removed unstable <a class="reference external" href="https://wiki.blender.org/uploads/e/ea/Pme1.13.0_adv_options.png">Auto-Close Popup Dialog</a> option</p></li>
+<li><p>Bug Fixes</p></li>
+</ul>
+</section>
+<section id="changelog-1-13-0">
+<span id="id93"></span><h2>1.13.0 (2017.02.19)<a class="headerlink" href="#changelog-1-13-0" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://www.youtube.com/watch?v=x4HhN4aHCxg">Macro Operator Editor</a></p></li>
+<li><p><a class="reference external" href="https://wiki.blender.org/uploads/f/f4/Pme_item_edit.png">Command Generator</a></p></li>
+<li><p><a class="reference external" href="https://wiki.blender.org/uploads/e/ea/Pme1.13.0_adv_options.png">Poll method</a></p></li>
+<li><p><a class="reference external" href="https://wiki.blender.org/uploads/e/ea/Pme1.13.0_adv_options.png">Auto-Close Popup Dialog</a></p></li>
+<li><p><a class="reference external" href="https://wiki.blender.org/uploads/9/9d/Pme_tree.png">Updated tree view &amp; new Show Only New Menus filter</a></p></li>
+<li><p>Compatibility with Blender Tabs Interface add-on</p></li>
+</ul>
+</section>
+<section id="changelog-1-12-1">
+<span id="id94"></span><h2>1.12.1 (2016.12.12)<a class="headerlink" href="#changelog-1-12-1" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://youtu.be/pcFOPWnHC7U">Sticky Key Editor</a></p></li>
+<li><p><a class="reference external" href="https://s3.amazonaws.com/markets-rails/uploads%2F1480675508687-pme1.12.0_confirm_on_release.png">Option to disable ‘Confirm on Release’ feature for pie menus</a></p></li>
+</ul>
+</section>
+<section id="changelog-1-11-4">
+<span id="id95"></span><h2>1.11.4 (2016.11.13)<a class="headerlink" href="#changelog-1-11-4" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://static-2.gumroad.com/res/gumroad/1512858036361/asset_previews/38ea290af3476c74fd8b832e4b4351de/retina/pme1.11.3_copy.gif">Adding command using context menu</a></p></li>
+<li><p><a class="reference external" href="https://youtu.be/BGs0de6ZYdw">Side panel editor</a></p></li>
+<li><p><a class="reference external" href="https://youtu.be/z19c6b7XOWo">Hiding unused panels</a></p></li>
+<li><p><a class="reference external" href="https://cgcookiemarkets.com/app/uploads/edd/2016/10/pme1.11.0_mouse_pos.jpg">Restoring mouse position for pie menus</a></p></li>
+<li><p><a class="reference external" href="https://cgcookiemarkets.com/app/uploads/edd/2016/10/pme1.11.0_expand_pd.jpg">Using popup dialogs inside popup dialogs</a></p></li>
+</ul>
+</section>
+<section id="changelog-1-10-1">
+<span id="id96"></span><h2>1.10.1 (2016.07.30)<a class="headerlink" href="#changelog-1-10-1" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://youtu.be/4wZKiyKE_P4">Stack Keys</a></p></li>
+<li><p><a class="reference external" href="https://youtu.be/9cGWQF6L4o4">Ability to use mouse buttons as a hotkey modifier</a></p></li>
+<li><p><a class="reference external" href="https://cgcookiemarkets.com/app/uploads/edd/2016/07/pme1.10.1_sk_settings.png">Displaying the name of the last stack key command</a></p></li>
+<li><p><a class="reference external" href="https://youtu.be/m8pCPZdK_qc">Context sensitive menus examples</a></p></li>
+</ul>
+</section>
+<section id="changelog-1-9-2">
+<span id="id97"></span><h2>1.9.2 (2016.05.17)<a class="headerlink" href="#changelog-1-9-2" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://youtu.be/A81jLLynssk">Script editor</a></p></li>
+<li><p><a class="reference external" href="https://youtu.be/8XUvscCCviA">Double click mode</a></p></li>
+<li><p><a class="reference external" href="https://cgcookiemarkets.com/app/uploads/edd/2016/04/pme1.9.0_prefs_settings.png">Customizable Ctrl+Shift+` hotkey</a></p></li>
+<li><p>Hotkeys to confirm (Enter) and cancel (Esc) item/icon editing</p></li>
+</ul>
+</section>
+<section id="changelog-1-8-3">
+<span id="id98"></span><h2>1.8.3 (2016.04.08)<a class="headerlink" href="#changelog-1-8-3" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://youtu.be/-fhI2imoo4U">Panel mode and Panels</a></p></li>
+<li><p><a class="reference external" href="https://youtu.be/5zDp586Uy2w?t=57">Sticky Keys</a></p></li>
+<li><p><a class="reference external" href="https://youtu.be/5zDp586Uy2w">Threshold and Confirm Threshold for Pie Menus</a></p></li>
+<li><p><a class="reference external" href="https://wiki.blender.org/uploads/9/9d/Pme_tree.png">Tree view</a></p></li>
+<li><p>Customizable width of the list/tree</p></li>
+</ul>
+</section>
+<section id="changelog-1-7-0">
+<span id="id99"></span><h2>1.7.0 (2016.02.16)<a class="headerlink" href="#changelog-1-7-0" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://youtu.be/sF10rVDVo-k">Custom layout using python code</a></p></li>
+</ul>
+</section>
+<section id="changelog-1-6-0">
+<span id="id100"></span><h2>1.6.0 (2016.01.19)<a class="headerlink" href="#changelog-1-6-0" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Multi-column regular menus</p></li>
+<li><p>Open regular menu on mouse over</p></li>
+</ul>
+</section>
+<section id="changelog-1-5-2">
+<span id="id101"></span><h2>1.5.2 (2016.01.11)<a class="headerlink" href="#changelog-1-5-2" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Copy/Paste Row (Popup dialog)</p></li>
+<li><p>Preview of the menus</p></li>
+<li><p>External python scripts as a command</p></li>
+</ul>
+</section>
+<section id="changelog-1-4-1">
+<span id="id102"></span><h2>1.4.1 (2015.12.09)<a class="headerlink" href="#changelog-1-4-1" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Popup dialog editor</p></li>
+<li><p>Pie menus with more than 8 buttons</p></li>
+</ul>
+</section>
+<section id="changelog-1-3-0">
+<span id="id103"></span><h2>1.3.0 (2015.11.28)<a class="headerlink" href="#changelog-1-3-0" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Custom icons</p></li>
+<li><p>Hotkey as a command</p></li>
+</ul>
+</section>
+<section id="changelog-1-2-0">
+<span id="id104"></span><h2>1.2.0 (2015.10.26)<a class="headerlink" href="#changelog-1-2-0" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Regular menu editor</p></li>
+<li><p>Multiple keymap names</p></li>
+<li><p>New icon selection mode</p></li>
+</ul>
+</section>
+<section id="changelog-1-1-5">
+<span id="id105"></span><h2>1.1.5 (2015.10.15)<a class="headerlink" href="#changelog-1-1-5" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Pie Menu Editor</p></li>
+</ul>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          
+          <a class="prev-page" href="get_support.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Previous</span>
+                </div>
+                
+                <div class="title">Support</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2025, Pluglug and contributors
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Change Log</a><ul>
+<li><a class="reference internal" href="#changelog-2-5-0">2.5.0 (2026.12.23)</a><ul>
+<li><a class="reference internal" href="#menu-map">Menu Map</a></li>
+<li><a class="reference internal" href="#floating-panel">Floating Panel</a></li>
+<li><a class="reference internal" href="#gpulayout">GPULayout</a></li>
+<li><a class="reference internal" href="#add-on-dependencies-and-diagnostics">Add-on Dependencies and Diagnostics</a></li>
+<li><a class="reference internal" href="#vector-menu-context-router-capture-and-editing">Vector Menu, Context Router, Capture, and Editing</a></li>
+<li><a class="reference internal" href="#compatibility-foundation-stability-and-documentation">Compatibility Foundation, Stability, and Documentation</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#changelog-2-4-1">2.4.1 (2026.11.29)</a><ul>
+<li><a class="reference internal" href="#stack-key">Stack Key</a></li>
+<li><a class="reference internal" href="#modal-operator-sticky-key-and-macro-operator">Modal Operator, Sticky Key and Macro Operator</a></li>
+<li><a class="reference internal" href="#vector-menu-and-floating-panel">Vector Menu and Floating Panel</a></li>
+<li><a class="reference internal" href="#menu-map-and-menu-editing">Menu Map and Menu Editing</a></li>
+<li><a class="reference internal" href="#presets-and-backups">Presets and Backups</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#changelog-2-4-0">2.4.0 (2026.11.19)</a><ul>
+<li><a class="reference internal" href="#id4">Menu Map</a></li>
+<li><a class="reference internal" href="#vector-menu">Vector Menu</a></li>
+<li><a class="reference internal" href="#id5">Floating Panel</a></li>
+<li><a class="reference internal" href="#slot-editing-context-router">Slot Editing / Context Router</a></li>
+<li><a class="reference internal" href="#panel-group">Panel Group</a></li>
+<li><a class="reference internal" href="#scripting-api">Scripting / API</a></li>
+<li><a class="reference internal" href="#other-improvements-and-fixes">Other Improvements and Fixes</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#changelog-2-3-1">2.3.1 (2026.11.05)</a><ul>
+<li><a class="reference internal" href="#id7">GPULayout</a></li>
+<li><a class="reference internal" href="#creating-and-using-menus">Creating and Using Menus</a></li>
+<li><a class="reference internal" href="#improvements-and-fixes">Improvements and Fixes</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#changelog-2-3-0">2.3.0 (2026.11.01)</a><ul>
+<li><a class="reference internal" href="#vector-menu-floating-panel">Vector Menu / Floating Panel</a></li>
+<li><a class="reference internal" href="#script-editing-management">Script Editing / Management</a></li>
+<li><a class="reference internal" href="#menu-organization-sharing">Menu Organization / Sharing</a></li>
+<li><a class="reference internal" href="#panels-embedded-blender-ui">Panels / Embedded Blender UI</a></li>
+<li><a class="reference internal" href="#other-improvements-fixes">Other Improvements / Fixes</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#changelog-2-2-1">2.2.1 (2026.10.21)</a><ul>
+<li><a class="reference internal" href="#id10">Vector Menu</a></li>
+<li><a class="reference internal" href="#area-operations">Area Operations</a></li>
+<li><a class="reference internal" href="#menu-editing-other-fixes">Menu Editing / Other Fixes</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#changelog-2-2-0">2.2.0 (2026.10.16)</a><ul>
+<li><a class="reference internal" href="#id12">Vector Menu</a></li>
+<li><a class="reference internal" href="#resources">Resources</a></li>
+<li><a class="reference internal" href="#id13">GPULayout</a></li>
+<li><a class="reference internal" href="#id14">Other Improvements and Fixes</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#changelog-2-1-1">2.1.1 (2026.10.07)</a><ul>
+<li><a class="reference internal" href="#hotkeys">Hotkeys</a></li>
+<li><a class="reference internal" href="#id16">GPULayout</a></li>
+<li><a class="reference internal" href="#menu-settings-editing">Menu Settings / Editing</a></li>
+<li><a class="reference internal" href="#pie-menu-area-operations-performance">Pie Menu / Area Operations / Performance</a></li>
+<li><a class="reference internal" href="#translations-diagnostics">Translations / Diagnostics</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#changelog-2-1-0">2.1.0 (2026.10.03)</a><ul>
+<li><a class="reference internal" href="#id18">Vector Menu</a></li>
+<li><a class="reference internal" href="#property-stack-context-router">Property Stack / Context Router</a></li>
+<li><a class="reference internal" href="#pme-property-property-stack-ids">PME Property / Property Stack IDs</a></li>
+<li><a class="reference internal" href="#menu-creation-editing">Menu Creation / Editing</a></li>
+<li><a class="reference internal" href="#icons">Icons</a></li>
+<li><a class="reference internal" href="#popup-dialog-floating-panel-popup-area">Popup Dialog / Floating Panel / Popup Area</a></li>
+<li><a class="reference internal" href="#toggle-side-area">Toggle Side Area</a></li>
+<li><a class="reference internal" href="#id19">GPULayout</a></li>
+<li><a class="reference internal" href="#export-import-backup-installation">Export / Import / Backup / Installation</a></li>
+<li><a class="reference internal" href="#execution-and-editing-foundations">Execution and Editing Foundations</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#changelog-2-0-5-5">2.0.5.5 (2026.07.23)</a></li>
+<li><a class="reference internal" href="#changelog-2-0-5-4">2.0.5.4 (2026.07.20)</a></li>
+<li><a class="reference internal" href="#changelog-2-0-5-3">2.0.5.3 (2026.07.19)</a></li>
+<li><a class="reference internal" href="#changelog-2-0-5-2">2.0.5.2 (2026.05.31)</a></li>
+<li><a class="reference internal" href="#changelog-2-0-5-1">2.0.5.1 (2026.05.25)</a></li>
+<li><a class="reference internal" href="#changelog-2-0-5">2.0.5 (2026.05.16)</a><ul>
+<li><a class="reference internal" href="#menu-management-editing">Menu Management / Editing</a></li>
+<li><a class="reference internal" href="#popup-dialog-floating-panel">Popup Dialog / Floating Panel</a></li>
+<li><a class="reference internal" href="#id26">GPULayout</a></li>
+<li><a class="reference internal" href="#id27">Stack Key</a></li>
+<li><a class="reference internal" href="#export-import">Export / Import</a></li>
+<li><a class="reference internal" href="#safety-internal-foundation">Safety / Internal Foundation</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#changelog-2-0-4">2.0.4 (2026.05.02)</a></li>
+<li><a class="reference internal" href="#changelog-2-0-3">2.0.3 (2026.04.20)</a></li>
+<li><a class="reference internal" href="#changelog-2-0-2-3">2.0.2.3 (2026.03.28)</a></li>
+<li><a class="reference internal" href="#changelog-2-0-2-2">2.0.2.2 (2026.03.15)</a></li>
+<li><a class="reference internal" href="#changelog-2-0-2-1">2.0.2.1 (2026.03.15)</a></li>
+<li><a class="reference internal" href="#changelog-2-0-2">2.0.2 (2026.03.14)</a></li>
+<li><a class="reference internal" href="#changelog-2-0-1">2.0.1 (2026.03.04)</a></li>
+<li><a class="reference internal" href="#changelog-2-0-0">2.0.0 (2026.02.20)</a></li>
+<li><a class="reference internal" href="#changelog-1-19-2">1.19.2 (2026.01.11)</a></li>
+<li><a class="reference internal" href="#changelog-1-19-1">1.19.1 (2025.11.24)</a></li>
+<li><a class="reference internal" href="#changelog-1-19-0">1.19.0 (2025.10.25)</a></li>
+<li><a class="reference internal" href="#changelog-1-18-9">1.18.9 (2025.07.21)</a></li>
+<li><a class="reference internal" href="#changelog-1-18-8">1.18.8 (2025.01.05)</a></li>
+<li><a class="reference internal" href="#changelog-1-18-7">1.18.7 (2023.04.11)</a></li>
+<li><a class="reference internal" href="#changelog-1-18-6">1.18.6 (2022.08.13)</a></li>
+<li><a class="reference internal" href="#changelog-1-18-5">1.18.5 (2022.05.02)</a></li>
+<li><a class="reference internal" href="#changelog-1-18-4">1.18.4 (2021.11.11)</a></li>
+<li><a class="reference internal" href="#changelog-1-18-3">1.18.3 (2021.06.28)</a></li>
+<li><a class="reference internal" href="#changelog-1-18-2">1.18.2 (2021.04.24)</a></li>
+<li><a class="reference internal" href="#changelog-1-18-1">1.18.1 (2021.03.12)</a></li>
+<li><a class="reference internal" href="#changelog-1-18-0">1.18.0 (2020.10.30)</a></li>
+<li><a class="reference internal" href="#changelog-1-17-5">1.17.5 (2020.09.23)</a></li>
+<li><a class="reference internal" href="#changelog-1-17-3">1.17.3 (2020.07.20)</a></li>
+<li><a class="reference internal" href="#changelog-1-17-2">1.17.2 (2020.05.12)</a></li>
+<li><a class="reference internal" href="#changelog-1-17-1">1.17.1 (2020.04.27)</a></li>
+<li><a class="reference internal" href="#changelog-1-17-0">1.17.0 (2020.03.27)</a></li>
+<li><a class="reference internal" href="#changelog-1-16-4">1.16.4 (2019.10.13)</a></li>
+<li><a class="reference internal" href="#changelog-1-16-2">1.16.2 (2019.09.21)</a></li>
+<li><a class="reference internal" href="#changelog-1-16-0">1.16.0 (2019.08.09)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-23">1.15.23 (2019.06.26)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-22">1.15.22 (2019.06.09)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-21">1.15.21 (2019.06.04)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-20">1.15.20 (2019.04.11)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-19">1.15.19 (2019.03.25)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-18-fix-1">1.15.18 fix 1 (2019.03.24)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-18">1.15.18 (2019.03.21)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-17">1.15.17 (2019.03.12)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-16-fix-1">1.15.16 fix 1 (2019.03.07)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-16">1.15.16 (2019.02.14)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-15">1.15.15 (2019.02.13)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-14">1.15.14 (2019.01.21)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-13-fix-1">1.15.13 fix 1 (2019.01.15)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-13">1.15.13 (2019.01.14)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-12-fix-2">1.15.12 fix 2 (2019.01.11)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-12">1.15.12 (2019.01.07)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-11-fix-7">1.15.11 fix 7 (2019.01.05)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-11-fix-4">1.15.11 fix 4 (2018.12.28)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-11-fix-3">1.15.11 fix 3 (2018.12.28)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-11">1.15.11 (2018.12.23)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-10-fix-1">1.15.10 fix 1 (2018.12.15)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-10">1.15.10 (2018.12.10)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-9">1.15.9 (2018.12.10)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-8-fix-3-2018-12-06">1.15.8 fix 3 (2018.12.06)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-8-fix-3-2018-12-04">1.15.8 fix 3 (2018.12.04)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-8">1.15.8 (2018.12.03)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-7-fix-3">1.15.7 fix 3 (2018.11.20)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-7">1.15.7 (2018.11.08)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-6">1.15.6 (2018.10.10)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-5">1.15.5 (2018.09.13)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-4">1.15.4 (2018.08.27)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-3">1.15.3 (2018.06.25)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-2">1.15.2 (2018.05.16)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-1">1.15.1 (2018.05.09)</a></li>
+<li><a class="reference internal" href="#changelog-1-15-0">1.15.0 (2018.05.08)</a></li>
+<li><a class="reference internal" href="#changelog-1-14-15">1.14.15 (2018.04.06)</a></li>
+<li><a class="reference internal" href="#changelog-1-14-13">1.14.13 (2018.02.14)</a></li>
+<li><a class="reference internal" href="#changelog-1-14-9">1.14.9 (2017.10.24)</a></li>
+<li><a class="reference internal" href="#changelog-1-14-7">1.14.7 (2017.10.15)</a></li>
+<li><a class="reference internal" href="#changelog-1-14-6">1.14.6 (2017.10.07)</a></li>
+<li><a class="reference internal" href="#changelog-1-14-3">1.14.3 (2017.09.27)</a></li>
+<li><a class="reference internal" href="#changelog-1-14-2">1.14.2 (2017.09.22)</a></li>
+<li><a class="reference internal" href="#changelog-1-14-1">1.14.1 (2017.09.19)</a></li>
+<li><a class="reference internal" href="#changelog-1-14-0">1.14.0 (2017.09.17)</a></li>
+<li><a class="reference internal" href="#changelog-1-13-6">1.13.6 (2017.06.10)</a></li>
+<li><a class="reference internal" href="#changelog-1-13-4">1.13.4 (2017.04.09)</a></li>
+<li><a class="reference internal" href="#changelog-1-13-1">1.13.1 (2017.02.23)</a></li>
+<li><a class="reference internal" href="#changelog-1-13-0">1.13.0 (2017.02.19)</a></li>
+<li><a class="reference internal" href="#changelog-1-12-1">1.12.1 (2016.12.12)</a></li>
+<li><a class="reference internal" href="#changelog-1-11-4">1.11.4 (2016.11.13)</a></li>
+<li><a class="reference internal" href="#changelog-1-10-1">1.10.1 (2016.07.30)</a></li>
+<li><a class="reference internal" href="#changelog-1-9-2">1.9.2 (2016.05.17)</a></li>
+<li><a class="reference internal" href="#changelog-1-8-3">1.8.3 (2016.04.08)</a></li>
+<li><a class="reference internal" href="#changelog-1-7-0">1.7.0 (2016.02.16)</a></li>
+<li><a class="reference internal" href="#changelog-1-6-0">1.6.0 (2016.01.19)</a></li>
+<li><a class="reference internal" href="#changelog-1-5-2">1.5.2 (2016.01.11)</a></li>
+<li><a class="reference internal" href="#changelog-1-4-1">1.4.1 (2015.12.09)</a></li>
+<li><a class="reference internal" href="#changelog-1-3-0">1.3.0 (2015.11.28)</a></li>
+<li><a class="reference internal" href="#changelog-1-2-0">1.2.0 (2015.10.26)</a></li>
+<li><a class="reference internal" href="#changelog-1-1-5">1.1.5 (2015.10.15)</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="../_static/documentation_options.js?v=38d273f4"></script>
+    <script src="../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    </body>
+</html>
